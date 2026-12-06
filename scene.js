@@ -1,5 +1,7 @@
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
 
+// WebGL-safe scene bootstrap: preserve the page if GPU/WebGL initialization fails.
+try {
 const canvas=document.querySelector('#world');
 const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:true,powerPreference:'high-performance'});
 renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.6));
@@ -88,4 +90,9 @@ if(bgCanvas){
   bgRenderer.render(bgScene,bgCamera);
  }
  animateBg();
+}
+
+} catch (error) {
+ console.warn('[RAJON NEURAL] 3D scene unavailable; keeping the static page background.', error);
+ document.querySelectorAll('#world,#universe').forEach(canvas=>{ if(canvas) canvas.style.display='none'; });
 }

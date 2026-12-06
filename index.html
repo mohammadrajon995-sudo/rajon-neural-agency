@@ -30,6 +30,7 @@ header{height:78px;position:sticky;top:0;z-index:50;background:rgba(6,8,13,.84);
 @media(max-width:950px){.navlinks{gap:13px}.navlinks a{font-size:10px}.hero{grid-template-columns:1fr;gap:30px;padding-top:60px}.hero-copy{max-width:760px}.visual{height:430px}.industry-grid,.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.projects-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-grid{grid-template-columns:1fr}.contact-copy p{max-width:650px}}
 @media(max-width:700px){header{height:70px}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;padding:17px 22px 20px;background:#0A0E17;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.navright .nav-cta{display:none}.mobile-toggle{display:block}.brand{font-size:13px}.wrap{width:min(100% - 34px,1160px)}.hero{padding:52px 0 62px;min-height:0}h1{font-size:clamp(42px,11vw,58px)}.hero-copy>p{font-size:13px}.visual{height:340px}.visual-chip{font-size:8px;padding:9px 10px}.visual-chip small{font-size:8px}.section{padding:75px 0}.section-head{align-items:flex-start;flex-direction:column;gap:15px}.section-head h2{font-size:39px}.services-grid,.timeline,.pricing-grid,.maintenance-grid,.projects-grid{grid-template-columns:1fr}.service{padding:23px}.industry-grid,.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.about-grid{grid-template-columns:1fr}.price-table th,.price-table td{padding:12px 10px;font-size:9px}.price-table th{font-size:8px}.cost-policy{font-size:10px}.inquiry{grid-template-columns:1fr;padding:19px}.field.full{grid-column:auto}.inquiry .btn,.form-status,.form-note{grid-column:1}.footer{align-items:flex-start;flex-direction:column}.footer-links{gap:13px}.stack-list{justify-content:flex-start;overflow:hidden}.stack-list span{white-space:nowrap}.modal-card{padding:23px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}#universe{opacity:.2}}
+ .budget-currency{display:inline-flex;margin:8px 0 10px;background:#f3f4f6;border-color:#d1d5db}.budget-currency button{color:#475569}.budget-currency button.active{background:#172554;color:#fff}.field-hint{display:block;margin-top:7px;color:#94a3b8;font-size:11px;line-height:1.5}
 </style>
 </head>
 <body>
@@ -104,7 +105,7 @@ header{height:78px;position:sticky;top:0;z-index:50;background:rgba(6,8,13,.84);
 <div class="field"><label for="company">Company / Business Name</label><input id="company" name="company" maxlength="120" placeholder="Your business name"></div>
 <div class="field"><label for="country">Country *</label><input id="country" name="country" required maxlength="80" placeholder="Bangladesh, United States..."></div>
 <div class="field"><label for="serviceRequired">Service Required *</label><select id="serviceRequired" name="service" required><option value="">Choose a service</option><option>AI Automation</option><option>AI Customer Support Agent</option><option>AI Voice Agent</option><option>Custom Software</option><option>Other / Not Sure</option></select></div>
-<div class="field"><label for="budget">Estimated Budget *</label><input id="budget" name="budget" type="text" list="budgetOptions" required maxlength="100" autocomplete="off" placeholder="Select a suggestion or type your budget"><datalist id="budgetOptions"><option value="Under ৳15,000"></option><option value="৳15,000–৳40,000"></option><option value="৳40,000–৳80,000"></option><option value="৳80,000+"></option></datalist></div>
+<div class="field"><label for="budget">Estimated Budget *</label><div class="currency budget-currency" role="group" aria-label="Budget currency"><button type="button" id="budgetBdtToggle" class="active" aria-pressed="true">BDT ৳</button><button type="button" id="budgetUsdToggle" aria-pressed="false">USD $</button></div><input id="budget" name="budget" type="text" list="budgetOptions" required maxlength="100" autocomplete="off" placeholder="Type your budget or choose a suggestion"><datalist id="budgetOptions"><option value="Under ৳15,000"></option><option value="৳15,000–৳40,000"></option><option value="৳40,000–৳80,000"></option><option value="৳80,000+"></option></datalist><small class="field-hint">You can enter any amount manually or select a suggested range.</small></div>
 <div class="field full"><label for="projectDescription">Project Description *</label><textarea id="projectDescription" name="description" required minlength="15" maxlength="3000" placeholder="Tell us about your business, current process, and what you want to improve..."></textarea></div>
 <div class="field full"><label for="contactMethod">Preferred Contact Method *</label><select id="contactMethod" name="contact_method" required><option value="">Choose contact method</option><option>Email</option><option>WhatsApp (share your number in project description)</option><option>LinkedIn</option></select></div>
 <div class="form-status" id="formStatus" aria-live="polite"></div>
@@ -142,8 +143,10 @@ function updatePrices(){
  document.getElementById("bdToggle").setAttribute("aria-pressed",String(currency==="BDT"));document.getElementById("usdToggle").setAttribute("aria-pressed",String(currency==="USD"));
  document.querySelectorAll("[data-currency-price]").forEach(el=>el.textContent=el.dataset[currency.toLowerCase()]);
  const budgetOptions=document.getElementById("budgetOptions");
- const choices=currency==="BDT"?["Under ৳15,000","৳15,000–৳40,000","৳40,000–৳80,000","৳80,000+"]:["Under $200","$200–$500","$500–$1,000","$1,000–$3,000","$3,000+"];
+ const choices=currency==="BDT"?["Under ৳15,000","৳15,000–৳40,000","৳40,000–৳80,000","৳80,000–৳150,000","৳150,000+"]:["Under $200","$200–$500","$500–$1,000","$1,000–$3,000","$3,000+"];
  budgetOptions.replaceChildren(...choices.map(choice=>new Option(choice)));
+ document.getElementById("budgetBdtToggle").classList.toggle("active",currency==="BDT");document.getElementById("budgetUsdToggle").classList.toggle("active",currency==="USD");
+ document.getElementById("budgetBdtToggle").setAttribute("aria-pressed",String(currency==="BDT"));document.getElementById("budgetUsdToggle").setAttribute("aria-pressed",String(currency==="USD"));
 }
 function renderServices(){
  const root=document.getElementById("servicesGrid");
@@ -176,6 +179,8 @@ document.getElementById("detailModal").addEventListener("click",e=>{if(e.target.
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
 document.getElementById("bdToggle").addEventListener("click",()=>{currency="BDT";updatePrices();renderServices()});
 document.getElementById("usdToggle").addEventListener("click",()=>{currency="USD";updatePrices();renderServices()});
+document.getElementById("budgetBdtToggle").addEventListener("click",()=>{currency="BDT";updatePrices();renderServices()});
+document.getElementById("budgetUsdToggle").addEventListener("click",()=>{currency="USD";updatePrices();renderServices()});
 document.getElementById("year").textContent=new Date().getFullYear();
 renderServices();updatePrices();
 const navLinks=document.getElementById("navLinks"),mobileToggle=document.getElementById("mobileToggle");

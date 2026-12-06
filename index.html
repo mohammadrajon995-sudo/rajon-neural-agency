@@ -9,7 +9,7 @@
   <!-- Google Fonts: Syne (Display Headings) & Plus Jakarta Sans (Body & UI) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -18,8 +18,8 @@
       theme: {
         extend: {
           fontFamily: {
-            display: ['Space Grotesk', 'sans-serif'],
-            sans: ['Manrope', 'sans-serif'],
+            display: ['Syne', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
           },
           colors: {
             abyss: '#070B14',
@@ -51,12 +51,12 @@
     body {
       background-color: var(--bg-abyss);
       color: #F8FAFC;
-      font-family: 'Manrope', sans-serif;
+      font-family: 'Plus Jakarta Sans', sans-serif;
       overflow-x: hidden;
     }
 
     h1, h2, h3, .font-syne {
-      font-family: 'Space Grotesk', sans-serif;
+      font-family: 'Syne', sans-serif;
     }
 
     /* Multi-layered 3D SVG Icon Depth & Hover Lift */
@@ -183,50 +183,6 @@
     ::-webkit-scrollbar-thumb:hover {
       background: #7C3AED;
     }
-  
-    /* RAJON NEURAL — refined agency motion system */
-    :root {
-      --bg-abyss: #080D18;
-      --surface-card: rgba(17, 26, 43, 0.86);
-      --surface-elevated: rgba(23, 35, 57, 0.92);
-      --border-subtle: rgba(148, 163, 184, 0.18);
-      --accent-violet: #8B7CFF;
-      --accent-cyan: #42D6D0;
-      --accent-gold: #E8B86D;
-    }
-    .ambient-overlay {
-      background:
-        radial-gradient(ellipse at 14% 12%, rgba(66, 214, 208, .075), transparent 42%),
-        radial-gradient(ellipse at 88% 30%, rgba(139, 124, 255, .09), transparent 42%),
-        linear-gradient(180deg, rgba(8, 13, 24, .38), rgba(8, 13, 24, .82) 58%, rgba(8, 13, 24, .96));
-      animation: ambient-drift 22s ease-in-out infinite alternate;
-    }
-    @keyframes ambient-drift { from { transform: scale(1); } to { transform: scale(1.035) translate3d(0,-.5%,0); } }
-    .icon-3d { transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease; }
-    .icon-3d svg { transition: transform .45s cubic-bezier(.2,.8,.2,1); }
-    button:hover .icon-3d, a:hover .icon-3d { transform: translateY(-3px) rotate(-3deg); box-shadow: 0 9px 24px rgba(66,214,208,.12); }
-    button:hover .icon-3d svg, a:hover .icon-3d svg { transform: scale(1.08); }
-    .budget-currency { display:inline-flex; gap:5px; padding:4px; border:1px solid rgba(148,163,184,.22); border-radius:12px; background:rgba(8,13,24,.72); }
-    .budget-currency button { border:1px solid transparent; border-radius:9px; padding:8px 13px; color:#9CAFC4; font-size:12px; font-weight:800; transition:all .2s ease; }
-    .budget-currency button[aria-pressed="true"] { color:#07131B; background:linear-gradient(135deg,#66E0D4,#A7E8E0); box-shadow:0 5px 18px rgba(66,214,208,.18); }
-    .robot-stage { position:relative; display:flex; min-height:142px; align-items:center; justify-content:center; overflow:hidden; border:1px solid rgba(66,214,208,.12); border-radius:20px; background:radial-gradient(ellipse at 50% 80%,rgba(66,214,208,.10),transparent 58%),linear-gradient(135deg,rgba(16,29,47,.72),rgba(17,20,42,.45)); }
-    .robot-aura { position:absolute; width:116px; height:116px; border:1px solid rgba(66,214,208,.2); border-radius:50%; box-shadow:0 0 42px rgba(66,214,208,.10),inset 0 0 28px rgba(139,124,255,.08); animation:robot-aura 7s ease-in-out infinite; }
-    .robot-orbit { position:absolute; width:174px; height:52px; border:1px solid rgba(139,124,255,.28); border-radius:50%; transform:rotate(-18deg); animation:orbit-spin 16s linear infinite; }
-    .robot-orbit:after { content:""; position:absolute; width:7px; height:7px; top:6px; left:22px; border-radius:50%; background:#70E5DB; box-shadow:0 0 13px #70E5DB; }
-    .robot-mascot { position:relative; z-index:1; width:92px; filter:drop-shadow(0 12px 20px rgba(0,0,0,.3)); animation:robot-float 3.8s ease-in-out infinite; }
-    .robot-eye { transform-origin:center; animation:robot-blink 5.2s infinite; }
-    .robot-antenna { transform-origin:50% 100%; animation:antenna-wave 2.4s ease-in-out infinite; }
-    .robot-caption { position:absolute; right:14px; bottom:12px; color:#83A3B7; font-size:9px; font-weight:800; letter-spacing:.18em; text-transform:uppercase; }
-    @keyframes robot-float { 0%,100%{transform:translateY(2px)} 50%{transform:translateY(-7px)} }
-    @keyframes robot-blink { 0%,44%,48%,100%{transform:scaleY(1)} 46%{transform:scaleY(.12)} }
-    @keyframes antenna-wave { 0%,100%{transform:rotate(-5deg)} 50%{transform:rotate(7deg)} }
-    @keyframes orbit-spin { to{transform:rotate(342deg)} }
-    @keyframes robot-aura { 0%,100%{opacity:.55;transform:scale(.96)} 50%{opacity:1;transform:scale(1.05)} }
-    .form-control { width:100%; margin-top:8px; border:1px solid rgba(148,163,184,.24); border-radius:12px; background:#0B1423; padding:13px 15px; color:#F8FAFC; font:500 14px 'Manrope',sans-serif; outline:none; transition:border-color .2s,box-shadow .2s; }
-    .form-control:focus { border-color:#42D6D0; box-shadow:0 0 0 3px rgba(66,214,208,.11); }
-    .form-control::placeholder { color:#718096; }
-    @media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; scroll-behavior:auto !important; transition-duration:.01ms !important; } }
-
   </style>
 </head>
 <body class="antialiased selection:bg-violet-600 selection:text-white">
@@ -377,22 +333,6 @@
               <span class="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-[11px] font-bold text-emerald-300">
                 Production Ready
               </span>
-            </div>
-
-            <div class="robot-stage mt-5" aria-label="Animated RAJON NEURAL AI assistant illustration">
-              <div class="robot-aura" aria-hidden="true"></div><div class="robot-orbit" aria-hidden="true"></div>
-              <svg class="robot-mascot" viewBox="0 0 120 132" role="img" aria-label="Friendly AI robot">
-                <defs><linearGradient id="robotShell" x1="12" y1="10" x2="104" y2="120" gradientUnits="userSpaceOnUse"><stop stop-color="#E5F7F5"/><stop offset=".48" stop-color="#A8DCD9"/><stop offset="1" stop-color="#7786B8"/></linearGradient><linearGradient id="robotFace" x1="24" y1="34" x2="96" y2="88" gradientUnits="userSpaceOnUse"><stop stop-color="#172C43"/><stop offset="1" stop-color="#10172C"/></linearGradient></defs>
-                <g class="robot-antenna"><path d="M60 19V9" stroke="#7BE2D9" stroke-width="4" stroke-linecap="round"/><circle cx="60" cy="7" r="5" fill="#7BE2D9"/><circle cx="60" cy="7" r="2" fill="#F4FFFF"/></g>
-                <rect x="20" y="24" width="80" height="70" rx="24" fill="url(#robotShell)" stroke="#D7F7F2" stroke-opacity=".65" stroke-width="2"/>
-                <rect x="28" y="34" width="64" height="48" rx="16" fill="url(#robotFace)" stroke="#70DCD5" stroke-opacity=".55"/>
-                <g class="robot-eye"><ellipse cx="45" cy="55" rx="5.5" ry="7" fill="#72E6DD"/><ellipse cx="75" cy="55" rx="5.5" ry="7" fill="#72E6DD"/><circle cx="47" cy="53" r="1.7" fill="#FFFFFF"/><circle cx="77" cy="53" r="1.7" fill="#FFFFFF"/></g>
-                <path d="M48 70Q60 78 72 70" fill="none" stroke="#A6B8D6" stroke-width="2.5" stroke-linecap="round"/>
-                <rect x="11" y="47" width="10" height="25" rx="5" fill="#91C8C9"/><rect x="99" y="47" width="10" height="25" rx="5" fill="#91C8C9"/>
-                <path d="M38 96L31 112Q30 118 37 118H83Q90 118 89 112L82 96" fill="url(#robotShell)" stroke="#D7F7F2" stroke-opacity=".45" stroke-width="2"/>
-                <path d="M49 104H71" stroke="#4DBFB9" stroke-width="4" stroke-linecap="round"/><circle cx="60" cy="104" r="3" fill="#F2FFFF"/>
-              </svg>
-              <span class="robot-caption">Your AI systems, engineered</span>
             </div>
 
             <div class="mt-5 space-y-3.5">
@@ -1436,15 +1376,13 @@
                 </select>
               </div>
 
-              <!-- Estimated Budget: free entry + explicit currency selector -->
+              <!-- Estimated Budget (Dynamically Synced to BDT/USD) -->
               <div>
                 <label for="budget" class="block text-xs font-bold uppercase tracking-wider text-slate-300">Estimated Budget *</label>
-                <div class="budget-currency mt-2" role="group" aria-label="Budget currency">
-                  <button type="button" id="form-budget-usd" onclick="setCurrency('USD')" aria-pressed="true">USD $</button>
-                  <button type="button" id="form-budget-bdt" onclick="setCurrency('BDT')" aria-pressed="false">BDT ৳</button>
-                </div>
-                <input type="text" id="budget" name="budget" required maxlength="100" inputmode="decimal" autocomplete="off" placeholder="Enter any amount (e.g. 500 or 25000)" class="form-control" />
-                <p class="mt-2 text-[11px] text-slate-500">Enter your own amount. No fixed budget ranges.</p>
+                <select id="budget" name="budget" required
+                  class="mt-2 w-full rounded-xl border border-slate-700 bg-[#0B1120] px-4 py-3 text-sm text-white focus:border-cyan-400 focus:outline-none">
+                  <!-- Populated dynamically by JS -->
+                </select>
               </div>
             </div>
 
@@ -1551,9 +1489,25 @@
     // 1. CONFIGURATION & STATE
     // =========================================================================
     // Optional: Paste your n8n Webhook URL here to receive form leads directly in n8n + Google Sheets
-    const N8N_WEBHOOK_URL = "https://conceded-overarch-written.ngrok-free.dev/webhook/rajon-neural-inquiry";
+    const N8N_WEBHOOK_URL = "";
 
     let currentCurrency = 'USD'; // 'USD' or 'BDT'
+
+    const BUDGET_OPTIONS = {
+      USD: [
+        "Under $200",
+        "$200 – $500",
+        "$500 – $1,000",
+        "$1,000 – $3,000",
+        "$3,000+"
+      ],
+      BDT: [
+        "Under ৳15,000",
+        "৳15,000 – ৳40,000",
+        "৳40,000 – ৳80,000",
+        "৳80,000+"
+      ]
+    };
 
     const SERVICES_DATA = {
       automation: {
@@ -1719,15 +1673,22 @@
         el.textContent = currency === 'BDT' ? el.getAttribute('data-price-bdt') : el.getAttribute('data-price-usd');
       });
 
-      // Keep the manual budget field free-entry; only the currency changes.
+      // Update Inquiry Form Budget Options & Badge
+      const budgetSelect = document.getElementById('budget');
       const badge = document.getElementById('form-currency-badge');
-      if (badge) badge.textContent = currency === 'BDT' ? 'Budget Currency: BDT (৳)' : 'Budget Currency: USD ($)';
-      const budgetInput = document.getElementById('budget');
-      if (budgetInput) budgetInput.placeholder = currency === 'BDT' ? 'Enter any amount in BDT (e.g. 25000)' : 'Enter any amount in USD (e.g. 500)';
-      const formUsd = document.getElementById('form-budget-usd');
-      const formBdt = document.getElementById('form-budget-bdt');
-      if (formUsd) formUsd.setAttribute('aria-pressed', String(currency === 'USD'));
-      if (formBdt) formBdt.setAttribute('aria-pressed', String(currency === 'BDT'));
+      if (badge) {
+        badge.textContent = currency === 'BDT' ? 'Budget Currency: BDT (৳)' : 'Budget Currency: USD ($)';
+      }
+
+      if (budgetSelect) {
+        budgetSelect.innerHTML = '<option value="">Select estimated budget...</option>';
+        BUDGET_OPTIONS[currency].forEach(range => {
+          const opt = document.createElement('option');
+          opt.value = range;
+          opt.textContent = range;
+          budgetSelect.appendChild(opt);
+        });
+      }
     }
 
     // =========================================================================
@@ -1908,76 +1869,81 @@
       e.preventDefault();
       const feedback = document.getElementById('form-feedback');
       const submitBtn = document.getElementById('submit-btn');
-      const rawBudget = document.getElementById('budget').value.trim();
-      const fullName = document.getElementById('fullName').value.trim();
-      const email = document.getElementById('email').value.trim();
-      const description = document.getElementById('description').value.trim();
+
       const payload = {
-        full_name: fullName,
-        email,
+        inquiryId: 'RN-' + Date.now().toString().slice(-6),
+        submissionDate: new Date().toISOString(),
+        fullName: document.getElementById('fullName').value.trim(),
+        email: document.getElementById('email').value.trim(),
         company: document.getElementById('company').value.trim(),
         country: document.getElementById('country').value.trim(),
-        service: document.getElementById('service').value,
-        budget: (currentCurrency === 'BDT' ? 'BDT ৳ ' : 'USD $ ') + rawBudget,
-        currency: currentCurrency,
-        description,
-        contact_method: document.getElementById('contactMethod').value,
-        source: 'RAJON NEURAL website',
-        inquiry_id: 'RN-' + Date.now().toString().slice(-6),
-        submission_date: new Date().toISOString()
+        requestedService: document.getElementById('service').value,
+        projectBudget: document.getElementById('budget').value,
+        preferredContactMethod: document.getElementById('contactMethod').value,
+        projectDescription: document.getElementById('description').value.trim(),
+        leadStatus: 'New',
+        priority: 'Medium'
       };
 
+      // Client-Side Validation
       const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payload.email);
-      if (!payload.full_name || !emailValid || !payload.company || !payload.country || !payload.service || !rawBudget || !payload.description || payload.description.length < 10) {
+      if (!payload.fullName || !emailValid || !payload.company || !payload.country || !payload.requestedService || !payload.projectBudget || !payload.projectDescription) {
         feedback.className = 'mt-5 rounded-2xl border border-rose-500/40 bg-rose-500/15 p-4 text-xs text-rose-200 sm:text-sm';
-        feedback.textContent = 'Please complete all required fields. Enter a valid email and a project description of at least 10 characters.';
-        feedback.classList.remove('hidden');
-        return;
-      }
-
-      if (!N8N_WEBHOOK_URL) {
-        feedback.className = 'mt-5 rounded-2xl border border-amber-500/40 bg-amber-500/15 p-4 text-xs text-amber-200 sm:text-sm';
-        feedback.textContent = 'The inquiry connection is not configured yet. Please contact rajonfrelancer@gmail.com.';
+        feedback.innerHTML = '<strong>Please complete all required fields</strong> with a valid business email address before submitting.';
         feedback.classList.remove('hidden');
         return;
       }
 
       submitBtn.disabled = true;
       submitBtn.classList.add('opacity-70');
-      submitBtn.querySelector('span').textContent = 'Sending inquiry...';
-      feedback.classList.add('hidden');
 
       try {
-        const response = await fetch(N8N_WEBHOOK_URL, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload)
-        });
-        let result = {};
-        try { result = await response.json(); } catch (_) { result = {}; }
-        if (!response.ok || result.success === false) {
-          const reason = Array.isArray(result.errors) ? result.errors.join(', ') : (result.message || 'Please review your inquiry details.');
-          throw new Error(reason);
+        if (N8N_WEBHOOK_URL) {
+          const response = await fetch(N8N_WEBHOOK_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          if (!response.ok) throw new Error('Webhook request failed');
         }
 
-        feedback.className = 'mt-5 rounded-2xl border border-emerald-400/35 bg-emerald-400/10 p-4 text-xs text-emerald-100 sm:text-sm';
-        feedback.innerHTML = '<p class="font-bold text-emerald-300">Inquiry received successfully.</p><p class="mt-1">Thank you, ' + escapeHtml(payload.full_name) + '. Your project details have been sent to our team. We will contact you through your preferred channel.</p>';
+        const subject = encodeURIComponent(`[RAJON NEURAL Inquiry ${payload.inquiryId}] ${payload.requestedService} — ${payload.company}`);
+        const body = encodeURIComponent(
+          `Inquiry ID: ${payload.inquiryId}\n` +
+          `Full Name: ${payload.fullName}\n` +
+          `Business Email: ${payload.email}\n` +
+          `Company: ${payload.company}\n` +
+          `Country: ${payload.country}\n` +
+          `Requested Service: ${payload.requestedService}\n` +
+          `Estimated Budget: ${payload.projectBudget}\n` +
+          `Preferred Contact Method: ${payload.preferredContactMethod}\n\n` +
+          `Project Description:\n${payload.projectDescription}`
+        );
+
+        feedback.className = 'mt-5 rounded-2xl border border-emerald-500/40 bg-emerald-500/15 p-4 text-xs text-emerald-100 sm:text-sm';
+        feedback.innerHTML = `
+          <p class="font-bold text-emerald-300">Inquiry Prepared (${payload.inquiryId}) — Ready for Dispatch</p>
+          <p class="mt-1">Thank you, <strong>${payload.fullName}</strong>. Click below to send your formatted inquiry directly to <strong>rajonfrelancer@gmail.com</strong> (or connect your live n8n Webhook URL in <code>N8N_WEBHOOK_URL</code> for silent background CRM sync).</p>
+          <div class="mt-3 flex flex-wrap gap-2.5">
+            <a href="mailto:rajonfrelancer@gmail.com?subject=${subject}&body=${body}" class="btn-primary inline-flex items-center rounded-xl px-4 py-2 text-xs font-bold">
+              Send via Email Client ↗
+            </a>
+            <button type="button" onclick="copyInquirySummary('${payload.inquiryId}')" class="btn-secondary rounded-xl px-4 py-2 text-xs font-bold">
+              Copy Inquiry Details
+            </button>
+          </div>
+        `;
         feedback.classList.remove('hidden');
-        this.reset();
+        window._lastInquiryText = decodeURIComponent(body);
       } catch (err) {
-        feedback.className = 'mt-5 rounded-2xl border border-rose-400/35 bg-rose-400/10 p-4 text-xs text-rose-100 sm:text-sm';
-        feedback.textContent = 'We could not submit your inquiry: ' + (err.message || 'Connection error') + '. Please try again or email rajonfrelancer@gmail.com.';
+        feedback.className = 'mt-5 rounded-2xl border border-amber-500/40 bg-amber-500/15 p-4 text-xs text-amber-200 sm:text-sm';
+        feedback.innerHTML = 'We could not reach the automated webhook endpoint. Please email your inquiry directly to <a href="mailto:rajonfrelancer@gmail.com" class="underline font-bold">rajonfrelancer@gmail.com</a>.';
         feedback.classList.remove('hidden');
       } finally {
         submitBtn.disabled = false;
         submitBtn.classList.remove('opacity-70');
-        submitBtn.querySelector('span').textContent = 'Submit Project Inquiry';
       }
     });
-
-    function escapeHtml(value) {
-      return String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-    }
 
     function copyInquirySummary(id) {
       if (!window._lastInquiryText) return;
@@ -2009,7 +1975,7 @@
         scene.add(group);
 
         // Generate 3D Neural Nodes on a layered spherical constellation
-        const nodeCount = window.innerWidth < 768 ? 24 : 38;
+        const nodeCount = window.innerWidth < 768 ? 55 : 95;
         const positions = [];
         const nodeGeometry = new THREE.SphereGeometry(0.16, 12, 12);
         const cyanMat = new THREE.MeshBasicMaterial({ color: 0x06b6d4 });
@@ -2050,7 +2016,7 @@
         const lineMat = new THREE.LineBasicMaterial({
           color: 0x6366f1,
           transparent: true,
-          opacity: 0.12
+          opacity: 0.22
         });
         const lineSegments = new THREE.LineSegments(lineGeo, lineMat);
         group.add(lineSegments);
@@ -2061,7 +2027,7 @@
           color: 0x22d3ee,
           wireframe: true,
           transparent: true,
-          opacity: 0.10
+          opacity: 0.16
         });
         const coreMesh = new THREE.Mesh(coreGeo, coreMat);
         group.add(coreMesh);

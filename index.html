@@ -1,207 +1,2162 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#06080D">
-<meta name="description" content="RAJON NEURAL designs AI agents, business automation and custom software for businesses in Bangladesh and worldwide.">
-<title>RAJON NEURAL — BEYOND THE ORDINARY.</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:dark;--bg:#06080D;--panel:#0D111A;--panel2:#111827;--line:rgba(255,255,255,.12);--white:#F7F9FC;--muted:#A5AFBF;--soft:#D4DBE7;--blue:#818CF8;--cyan:#67E8F9;--green:#86EFAC;--display:'Space Grotesk',sans-serif;--body:'Inter',sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--bg);color:var(--white);font-family:var(--body);overflow-x:hidden}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button,a{ -webkit-tap-highlight-color:transparent}.wrap{width:min(1160px,calc(100% - 44px));margin-inline:auto}.site{position:relative;z-index:2;overflow:clip;background:linear-gradient(180deg,rgba(6,8,13,.32),rgba(6,8,13,.82) 34%,rgba(6,8,13,.94))}#universe{position:fixed!important;inset:0!important;width:100vw!important;height:100dvh!important;z-index:0!important;pointer-events:none;opacity:.66}body:before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at 72% 8%,rgba(99,102,241,.13),transparent 38%),linear-gradient(180deg,rgba(6,8,13,.18),rgba(6,8,13,.5) 52%,rgba(6,8,13,.8))}
-header{height:78px;position:sticky;top:0;z-index:50;background:rgba(6,8,13,.84);backdrop-filter:blur(22px);border-bottom:1px solid var(--line)}nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font:700 15px var(--display);letter-spacing:.08em;white-space:nowrap}.brandmark{width:35px;height:35px;border:1px solid rgba(129,140,248,.6);border-radius:12px;display:grid;place-items:center;color:var(--cyan);background:linear-gradient(145deg,rgba(129,140,248,.2),rgba(103,232,249,.04));font:700 12px var(--display)}.navlinks{display:flex;align-items:center;gap:22px;color:#C0C9D7;font-size:12px}.navlinks a:hover{color:#fff}.navright{display:flex;align-items:center;gap:10px}.currency{display:flex;align-items:center;padding:4px;border:1px solid rgba(255,255,255,.22);border-radius:30px;background:rgba(255,255,255,.06)}.currency button{border:0;background:transparent;color:#CBD5E1;padding:8px 10px;border-radius:22px;font-size:10px;font-weight:700;cursor:pointer}.currency button.active{background:#E8EEFF;color:#111827}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:12px 18px;border-radius:11px;border:1px solid rgba(255,255,255,.32);font-size:12px;font-weight:700;color:#fff;background:rgba(255,255,255,.08);cursor:pointer;transition:transform .22s,border-color .22s,background .22s,box-shadow .22s}.btn:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.6);background:rgba(255,255,255,.14)}.btn.primary{background:linear-gradient(110deg,#6366F1,#0891B2);border:1px solid rgba(165,180,252,.7);color:#fff;box-shadow:0 8px 28px rgba(79,70,229,.22)}.btn.primary:hover{background:linear-gradient(110deg,#7477FF,#0EA5C4);box-shadow:0 12px 35px rgba(79,70,229,.35)}.btn.small{min-height:40px;padding:10px 14px}.mobile-toggle{display:none;border:1px solid var(--line);background:#111827;color:white;border-radius:9px;padding:9px 12px}
-.hero{min-height:680px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:42px;padding:80px 0 86px}.hero-copy{position:relative;z-index:3;min-width:0}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(129,140,248,.45);background:rgba(129,140,248,.1);color:#D8DCFF;border-radius:30px;padding:9px 14px;font-size:10px;font-weight:700;letter-spacing:.13em}.eyebrow:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px var(--cyan)}h1,h2,h3,h4{font-family:var(--display)}h1{font-size:clamp(46px,6vw,75px);line-height:1.055;letter-spacing:-.065em;margin:24px 0 20px;max-width:700px;text-wrap:balance}h1 span{background:linear-gradient(100deg,#B8C2FF,#67E8F9);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-copy>p{font-size:15px;line-height:1.9;color:#B5C0D0;max-width:570px;margin:0}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}.hero-note{font-size:11px;color:#9AA6B8;margin-top:25px}.hero-note b{color:#E5EAF3;font-weight:600}.visual{height:490px;position:relative;border:1px solid rgba(255,255,255,.16);border-radius:28px;background:radial-gradient(circle at 50% 48%,rgba(99,102,241,.2),transparent 60%),rgba(8,12,22,.52);overflow:hidden;box-shadow:inset 0 1px rgba(255,255,255,.08),0 35px 100px rgba(0,0,0,.28);isolation:isolate}#world{position:absolute;inset:0;width:100%;height:100%;display:block}.visual-chip{position:absolute;padding:12px 14px;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:rgba(8,13,24,.88);backdrop-filter:blur(14px);font-size:10px;color:#F1F5F9;box-shadow:0 10px 35px rgba(0,0,0,.25)}.visual-chip small{display:block;color:#A9B5C6;font-size:9px;margin-top:5px}.chip-a{top:12%;left:5%}.chip-b{right:4%;top:27%}.chip-c{bottom:11%;left:9%}.visual-label{position:absolute;bottom:19px;right:20px;font:9px var(--display);letter-spacing:.16em;color:#C7D2FE}.stack{border-block:1px solid var(--line);padding:22px 0;background:rgba(7,10,17,.48);overflow:hidden}.stack-label{text-align:center;color:#AAB4C3;font-size:10px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:17px}.stack-list{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}.stack-list span{font:600 11px var(--display);color:#D4DBE7;padding:8px 12px;border:1px solid rgba(255,255,255,.12);border-radius:30px;background:rgba(255,255,255,.035)}
-.section{padding:105px 0;position:relative}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}.kicker{color:#A5B4FC;font:700 10px var(--display);letter-spacing:.18em;text-transform:uppercase}.section-head h2,.closing h2{font-size:clamp(36px,4.5vw,56px);line-height:1.1;letter-spacing:-.055em;margin:13px 0 0;text-wrap:balance}.section-head>p{max-width:430px;color:#AEB9C9;font-size:13px;line-height:1.85;margin:0}.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.panel{border:1px solid var(--line);border-radius:20px;background:rgba(13,17,26,.86);padding:28px;box-shadow:inset 0 1px rgba(255,255,255,.035)}.panel h3{font-size:20px;margin:0 0 12px}.panel p{color:#B2BDCC;font-size:12px;line-height:1.9;margin:0}.mission-stack{display:grid;gap:14px}.mission-stack .panel{padding:22px}.mission-stack h3{font-size:16px}.mini-label{color:#A5B4FC;font-size:9px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;margin-bottom:10px}
-.services-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.service{padding:27px;border:1px solid var(--line);border-radius:20px;background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(99,102,241,.13),transparent 44%),linear-gradient(145deg,rgba(17,24,39,.92),rgba(13,17,26,.88));position:relative;overflow:hidden;transition:transform .2s,border-color .2s,box-shadow .2s}.service:hover{border-color:rgba(129,140,248,.65);box-shadow:0 22px 55px rgba(79,70,229,.14)}.service-top{display:flex;justify-content:space-between;align-items:center;gap:15px}.service-icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(129,140,248,.15);border:1px solid rgba(129,140,248,.25);color:#D6DCFF;font-size:20px}.service-number{font:600 10px var(--display);color:#A5B4FC;letter-spacing:.12em}.service h3{font-size:22px;margin:22px 0 9px;letter-spacing:-.035em}.service-desc{font-size:12px;color:#C0CAD8;line-height:1.8;min-height:44px}.problem{border-top:1px solid rgba(255,255,255,.1);margin-top:18px;padding-top:15px;color:#AEB9C9;font-size:11px;line-height:1.75}.problem b{color:#E7ECF5}.feature-tags{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0 20px}.feature-tags span{font-size:9px;color:#D4DBE7;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.04);padding:7px 9px;border-radius:30px}.service-bottom{display:flex;align-items:center;justify-content:space-between;gap:14px}.starting{font-size:10px;color:#AEB9C9}.starting strong{display:block;color:#fff;font:600 21px var(--display);margin-top:4px}.service-bottom .btn{white-space:nowrap}
-.industry-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.industry{padding:21px;border:1px solid var(--line);border-radius:16px;background:rgba(13,17,26,.8);min-height:125px;transition:.2s}.industry:hover{border-color:rgba(103,232,249,.45);transform:translateY(-3px)}.industry .emoji{font-size:19px}.industry h3{font-size:13px;margin:14px 0 0;line-height:1.45}.market-note{margin-top:18px;padding:16px 19px;border:1px solid rgba(255,255,255,.12);border-radius:14px;color:#B7C2D1;font-size:11px;line-height:1.8;background:rgba(255,255,255,.03)}
-.timeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.step{padding:23px;border:1px solid var(--line);border-radius:17px;background:rgba(13,17,26,.84);min-height:185px}.step-no{font:700 11px var(--display);color:#A5B4FC;letter-spacing:.12em}.step h3{font-size:17px;margin:22px 0 8px}.step p{font-size:11px;line-height:1.8;color:#B2BDCC;margin:0}.step .sub{display:inline-block;margin-top:12px;color:#D9E1ED;font-size:10px;background:rgba(129,140,248,.1);border:1px solid rgba(129,140,248,.25);border-radius:8px;padding:7px 9px}
-.projects-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.project{border:1px solid var(--line);border-radius:19px;overflow:hidden;background:rgba(13,17,26,.9);display:flex;flex-direction:column}.project-art{height:160px;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 50%,rgba(99,102,241,.25),transparent 60%),linear-gradient(135deg,#10182A,#0A0F19)}.project-art:before,.project-art:after{content:"";position:absolute;border:1px solid rgba(165,180,252,.32);border-radius:50%;width:150px;height:150px;transform:rotateX(65deg)}.project-art:after{width:210px;height:210px;border-color:rgba(103,232,249,.18)}.project-symbol{position:relative;z-index:1;font-size:39px;color:#D8DEFF;text-shadow:0 0 25px rgba(129,140,248,.7)}.project-body{padding:22px;display:flex;flex-direction:column;flex:1}.demo-label{display:inline-flex;align-self:flex-start;font-size:8px;font-weight:700;letter-spacing:.12em;color:#C7D2FE;border:1px solid rgba(129,140,248,.35);background:rgba(129,140,248,.1);padding:6px 8px;border-radius:20px}.project h3{font-size:17px;line-height:1.35;margin:14px 0 9px}.project p{font-size:11px;line-height:1.8;color:#B2BDCC;margin:0 0 15px}.project .btn{margin-top:auto;width:100%}
-.pricing-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}.price-card{position:relative;padding:26px;border:1px solid rgba(255,255,255,.17);border-radius:20px;background:rgba(13,17,26,.95);display:flex;flex-direction:column;min-width:0}.price-card.popular{border-color:rgba(129,140,248,.8);background:linear-gradient(155deg,rgba(40,38,91,.72),rgba(13,17,26,.97) 65%);box-shadow:0 0 0 1px rgba(129,140,248,.15),0 20px 55px rgba(79,70,229,.13)}.popular-tag{position:absolute;right:17px;top:17px;font-size:8px;font-weight:700;color:#E0E7FF;background:rgba(99,102,241,.24);border:1px solid rgba(165,180,252,.3);padding:7px 9px;border-radius:30px}.price-card h3{font-size:18px;margin:0 0 12px;padding-right:5px}.price{font:600 37px/1.25 var(--display);letter-spacing:-.05em;white-space:nowrap}.price small{font:400 10px var(--body);color:#AEB9C9;letter-spacing:0}.price-card>p{font-size:11px;line-height:1.8;color:#B2BDCC;min-height:43px}.features{padding:17px 0;list-style:none;margin:0 0 18px;border-top:1px solid var(--line);flex:1}.features li{font-size:10px;color:#D5DCE7;padding:7px 0;line-height:1.6}.features li:before{content:"✓";color:var(--cyan);margin-right:9px}.price-card .btn{width:100%}.service-prices{margin-top:38px;border:1px solid var(--line);border-radius:18px;background:rgba(13,17,26,.86);overflow:hidden}.service-prices h3{font-size:17px;padding:22px 23px;margin:0;border-bottom:1px solid var(--line)}.price-table{width:100%;border-collapse:collapse}.price-table th,.price-table td{text-align:left;padding:15px 22px;border-bottom:1px solid rgba(255,255,255,.08);font-size:11px}.price-table th{color:#A5B4FC;font-size:9px;letter-spacing:.1em;text-transform:uppercase}.price-table td{color:#DCE3ED}.price-table tr:last-child td{border-bottom:0}.cost-policy{display:flex;gap:14px;margin-top:16px;padding:18px;border:1px solid rgba(251,191,36,.28);border-radius:15px;background:rgba(120,78,12,.12);color:#FDE7B0;font-size:11px;line-height:1.8}.cost-policy b{display:block;color:#FFF1C7;margin-bottom:3px}
-.maintenance-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.maintenance{padding:24px;border:1px solid var(--line);border-radius:18px;background:rgba(13,17,26,.88)}.maintenance h3{font-size:17px;margin:0 0 9px}.maintenance .price{font-size:31px}.maintenance p{color:#B5C0CF;font-size:11px;line-height:1.8;min-height:40px}.maintenance ul{padding-left:17px;color:#D6DEEA;font-size:10px;line-height:2.1}
-.why-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.why{padding:22px;border:1px solid var(--line);border-radius:17px;background:rgba(13,17,26,.85)}.why .num{font:700 10px var(--display);color:#A5B4FC}.why h3{font-size:15px;margin:18px 0 8px}.why p{font-size:10px;line-height:1.8;color:#B2BDCC;margin:0}
-.faq-list{display:grid;gap:10px;max-width:920px;margin:0 auto}.faq-list details{border:1px solid rgba(255,255,255,.15);border-radius:14px;background:rgba(13,17,26,.92);padding:0 19px}.faq-list summary{cursor:pointer;list-style:none;padding:19px 32px 19px 0;color:#F7F9FC;font:600 13px var(--display);position:relative;line-height:1.5}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary:after{content:"+";position:absolute;right:2px;top:15px;color:#A5B4FC;font:500 22px var(--body)}.faq-list details[open] summary:after{content:"−"}.faq-list details p{margin:0;padding:0 0 19px;color:#B8C3D2;font-size:11px;line-height:1.85;max-width:800px}
-.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:20px;align-items:start}.contact-copy{padding:10px 0}.contact-copy h2{font-size:clamp(37px,4vw,52px);line-height:1.1;letter-spacing:-.05em;margin:15px 0}.contact-copy p{font-size:12px;line-height:1.9;color:#B2BDCC;max-width:390px}.contact-email{display:inline-block;margin-top:17px;color:#DCE7FF;font-size:12px;border-bottom:1px solid rgba(165,180,252,.4);padding-bottom:5px}.inquiry{padding:25px;border:1px solid rgba(255,255,255,.17);border-radius:20px;background:rgba(13,17,26,.96);display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:7px;min-width:0}.field.full{grid-column:1/-1}.field label{font-size:10px;font-weight:600;color:#DDE5F0}.field input,.field select,.field textarea{width:100%;min-height:45px;padding:12px 13px;border-radius:10px;border:1px solid rgba(255,255,255,.17);background:#080D16;color:#F7F9FC;font-size:11px;outline:none}.field textarea{min-height:115px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{border-color:#818CF8;box-shadow:0 0 0 3px rgba(129,140,248,.12)}.field select option{background:#0D111A;color:#fff}.form-status{grid-column:1/-1;font-size:11px;line-height:1.7;color:#C7D2FE;min-height:18px}.inquiry .btn{grid-column:1/-1;width:100%}.form-note{grid-column:1/-1;font-size:9px;color:#9EABBD;line-height:1.7;margin:0}
-.footer{border-top:1px solid var(--line);padding:28px 0 36px;display:flex;justify-content:space-between;align-items:center;gap:20px;color:#AAB5C4;font-size:10px;position:relative;z-index:2}.footer-brand{font:700 13px var(--display);color:white;letter-spacing:.08em}.footer-links{display:flex;gap:18px;flex-wrap:wrap}.footer a:hover{color:#fff}
-.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.78);z-index:100;align-items:center;justify-content:center;padding:18px;backdrop-filter:blur(8px)}.modal.open{display:flex}.modal-card{width:min(650px,100%);max-height:min(82vh,760px);overflow:auto;padding:28px;border:1px solid rgba(255,255,255,.22);border-radius:20px;background:#0D111A;position:relative;box-shadow:0 25px 100px rgba(0,0,0,.6)}.modal-close{position:absolute;right:16px;top:13px;background:rgba(255,255,255,.08);border:1px solid var(--line);color:white;width:34px;height:34px;border-radius:9px;font-size:20px;cursor:pointer}.modal-card h3{font-size:24px;margin:0 45px 12px 0}.modal-card p,.modal-card li{font-size:11px;line-height:1.85;color:#B8C3D2}.modal-card h4{font-size:13px;margin:20px 0 7px;color:#E9EEFA}.modal-card ul{padding-left:18px}.modal-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-.reveal{opacity:0;transform:translateY(25px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.75,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}
-@media(max-width:950px){.navlinks{gap:13px}.navlinks a{font-size:10px}.hero{grid-template-columns:1fr;gap:30px;padding-top:60px}.hero-copy{max-width:760px}.visual{height:430px}.industry-grid,.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.projects-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-grid{grid-template-columns:1fr}.contact-copy p{max-width:650px}}
-@media(max-width:700px){header{height:70px}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;padding:17px 22px 20px;background:#0A0E17;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.navright .nav-cta{display:none}.mobile-toggle{display:block}.brand{font-size:13px}.wrap{width:min(100% - 34px,1160px)}.hero{padding:52px 0 62px;min-height:0}h1{font-size:clamp(42px,11vw,58px)}.hero-copy>p{font-size:13px}.visual{height:340px}.visual-chip{font-size:8px;padding:9px 10px}.visual-chip small{font-size:8px}.section{padding:75px 0}.section-head{align-items:flex-start;flex-direction:column;gap:15px}.section-head h2{font-size:39px}.services-grid,.timeline,.pricing-grid,.maintenance-grid,.projects-grid{grid-template-columns:1fr}.service{padding:23px}.industry-grid,.why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.about-grid{grid-template-columns:1fr}.price-table th,.price-table td{padding:12px 10px;font-size:9px}.price-table th{font-size:8px}.cost-policy{font-size:10px}.inquiry{grid-template-columns:1fr;padding:19px}.field.full{grid-column:auto}.inquiry .btn,.form-status,.form-note{grid-column:1}.footer{align-items:flex-start;flex-direction:column}.footer-links{gap:13px}.stack-list{justify-content:flex-start;overflow:hidden}.stack-list span{white-space:nowrap}.modal-card{padding:23px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}#universe{opacity:.2}}
- .budget-currency{display:inline-flex;margin:8px 0 10px;background:#f3f4f6;border-color:#d1d5db}.budget-currency button{color:#475569}.budget-currency button.active{background:#172554;color:#fff}.field-hint{display:block;margin-top:7px;color:#94a3b8;font-size:11px;line-height:1.5}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RAJON NEURAL — BEYOND THE ORDINARY. | AI Automation &amp; Custom Software Agency</title>
+  <meta name="description" content="RAJON NEURAL designs intelligent AI agents, automates business operations, and develops custom software for businesses in Bangladesh and worldwide." />
+
+  <!-- Google Fonts: Syne (Display Headings) & Plus Jakarta Sans (Body & UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Space Grotesk', 'sans-serif'],
+            sans: ['Manrope', 'sans-serif'],
+          },
+          colors: {
+            abyss: '#070B14',
+            surface: '#10172A',
+            elevated: '#162038',
+            violetGlow: '#8B5CF6',
+            cyanGlow: '#06B6D4',
+            goldGlow: '#F59E0B',
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Three.js r128 for Full-Viewport Interactive 3D Neural Network -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <style>
+    :root {
+      --bg-abyss: #070B14;
+      --surface-card: rgba(15, 23, 42, 0.8);
+      --surface-elevated: rgba(21, 31, 56, 0.88);
+      --border-subtle: rgba(148, 163, 184, 0.16);
+      --accent-violet: #8B5CF6;
+      --accent-cyan: #22D3EE;
+      --accent-gold: #FBBF24;
+    }
+
+    body {
+      background-color: var(--bg-abyss);
+      color: #F8FAFC;
+      font-family: 'Manrope', sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-syne {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    /* Multi-layered 3D SVG Icon Depth & Hover Lift */
+    .icon-3d {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 1rem;
+      background: linear-gradient(145deg, rgba(21, 31, 56, 0.96), rgba(7, 11, 20, 0.98));
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.2),
+        0 10px 24px -8px rgba(6, 182, 212, 0.28),
+        0 4px 10px rgba(0, 0, 0, 0.5);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+
+    .group:hover .icon-3d,
+    .icon-3d:hover {
+      transform: translateY(-3px) scale(1.05);
+      border-color: rgba(34, 211, 238, 0.6);
+      box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, 0.32),
+        0 16px 32px -8px rgba(139, 92, 246, 0.42);
+    }
+
+    /* Full-Viewport 3D Canvas */
+    #neural-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    /* Ambient Radial Vignette for Text Legibility */
+    .ambient-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 18% 20%, rgba(139, 92, 246, 0.14), transparent 45%),
+        radial-gradient(circle at 82% 72%, rgba(6, 182, 212, 0.12), transparent 48%),
+        linear-gradient(180deg, rgba(7, 11, 20, 0.55) 0%, rgba(7, 11, 20, 0.84) 55%, rgba(7, 11, 20, 0.94) 100%);
+    }
+
+    /* Glass Cards & 3D Tilt */
+    .glass-card {
+      background: rgba(16, 23, 42, 0.76);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+      transform-style: preserve-3d;
+    }
+
+    .glass-card:hover {
+      border-color: rgba(139, 92, 246, 0.48);
+      box-shadow: 0 20px 45px -15px rgba(6, 182, 212, 0.18), 0 0 0 1px rgba(139, 92, 246, 0.25);
+    }
+
+    /* Gradient Text */
+    .text-gradient {
+      background: linear-gradient(135deg, #F8FAFC 15%, #38BDF8 55%, #A78BFA 95%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Primary Gradient CTA */
+    .btn-primary {
+      background: linear-gradient(135deg, #7C3AED 0%, #0891B2 100%);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 10px 28px -6px rgba(124, 58, 237, 0.5);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.08);
+      box-shadow: 0 14px 34px -6px rgba(6, 182, 212, 0.55);
+    }
+
+    /* High-Contrast Secondary CTA */
+    .btn-secondary {
+      background: rgba(22, 32, 56, 0.85);
+      color: #F8FAFC;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      transition: all 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(139, 92, 246, 0.18);
+      border-color: #38BDF8;
+      color: #FFFFFF;
+      transform: translateY(-2px);
+    }
+
+    /* Scroll Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #070B14;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1E293B;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #7C3AED;
+    }
+  
+    /* RAJON NEURAL — refined agency motion system */
+    :root {
+      --bg-abyss: #080D18;
+      --surface-card: rgba(17, 26, 43, 0.86);
+      --surface-elevated: rgba(23, 35, 57, 0.92);
+      --border-subtle: rgba(148, 163, 184, 0.18);
+      --accent-violet: #8B7CFF;
+      --accent-cyan: #42D6D0;
+      --accent-gold: #E8B86D;
+    }
+    .ambient-overlay {
+      background:
+        radial-gradient(ellipse at 14% 12%, rgba(66, 214, 208, .075), transparent 42%),
+        radial-gradient(ellipse at 88% 30%, rgba(139, 124, 255, .09), transparent 42%),
+        linear-gradient(180deg, rgba(8, 13, 24, .38), rgba(8, 13, 24, .82) 58%, rgba(8, 13, 24, .96));
+      animation: ambient-drift 22s ease-in-out infinite alternate;
+    }
+    @keyframes ambient-drift { from { transform: scale(1); } to { transform: scale(1.035) translate3d(0,-.5%,0); } }
+    .icon-3d { transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease; }
+    .icon-3d svg { transition: transform .45s cubic-bezier(.2,.8,.2,1); }
+    button:hover .icon-3d, a:hover .icon-3d { transform: translateY(-3px) rotate(-3deg); box-shadow: 0 9px 24px rgba(66,214,208,.12); }
+    button:hover .icon-3d svg, a:hover .icon-3d svg { transform: scale(1.08); }
+    .budget-currency { display:inline-flex; gap:5px; padding:4px; border:1px solid rgba(148,163,184,.22); border-radius:12px; background:rgba(8,13,24,.72); }
+    .budget-currency button { border:1px solid transparent; border-radius:9px; padding:8px 13px; color:#9CAFC4; font-size:12px; font-weight:800; transition:all .2s ease; }
+    .budget-currency button[aria-pressed="true"] { color:#07131B; background:linear-gradient(135deg,#66E0D4,#A7E8E0); box-shadow:0 5px 18px rgba(66,214,208,.18); }
+    .robot-stage { position:relative; display:flex; min-height:142px; align-items:center; justify-content:center; overflow:hidden; border:1px solid rgba(66,214,208,.12); border-radius:20px; background:radial-gradient(ellipse at 50% 80%,rgba(66,214,208,.10),transparent 58%),linear-gradient(135deg,rgba(16,29,47,.72),rgba(17,20,42,.45)); }
+    .robot-aura { position:absolute; width:116px; height:116px; border:1px solid rgba(66,214,208,.2); border-radius:50%; box-shadow:0 0 42px rgba(66,214,208,.10),inset 0 0 28px rgba(139,124,255,.08); animation:robot-aura 7s ease-in-out infinite; }
+    .robot-orbit { position:absolute; width:174px; height:52px; border:1px solid rgba(139,124,255,.28); border-radius:50%; transform:rotate(-18deg); animation:orbit-spin 16s linear infinite; }
+    .robot-orbit:after { content:""; position:absolute; width:7px; height:7px; top:6px; left:22px; border-radius:50%; background:#70E5DB; box-shadow:0 0 13px #70E5DB; }
+    .robot-mascot { position:relative; z-index:1; width:92px; filter:drop-shadow(0 12px 20px rgba(0,0,0,.3)); animation:robot-float 3.8s ease-in-out infinite; }
+    .robot-eye { transform-origin:center; animation:robot-blink 5.2s infinite; }
+    .robot-antenna { transform-origin:50% 100%; animation:antenna-wave 2.4s ease-in-out infinite; }
+    .robot-caption { position:absolute; right:14px; bottom:12px; color:#83A3B7; font-size:9px; font-weight:800; letter-spacing:.18em; text-transform:uppercase; }
+    @keyframes robot-float { 0%,100%{transform:translateY(2px)} 50%{transform:translateY(-7px)} }
+    @keyframes robot-blink { 0%,44%,48%,100%{transform:scaleY(1)} 46%{transform:scaleY(.12)} }
+    @keyframes antenna-wave { 0%,100%{transform:rotate(-5deg)} 50%{transform:rotate(7deg)} }
+    @keyframes orbit-spin { to{transform:rotate(342deg)} }
+    @keyframes robot-aura { 0%,100%{opacity:.55;transform:scale(.96)} 50%{opacity:1;transform:scale(1.05)} }
+    .form-control { width:100%; margin-top:8px; border:1px solid rgba(148,163,184,.24); border-radius:12px; background:#0B1423; padding:13px 15px; color:#F8FAFC; font:500 14px 'Manrope',sans-serif; outline:none; transition:border-color .2s,box-shadow .2s; }
+    .form-control:focus { border-color:#42D6D0; box-shadow:0 0 0 3px rgba(66,214,208,.11); }
+    .form-control::placeholder { color:#718096; }
+    @media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; scroll-behavior:auto !important; transition-duration:.01ms !important; } }
+
+  </style>
 </head>
-<body>
-<canvas id="universe" aria-hidden="true"></canvas>
-<div class="site">
-<header><nav class="wrap">
-<a class="brand" href="#top" aria-label="RAJON NEURAL home"><span class="brandmark">RN</span> RAJON NEURAL</a>
-<div class="navlinks" id="navLinks"><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#faq">FAQ</a></div>
-<div class="navright"><div class="currency" role="group" aria-label="Choose pricing currency"><button type="button" id="bdToggle" class="active" aria-pressed="true">BDT ৳</button><button type="button" id="usdToggle" aria-pressed="false">USD $</button></div><a class="btn primary small nav-cta" href="#contact" data-select="General Project Inquiry">Start Your Project ↗</a><button class="mobile-toggle" id="mobileToggle" aria-label="Open navigation" aria-expanded="false">☰</button></div>
-</nav></header>
-<main id="top">
-<section class="hero wrap">
-<div class="hero-copy"><div class="eyebrow">BEYOND THE ORDINARY.</div><h1>Build Smarter Businesses with <span>AI &amp; Automation.</span></h1><p>We design intelligent AI agents, automate business operations, and develop custom software that helps businesses save time, improve customer experience, and scale efficiently.</p><div class="hero-actions"><a class="btn primary" href="#contact" data-select="General Project Inquiry">Start Your Project ↗</a><a class="btn" href="#services">Explore Our Services ↓</a></div><div class="hero-note"><b>Problem-first engineering.</b> Thoughtful systems. Built around your business.</div></div>
-<div class="visual"><canvas id="world" aria-hidden="true"></canvas><div class="visual-chip chip-a">AI AGENT SYSTEM<small>Business-specific intelligence</small></div><div class="visual-chip chip-b">CONNECTED WORKFLOWS<small>Tools · Data · Operations</small></div><div class="visual-chip chip-c">ENGINEERED TO SCALE<small>Reliable by design</small></div><div class="visual-label">RAJON NEURAL / SYSTEMS STUDIO</div></div>
-</section>
-<div class="stack"><div class="stack-label">Technology and integrations selected for the job</div><div class="stack-list wrap"><span>n8n</span><span>LLMs</span><span>RAG</span><span>Vector Databases</span><span>PostgreSQL</span><span>Supabase</span><span>REST APIs</span><span>Webhooks</span><span>Google Workspace</span><span>WhatsApp &amp; Messaging APIs</span></div></div>
-<section class="section wrap" id="about"><div class="section-head"><div><div class="kicker">01 / About RAJON NEURAL</div><h2>Your technology partner<br>for smarter operations.</h2></div><p>We work with businesses in Bangladesh and worldwide to turn operational challenges into practical AI and software systems.</p></div><div class="about-grid"><article class="panel"><div class="mini-label">Who we are</div><h3>We engineer solutions around real business problems.</h3><p>RAJON NEURAL identifies repetitive work, customer experience gaps, disconnected tools, and operational bottlenecks. We plan the right solution, build custom systems, integrate them into existing operations, test them carefully, and support clients after launch. We focus on useful outcomes—not adding technology for its own sake.</p></article><div class="mission-stack"><article class="panel"><div class="mini-label">Our mission</div><h3>Make intelligent technology practical.</h3><p>Make advanced AI, automation, and custom software accessible and useful for businesses of every size.</p></article><article class="panel"><div class="mini-label">Our vision</div><h3>Build a trusted global technology partner.</h3><p>Grow into a globally recognized AI and Software Agency creating dependable digital systems for modern businesses.</p></article></div></div></section>
-<section class="section wrap" id="services"><div class="section-head"><div><div class="kicker">02 / What we build</div><h2>Four ways to move<br>your business forward.</h2></div><p>Choose a focused solution or combine services into a connected system. Every project starts with your requirements and a clearly defined scope.</p></div><div class="services-grid" id="servicesGrid"></div></section>
-<section class="section wrap" id="industries"><div class="section-head"><div><div class="kicker">03 / Industries we serve</div><h2>Built for the way<br>businesses actually work.</h2></div><p>We adapt each solution to the workflows, customers, and systems of the business—not a one-size-fits-all template.</p></div><div class="industry-grid">
-<article class="industry"><div class="emoji">🛍️</div><h3>E-commerce &amp; Online Stores</h3></article><article class="industry"><div class="emoji">✚</div><h3>Healthcare Clinics &amp; Medical Businesses</h3></article><article class="industry"><div class="emoji">⌂</div><h3>Real Estate Agencies</h3></article><article class="industry"><div class="emoji">◈</div><h3>Digital Marketing Agencies</h3></article><article class="industry"><div class="emoji">▣</div><h3>Professional Service Businesses</h3></article><article class="industry"><div class="emoji">▤</div><h3>Education &amp; Training</h3></article><article class="industry"><div class="emoji">↗</div><h3>Small &amp; Medium Businesses</h3></article><article class="industry"><div class="emoji">✳</div><h3>Growing Startups</h3></article>
-</div><div class="market-note"><b>Markets we serve:</b> Bangladesh and international businesses across the United States, United Kingdom, Canada, Australia, Europe, and the Middle East. Availability and integrations depend on the client's platform, region, and provider policies.</div></section>
-<section class="section wrap" id="process"><div class="section-head"><div><div class="kicker">04 / Transparent delivery</div><h2>A clear path from<br>first conversation to launch.</h2></div><p>You know what happens next, what is included, and when payment milestones are due. Scope and delivery dates are agreed before development begins.</p></div><div class="timeline">
-<article class="step"><div class="step-no">01 / DISCOVERY</div><h3>Understand the problem</h3><p>Discuss your business, current process, goals, tools, and constraints.</p></article>
-<article class="step"><div class="step-no">02 / SOLUTION PLANNING</div><h3>Design the right solution</h3><p>Map the workflow, technical architecture, integrations, and deliverables.</p></article>
-<article class="step"><div class="step-no">03 / PROPOSAL &amp; QUOTATION</div><h3>Agree on the scope</h3><p>Receive a written proposal with features, timeline, pricing, and support terms.</p></article>
-<article class="step"><div class="step-no">04 / PROJECT CONFIRMATION</div><h3>Confirm and schedule</h3><p>Work begins after approval, access coordination, and the agreed advance payment.</p><span class="sub">50% advance · 30% milestone · 20% before handover</span></article>
-<article class="step"><div class="step-no">05 / DEVELOPMENT</div><h3>Build the system</h3><p>Implement workflows, AI logic, integrations, database, and interfaces.</p></article>
-<article class="step"><div class="step-no">06 / QUALITY ASSURANCE</div><h3>Test real scenarios</h3><p>Validate expected outputs, edge cases, permissions, errors, and integrations.</p></article>
-<article class="step"><div class="step-no">07 / DEPLOYMENT</div><h3>Launch securely</h3><p>Deploy to the agreed client or cloud environment and verify production operation.</p></article>
-<article class="step"><div class="step-no">08 / HANDOVER</div><h3>Document and transfer</h3><p>Provide agreed documentation, access handover, and usage guidance.</p></article>
-<article class="step"><div class="step-no">09 / ONGOING SUPPORT</div><h3>Keep improving</h3><p>Continue with a separately agreed maintenance plan, monitoring, and enhancements.</p></article>
-</div></section>
-<section class="section wrap" id="projects"><div class="section-head"><div><div class="kicker">05 / Demonstration systems</div><h2>See the systems<br>we can engineer.</h2></div><p>These are portfolio demonstration systems built to show our approach and technical capabilities. They are not represented as paid client projects.</p></div><div class="projects-grid">
-<article class="project"><div class="project-art"><div class="project-symbol">◉</div></div><div class="project-body"><span class="demo-label">DEMONSTRATION SYSTEM</span><h3>BrightCare AI Voice Receptionist</h3><p>Automated clinic and service call handling, appointment scheduling, and patient inquiry routing.</p><button class="btn" type="button" data-project="voice">Explore Demonstration ↗</button></div></article>
-<article class="project"><div class="project-art"><div class="project-symbol">⌘</div></div><div class="project-body"><span class="demo-label">DEMONSTRATION SYSTEM</span><h3>Custom Knowledge-Base RAG Chatbot</h3><p>A document-grounded retrieval system that answers business-specific questions using vector embeddings.</p><button class="btn" type="button" data-project="rag">Explore Demonstration ↗</button></div></article>
-<article class="project"><div class="project-art"><div class="project-symbol">✧</div></div><div class="project-body"><span class="demo-label">DEMONSTRATION SYSTEM</span><h3>AI Customer Support Agent</h3><p>Multi-turn customer support, order status lookup, and a clear human handoff workflow.</p><button class="btn" type="button" data-project="support">Explore Demonstration ↗</button></div></article>
-</div></section>
-<section class="section wrap" id="pricing"><div class="section-head"><div><div class="kicker">06 / Transparent pricing</div><h2>Start with the right<br>level of investment.</h2></div><p>Starting prices help you plan. Final pricing is confirmed after we understand the scope, integrations, data, and delivery requirements.</p></div><div class="pricing-grid">
-<article class="price-card"><h3>Starter</h3><div class="price" data-price="starter">$199 <small>starting</small></div><p>A focused first solution for one clearly defined business need.</p><ul class="features"><li>One small scoped solution</li><li>Agreed core workflow or agent</li><li>Defined integrations and revisions</li><li>Testing and handover guide</li></ul><button class="btn" type="button" data-select="Starter Package">Select Package ↗</button></article>
-<article class="price-card popular"><span class="popular-tag">POPULAR STARTING POINT</span><h3>Growth</h3><div class="price" data-price="growth">$399 <small>starting</small></div><p>A connected system for growing teams ready to improve operations.</p><ul class="features"><li>Multi-step automation or AI agent</li><li>Multiple agreed integrations</li><li>Database and business logic</li><li>Testing, deployment, documentation</li></ul><button class="btn primary" type="button" data-select="Growth Package">Select Package ↗</button></article>
-<article class="price-card"><h3>Enterprise</h3><div class="price" data-price="enterprise">Custom <small>quotation</small></div><p>Complex systems, custom software, or multiple connected business operations.</p><ul class="features"><li>Custom architecture and modules</li><li>Advanced integrations</li><li>Security and deployment planning</li><li>Agreed support and milestones</li></ul><button class="btn" type="button" data-select="Enterprise Custom Quote">Request Custom Quote ↗</button></article>
-</div>
-<div class="service-prices"><h3>Service-wise starting prices</h3><table class="price-table"><thead><tr><th>Service</th><th>Bangladesh</th><th>International</th></tr></thead><tbody>
-<tr><td>AI Automation</td><td>৳15,000</td><td>$199</td></tr><tr><td>AI Agents &amp; Customer Support</td><td>৳20,000</td><td>$249</td></tr><tr><td>AI Voice Agents</td><td>৳50,000</td><td>$599</td></tr><tr><td>Custom Software Development</td><td>৳60,000</td><td>$799</td></tr>
-</tbody></table></div>
-<div class="cost-policy"><div>ⓘ</div><div><b>Important Cost Policy</b>AI API usage, voice provider subscriptions and call minutes, WhatsApp or messaging fees, hosting, domains, and other third-party subscriptions or usage charges are paid separately by the client unless explicitly included in a written proposal.</div></div>
-</section>
-<section class="section wrap" id="maintenance"><div class="section-head"><div><div class="kicker">07 / Ongoing care</div><h2>Support that continues<br>after launch.</h2></div><p>Choose a maintenance level with a clearly agreed scope. New features, major changes, and third-party usage charges are quoted separately.</p></div><div class="maintenance-grid">
-<article class="maintenance"><h3>Basic</h3><div class="price" data-price="maint-basic">৳1,500 <small>/ month</small></div><p>Essential care for a smaller deployed system.</p><ul><li>Basic system health checks</li><li>Agreed maintenance</li><li>Minor troubleshooting</li></ul><button class="btn" type="button" data-select="Basic Monthly Maintenance">Choose Basic ↗</button></article>
-<article class="maintenance"><h3>Standard</h3><div class="price" data-price="maint-standard">৳4,000 <small>/ month</small></div><p>Regular monitoring and practical technical support.</p><ul><li>Regular monitoring</li><li>Bug and error troubleshooting</li><li>Small agreed updates</li></ul><button class="btn" type="button" data-select="Standard Monthly Maintenance">Choose Standard ↗</button></article>
-<article class="maintenance"><h3>Premium</h3><div class="price" data-price="maint-premium">৳8,000 <small>/ month</small></div><p>Priority attention for business-critical workflows.</p><ul><li>Priority support</li><li>Advanced monitoring</li><li>Performance checks and agreed improvements</li></ul><button class="btn primary" type="button" data-select="Premium Monthly Maintenance">Choose Premium ↗</button></article>
-</div></section>
-<section class="section wrap" id="why"><div class="section-head"><div><div class="kicker">08 / Why RAJON NEURAL</div><h2>Engineering with<br>business outcomes in mind.</h2></div><p>We combine practical planning, careful implementation, and clear communication throughout the project.</p></div><div class="why-grid">
-<article class="why"><div class="num">01 / THINK</div><h3>Problem-first engineering</h3><p>We understand the bottleneck before recommending a tool or building a system.</p></article>
-<article class="why"><div class="num">02 / CONNECT</div><h3>End-to-end integration</h3><p>We connect the agreed tools, data, and workflows and test the complete process.</p></article>
-<article class="why"><div class="num">03 / CLARITY</div><h3>Transparent scope &amp; pricing</h3><p>Clear deliverables, costs, milestones, and client-owned third-party accounts.</p></article>
-<article class="why"><div class="num">04 / GROW</div><h3>Scalable architecture</h3><p>Solutions are planned around maintainability and the client's future requirements.</p></article>
-</div></section>
-<section class="section wrap" id="faq"><div class="section-head"><div><div class="kicker">09 / Frequently asked questions</div><h2>Good questions.<br>Clear answers.</h2></div><p>Know what is included, how projects are delivered, and what to expect before getting started.</p></div><div class="faq-list">
-<details><summary>What is included in the quoted project price?</summary><p>The proposal defines exact features, workflows or modules, integrations, revisions, testing, deployment, documentation, and any included support period. Work outside the agreed scope is quoted separately.</p></details>
-<details><summary>Are AI API, WhatsApp, voice, hosting, and domain costs included?</summary><p>Usually not. AI model usage, voice minutes and phone numbers, WhatsApp or messaging provider fees, hosting, domains, and third-party subscriptions are paid separately by the client unless the proposal explicitly says otherwise.</p></details>
-<details><summary>How do the project payment milestones work?</summary><p>Our standard structure is 50% advance to confirm the project, 30% at an agreed development milestone, and 20% before final handover. Smaller projects may use a simpler agreed payment structure.</p></details>
-<details><summary>How long will my project take?</summary><p>Delivery depends on the scope, integration availability, client access, testing requirements, and feedback. We provide a realistic timeline in the proposal before development starts.</p></details>
-<details><summary>How do you protect business data?</summary><p>We agree on access and data handling requirements before work begins, use appropriate authentication and permissions, and avoid exposing private credentials in public frontend code. Specific security requirements are documented in the project scope.</p></details>
-<details><summary>What happens after launch?</summary><p>We provide the agreed handover and documentation. Clients can choose a separate monthly maintenance plan for monitoring, troubleshooting, and agreed small updates. New features are scoped and priced separately.</p></details>
-<details><summary>Can you work with our existing software?</summary><p>Where supported APIs, webhooks, or integrations are available, we aim to connect your existing tools rather than requiring you to replace them. Feasibility is confirmed during discovery.</p></details>
-</div></section>
-<section class="section wrap" id="contact"><div class="contact-grid"><div class="contact-copy"><div class="kicker">10 / Start a conversation</div><h2>Tell us what your business needs.</h2><p>Share the problem you want to solve. We will review your requirements and use them to prepare the next steps and a suitable project scope.</p><a class="contact-email" href="mailto:rajonfrelancer@gmail.com">rajonfrelancer@gmail.com ↗</a></div>
-<form class="inquiry" id="inquiryForm">
-<div class="field"><label for="fullName">Full Name *</label><input id="fullName" name="name" autocomplete="name" required maxlength="100" placeholder="Your full name"></div>
-<div class="field"><label for="businessEmail">Business Email *</label><input id="businessEmail" name="email" type="email" autocomplete="email" required maxlength="150" placeholder="you@company.com"></div>
-<div class="field"><label for="company">Company / Business Name</label><input id="company" name="company" maxlength="120" placeholder="Your business name"></div>
-<div class="field"><label for="country">Country *</label><input id="country" name="country" required maxlength="80" placeholder="Bangladesh, United States..."></div>
-<div class="field"><label for="serviceRequired">Service Required *</label><select id="serviceRequired" name="service" required><option value="">Choose a service</option><option>AI Automation</option><option>AI Customer Support Agent</option><option>AI Voice Agent</option><option>Custom Software</option><option>Other / Not Sure</option></select></div>
-<div class="field"><label for="budget">Estimated Budget *</label><div class="currency budget-currency" role="group" aria-label="Choose budget currency"><button type="button" id="budgetBdtToggle" class="active" aria-pressed="true">BDT ৳</button><button type="button" id="budgetUsdToggle" aria-pressed="false">USD $</button></div><input id="budget" name="budget" type="text" inputmode="decimal" required maxlength="100" autocomplete="off" placeholder="Enter your budget amount (e.g. 25000 or 500)"></div>
-<div class="field full"><label for="projectDescription">Project Description *</label><textarea id="projectDescription" name="description" required minlength="15" maxlength="3000" placeholder="Tell us about your business, current process, and what you want to improve..."></textarea></div>
-<div class="field full"><label for="contactMethod">Preferred Contact Method *</label><select id="contactMethod" name="contact_method" required><option value="">Choose contact method</option><option>Email</option><option>WhatsApp (share your number in project description)</option><option>LinkedIn</option></select></div>
-<div class="form-status" id="formStatus" aria-live="polite"></div>
-<button class="btn primary" id="submitBtn" type="submit">Send Project Inquiry ↗</button>
-<p class="form-note">Your details are used only to respond to this inquiry. If the secure form endpoint has not yet been configured, your email application will open with a pre-filled message instead.</p>
-</form></div></section>
-</main>
-<footer class="footer wrap"><div><div class="footer-brand">RAJON NEURAL</div><div style="margin-top:7px">BEYOND THE ORDINARY. · © <span id="year"></span></div></div><div class="footer-links"><a href="mailto:rajonfrelancer@gmail.com">rajonfrelancer@gmail.com</a><a href="https://www.linkedin.com/in/mohammad-rajon-103535451/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/mohammadrajon995-sudo" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></footer>
-</div>
-<div class="modal" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-card"><button class="modal-close" type="button" data-close aria-label="Close">×</button><div class="mini-label" id="modalEyebrow">SERVICE DETAILS</div><h3 id="modalTitle">Details</h3><div id="modalContent"></div><div class="modal-actions"><button class="btn primary" id="modalCta" type="button">Discuss this project ↗</button><button class="btn" type="button" data-close>Close</button></div></div></div>
-<script>
-/* Set this to a secure server-side form endpoint before enabling direct submissions.
-   Keep API keys and provider secrets on the server, never in this public file. */
-const FORM_ENDPOINT = "https://conceded-overarch-written.ngrok-free.dev/webhook/rajon-neural-inquiry";
-const serviceData = [
- {id:"automation",icon:"↗",name:"AI Automation",desc:"Connect everyday business tools and remove repetitive manual operations with reliable, tested workflows.",problem:"Teams lose time copying data, following up manually, and repeating the same administrative tasks.",features:["Lead collection","Email & CRM automation","Order / invoice processing","Automated reports","Database synchronization"],start:{bd:"৳15,000",usd:"$199"},tiers:[["Starter","৳15,000","$199"],["Business","৳30,000","$399"],["Advanced","৳60,000+","$799+"]],deliver:["Requirements mapping and one agreed workflow scope","Configured integrations, validation, and error handling","Testing against agreed scenarios","Handover notes and one consolidated revision round"],timeline:"A focused workflow commonly takes 5–10 business days after access and requirements are ready; multi-step systems may take longer.",exclude:"Paid API usage, hosting, domains, and third-party subscriptions are billed separately."},
- {id:"agents",icon:"✧",name:"AI Agents & Customer Support",desc:"Give customers faster answers with business-aware AI agents connected to your approved knowledge and systems.",problem:"Support teams spend time answering repeated questions and manually checking order or customer information.",features:["Website, WhatsApp, Messenger & Telegram agents","Order tracking","Lead qualification","Knowledge-base RAG chatbot","Human handoff"],start:{bd:"৳20,000",usd:"$249"},tiers:[["Basic Chatbot","৳20,000","$249"],["AI Support Agent","৳40,000","$499"],["Advanced AI Agent","৳75,000+","$999+"]],deliver:["Agreed knowledge base and conversation scope","One agreed channel for basic package; channels by proposal for advanced builds","Defined integrations and human escalation path","Testing, handover, and one consolidated revision round"],timeline:"A basic chatbot may take 5–10 business days; connected support agents depend on channel approval, API access, and order-system complexity.",exclude:"AI model usage, messaging provider fees, hosting, and third-party subscriptions are paid separately."},
- {id:"voice",icon:"◉",name:"AI Voice Agents",desc:"Create voice experiences for inbound enquiries, appointment booking, lead collection, and call routing.",problem:"Missed calls and repetitive phone enquiries create delays and interrupt staff throughout the day.",features:["AI receptionists","Appointment booking","Incoming call assistants","Phone lead collection","Call routing"],start:{bd:"৳50,000",usd:"$599"},tiers:[["Basic Voice","৳50,000","$599"],["Business Voice","৳80,000","$999"],["Advanced Voice System","Custom","$1,499+"]],deliver:["Defined call flows, knowledge, and escalation rules","Agreed calendar or CRM integration where supported","Test calls and conversation review","Deployment guidance and handover"],timeline:"Usually 2–4+ weeks depending on voice provider setup, phone configuration, integrations, and testing.",exclude:"Voice provider subscriptions, phone numbers, call minutes, AI usage, and hosting are billed separately."},
- {id:"software",icon:"▣",name:"Custom Software Development",desc:"Build business-specific dashboards and web applications around the way your team actually works.",problem:"Generic tools do not always match unique business processes, reporting needs, or internal workflows.",features:["Business Management Systems","CRM platforms","Inventory / Order / Appointment systems","Custom dashboards","AI-powered SaaS apps"],start:{bd:"৳60,000",usd:"$799"},tiers:[["Small Business Software","৳60,000","$799"],["Business Management System","৳120,000","$1,499"],["Advanced Custom Software","Custom","$2,500+"]],deliver:["Requirements and feature specification","Agreed screens, modules, and database scope","Testing, deployment plan, and documentation","Revision rounds and acceptance criteria defined in proposal"],timeline:"A small MVP often takes 3–6+ weeks; larger platforms require phased milestones and a custom timeline.",exclude:"Cloud hosting, domains, paid services, licenses, and third-party API usage are billed separately."}
-];
-const projectData={
- voice:{title:"BrightCare AI Voice Receptionist",problem:"Clinic and service teams can miss calls or spend time repeating appointment and service information.",solution:"A voice-led workflow that handles common enquiries, checks booking availability, captures caller details, and routes requests according to defined rules.",stack:"n8n · Voice provider integration · PostgreSQL · Calendar / email integrations",features:["Call enquiry handling","Appointment availability and booking flow","Caller detail validation","Confirmation and routing"],note:"Demonstration system; not a paid client claim."},
- rag:{title:"Custom Knowledge-Base RAG Chatbot",problem:"Generic AI answers may not reflect a business's own policies, product information, or internal documentation.",solution:"A retrieval-augmented chatbot that searches approved knowledge content and grounds responses in relevant documents.",stack:"n8n · Supabase Vector Store · Embeddings · AI Agent",features:["Document-based retrieval","Vector embedding search","Business-specific answers","Fallback when information is not found"],note:"Demonstration system; not a paid client claim."},
- support:{title:"AI Customer Support Agent",problem:"Support teams handle repeated questions and manually look up order information across systems.",solution:"A multi-turn support workflow that answers approved questions, looks up order status, and hands complex cases to a human.",stack:"n8n · Google Sheets / database · REST APIs · AI classification",features:["Multi-turn conversations","Order status lookup","Defined support and refund rules","Human handoff and ticket routing"],note:"Demonstration system; not a paid client claim."}
-};
-let currency="BDT";
-function money(bd,usd){return currency==="BDT"?bd:usd}
-function updatePrices(){
- document.querySelectorAll("[data-price]").forEach(el=>{
-  const key=el.dataset.price;let bd="",usd="";
-  if(key==="starter"){bd="৳15,000";usd="$199"}else if(key==="growth"){bd="৳30,000";usd="$399"}else if(key==="enterprise"){bd="Custom";usd="Custom"}else if(key==="maint-basic"){bd="৳1,500";usd="$19"}else if(key==="maint-standard"){bd="৳4,000";usd="$49"}else if(key==="maint-premium"){bd="৳8,000";usd="$99"}
-  el.innerHTML=(currency==="BDT"?bd:usd)+" <small>"+(key.startsWith("maint-")?"/ month":key==="enterprise"?"quotation":"starting")+"</small>";
- });
- document.getElementById("bdToggle").classList.toggle("active",currency==="BDT");document.getElementById("usdToggle").classList.toggle("active",currency==="USD");
- document.getElementById("bdToggle").setAttribute("aria-pressed",String(currency==="BDT"));document.getElementById("usdToggle").setAttribute("aria-pressed",String(currency==="USD"));
- document.querySelectorAll("[data-currency-price]").forEach(el=>el.textContent=el.dataset[currency.toLowerCase()]);
- document.getElementById("budgetBdtToggle").classList.toggle("active",currency==="BDT");document.getElementById("budgetUsdToggle").classList.toggle("active",currency==="USD");
- document.getElementById("budgetBdtToggle").setAttribute("aria-pressed",String(currency==="BDT"));document.getElementById("budgetUsdToggle").setAttribute("aria-pressed",String(currency==="USD"));
-}
-function renderServices(){
- const root=document.getElementById("servicesGrid");
- root.innerHTML=serviceData.map((s,i)=>'<article class="service" data-service-card="'+s.id+'"><div class="service-top"><div class="service-icon">'+s.icon+'</div><div class="service-number">SERVICE 0'+(i+1)+'</div></div><h3>'+s.name+'</h3><div class="service-desc">'+s.desc+'</div><div class="problem"><b>Problem solved:</b> '+s.problem+'</div><div class="feature-tags">'+s.features.slice(0,4).map(f=>'<span>'+f+'</span>').join("")+'</div><div class="service-bottom"><div class="starting">Starting at<strong>'+money(s.start.bd,s.start.usd)+'</strong></div><button class="btn small" type="button" data-service="'+s.id+'">View Details ↗</button></div></article>').join("");
- root.querySelectorAll("[data-service]").forEach(b=>b.addEventListener("click",()=>openService(b.dataset.service)));
- root.querySelectorAll(".service").forEach(card=>card.addEventListener("pointermove",e=>{const r=card.getBoundingClientRect();card.style.setProperty("--mx",((e.clientX-r.left)/r.width*100)+"%");card.style.setProperty("--my",((e.clientY-r.top)/r.height*100)+"%"}));
-}
-function openModal(title,eyebrow,html,selection){
- document.getElementById("modalTitle").textContent=title;document.getElementById("modalEyebrow").textContent=eyebrow;document.getElementById("modalContent").innerHTML=html;
- document.getElementById("modalCta").onclick=()=>{closeModal();selectInquiry(selection);document.getElementById("contact").scrollIntoView({behavior:"smooth"})};
- document.getElementById("detailModal").classList.add("open");document.body.style.overflow="hidden";
-}
-function closeModal(){document.getElementById("detailModal").classList.remove("open");document.body.style.overflow=""}
-function openService(id){
- const s=serviceData.find(x=>x.id===id);if(!s)return;
- const tiers=s.tiers.map(t=>"<li><b>"+t[0]+":</b> "+(currency==="BDT"?t[1]:t[2])+"</li>").join("");
- const html="<p>"+s.desc+"</p><h4>Business problem</h4><p>"+s.problem+"</p><h4>Typical deliverables</h4><ul>"+s.deliver.map(x=>"<li>"+x+"</li>").join("")+"</ul><h4>Package starting prices ("+currency+")</h4><ul>"+tiers+"</ul><h4>Estimated timeline</h4><p>"+s.timeline+"</p><h4>Revisions and exclusions</h4><p>"+s.exclude+" One consolidated revision round is included only where specified in the final proposal; extra revisions or scope changes may be quoted separately.</p>";
- openModal(s.name,"SERVICE DETAILS",html,s.name);
-}
-function openProject(id){
- const p=projectData[id];if(!p)return;
- const html="<h4>Problem</h4><p>"+p.problem+"</p><h4>Solution</h4><p>"+p.solution+"</p><h4>Technology stack</h4><p>"+p.stack+"</p><h4>Key features</h4><ul>"+p.features.map(x=>"<li>"+x+"</li>").join("")+"</ul><p><b>"+p.note+"</b></p>";
- openModal(p.title,"DEMONSTRATION SYSTEM",html,p.title);
-}
-function selectInquiry(value){document.getElementById("serviceRequired").value=serviceData.some(s=>s.name===value)?(value==="AI Automation"?"AI Automation":value==="AI Agents & Customer Support"?"AI Customer Support Agent":value==="AI Voice Agents"?"AI Voice Agent":"Custom Software"):value.includes("Voice")?"AI Voice Agent":value.includes("Automation")?"AI Automation":value.includes("Support")||value.includes("Agent")?"AI Customer Support Agent":value.includes("Software")?"Custom Software":"Other / Not Sure";if(!["AI Automation","AI Customer Support Agent","AI Voice Agent","Custom Software","Other / Not Sure"].includes(document.getElementById("serviceRequired").value))document.getElementById("serviceRequired").value="Other / Not Sure";document.getElementById("projectDescription").value="I'm interested in: "+value+". Please contact me to discuss the project scope and quotation."}
-document.querySelectorAll("[data-select]").forEach(b=>b.addEventListener("click",()=>selectInquiry(b.dataset.select)));
-document.querySelectorAll("[data-project]").forEach(b=>b.addEventListener("click",()=>openProject(b.dataset.project)));
-document.querySelectorAll("[data-close]").forEach(b=>b.addEventListener("click",closeModal));
-document.getElementById("detailModal").addEventListener("click",e=>{if(e.target.id==="detailModal")closeModal()});
-document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
-document.getElementById("bdToggle").addEventListener("click",()=>{currency="BDT";updatePrices();renderServices()});
-document.getElementById("usdToggle").addEventListener("click",()=>{currency="USD";updatePrices();renderServices()});
-document.getElementById("budgetBdtToggle").addEventListener("click",()=>{currency="BDT";updatePrices();renderServices()});
-document.getElementById("budgetUsdToggle").addEventListener("click",()=>{currency="USD";updatePrices();renderServices()});
-document.getElementById("year").textContent=new Date().getFullYear();
-renderServices();updatePrices();
-const navLinks=document.getElementById("navLinks"),mobileToggle=document.getElementById("mobileToggle");
-mobileToggle.addEventListener("click",()=>{const open=navLinks.classList.toggle("open");mobileToggle.setAttribute("aria-expanded",String(open));mobileToggle.textContent=open?"×":"☰"});
-navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{navLinks.classList.remove("open");mobileToggle.setAttribute("aria-expanded","false");mobileToggle.textContent="☰"}));
-const form=document.getElementById("inquiryForm"),status=document.getElementById("formStatus"),submit=document.getElementById("submitBtn");
-form.addEventListener("submit",async e=>{
- e.preventDefault();if(!form.reportValidity())return;
- const payload=Object.fromEntries(new FormData(form).entries());payload.full_name=payload.name;payload.currency=currency;payload.budget=(currency==="BDT"?"BDT ৳ ":"USD $ ")+String(payload.budget||"").trim();payload.source="RAJON NEURAL website";
- submit.disabled=true;submit.textContent="Preparing inquiry…";status.textContent="Validating your project details…";
- if(FORM_ENDPOINT){
-  try{const response=await fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(payload)});const result=await response.json().catch(()=>({}));if(!response.ok||result.success===false){const detail=Array.isArray(result.errors)?result.errors.join(", "):String(result.message||"Submission failed");throw new Error(detail)}status.textContent=result.message||"Thank you. Your project inquiry has been submitted successfully.";form.reset();}
-  catch(err){status.textContent=err.message&&err.message!=="Failed to fetch"?"Submission failed: "+err.message:"We couldn't connect to the secure form. Please check your connection or email rajonfrelancer@gmail.com.";}
- }else{status.textContent="Secure form endpoint is not configured yet. Opening your email application with the inquiry details.";sendMailFallback(payload)}
- submit.disabled=false;submit.textContent="Send Project Inquiry ↗";
-});
-function sendMailFallback(p){
- const subject=encodeURIComponent("RAJON NEURAL project inquiry — "+(p.service||"New project"));
- const body=encodeURIComponent("Name: "+p.name+"\nBusiness email: "+p.email+"\nCompany: "+(p.company||"Not provided")+"\nCountry: "+p.country+"\nService: "+p.service+"\nBudget: "+p.budget+"\nPreferred contact: "+p.contact_method+"\n\nProject description:\n"+p.description);
- window.location.href="mailto:rajonfrelancer@gmail.com?subject="+subject+"&body="+body;
-}
-const revealTargets=document.querySelectorAll(".section-head,.panel,.service,.industry,.step,.project,.price-card,.maintenance,.why,.faq-list,.contact-copy,.inquiry");
-if(!window.matchMedia("(prefers-reduced-motion: reduce)").matches&&"IntersectionObserver"in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");io.unobserve(e.target)}}),{threshold:.08});revealTargets.forEach(el=>{el.classList.add("reveal");io.observe(el)})}
-</script>
-<script type="module" src="./scene.js"></script>
+<body class="antialiased selection:bg-violet-600 selection:text-white">
+
+  <!-- Full-Viewport Interactive 3D Neural Network Canvas -->
+  <canvas id="neural-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-overlay" aria-hidden="true"></div>
+
+  <!-- Main Content Wrapper -->
+  <div class="relative z-10">
+
+    <!-- 1. STICKY GLASS NAVBAR -->
+    <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-[#070B14]/85 backdrop-blur-xl">
+      <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="icon-3d h-11 w-11 rounded-xl">
+            <svg class="h-6 w-6" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="rnCoreGrad" x1="6" y1="6" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#22D3EE" />
+                  <stop offset="55%" stop-color="#8B5CF6" />
+                  <stop offset="100%" stop-color="#FBBF24" />
+                </linearGradient>
+                <radialGradient id="rnSphereGrad" cx="40%" cy="35%" r="65%">
+                  <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+                  <stop offset="35%" stop-color="#22D3EE" />
+                  <stop offset="100%" stop-color="#5B21B6" />
+                </radialGradient>
+              </defs>
+              <ellipse cx="18" cy="18" rx="13" ry="5.5" transform="rotate(-24 18 18)" stroke="url(#rnCoreGrad)" stroke-width="1.6" stroke-opacity="0.75" />
+              <ellipse cx="18" cy="18" rx="13" ry="5.5" transform="rotate(34 18 18)" stroke="#22D3EE" stroke-width="1.3" stroke-opacity="0.55" />
+              <circle cx="18" cy="18" r="5.5" fill="url(#rnSphereGrad)" />
+              <circle cx="7.5" cy="13.5" r="2.1" fill="#22D3EE" />
+              <circle cx="28.5" cy="22.5" r="2.1" fill="#8B5CF6" />
+              <circle cx="25.5" cy="10.5" r="1.8" fill="#FBBF24" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-syne block text-base font-extrabold tracking-wider text-white sm:text-lg">RAJON NEURAL</span>
+            <span class="block text-[10px] font-semibold tracking-[0.22em] text-cyan-300">BEYOND THE ORDINARY.</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden items-center gap-7 lg:flex">
+          <a href="#about" class="text-sm font-medium text-slate-300 transition hover:text-white">About</a>
+          <a href="#services" class="text-sm font-medium text-slate-300 transition hover:text-white">Services</a>
+          <a href="#projects" class="text-sm font-medium text-slate-300 transition hover:text-white">Demo Systems</a>
+          <a href="#pricing" class="text-sm font-medium text-slate-300 transition hover:text-white">Pricing</a>
+          <a href="#process" class="text-sm font-medium text-slate-300 transition hover:text-white">How We Work</a>
+          <a href="#faq" class="text-sm font-medium text-slate-300 transition hover:text-white">FAQ</a>
+        </nav>
+
+        <!-- Currency Toggle + Primary CTA -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <!-- Working Bangladesh BDT / International USD Toggle -->
+          <div class="inline-flex rounded-xl border border-slate-700/80 bg-[#10172A] p-1" role="group" aria-label="Select Pricing Currency">
+            <button type="button" id="btn-usd" onclick="setCurrency('USD')" class="rounded-lg px-2.5 py-1.5 text-xs font-bold transition sm:px-3">
+              USD ($)
+            </button>
+            <button type="button" id="btn-bdt" onclick="setCurrency('BDT')" class="rounded-lg px-2.5 py-1.5 text-xs font-bold transition sm:px-3">
+              BDT (৳)
+            </button>
+          </div>
+
+          <a href="#inquiry" class="btn-primary hidden rounded-xl px-4 py-2.5 text-xs font-bold sm:inline-flex sm:text-sm">
+            Start Your Project
+          </a>
+
+          <!-- Mobile Menu Button -->
+          <button type="button" id="mobile-menu-btn" aria-label="Open Navigation Menu" class="inline-flex items-center justify-center rounded-xl border border-slate-700 bg-[#10172A] p-2.5 text-slate-200 hover:border-cyan-400 lg:hidden">
+            <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden border-t border-slate-800 bg-[#070B14]/95 px-4 py-4 lg:hidden">
+        <div class="flex flex-col space-y-3">
+          <a href="#about" class="mobile-nav-link rounded-lg px-3 py-2 text-sm font-medium text-slate-200 hover:bg-slate-800/60">About RAJON NEURAL</a>
+          <a href="#services" class="mobile-nav-link rounded-lg px-3 py-2 text-sm font-medium text-slate-200 hover:bg-slate-800/60">Core Services</a>
+          <a href="#projects" class="mobile-nav-link rounded-lg px-3 py-2 text-sm font-medium text-slate-200 hover:bg-slate-800/60">Demonstration Systems</a>
+          <a href="#pricing" class="mobile-nav-link rounded-lg px-3 py-2 text-sm font-medium text-slate-200 hover:bg-slate-800/60">Pricing &amp; Maintenance</a>
+          <a href="#process" class="mobile-nav-link rounded-lg px-3 py-2 text-sm font-medium text-slate-200 hover:bg-slate-800/60">How We Work (9 Steps)</a>
+          <a href="#faq" class="mobile-nav-link rounded-lg px-3 py-2 text-sm font-medium text-slate-200 hover:bg-slate-800/60">FAQ</a>
+          <a href="#inquiry" class="btn-primary mobile-nav-link mt-2 rounded-xl px-4 py-3 text-center text-sm font-bold">Start Your Project</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section class="relative mx-auto max-w-7xl px-4 pb-20 pt-14 sm:px-6 sm:pt-20 lg:px-8 lg:pb-28 lg:pt-24">
+      <div class="grid items-center gap-12 lg:grid-cols-12">
+        <div class="lg:col-span-7">
+          <div class="mb-6 inline-flex items-center gap-2.5 rounded-full border border-cyan-500/35 bg-cyan-500/10 px-4 py-1.5 text-xs font-bold tracking-widest text-cyan-300">
+            <span class="h-2 w-2 rounded-full bg-cyan-400 animate-ping"></span>
+            <span>BEYOND THE ORDINARY.</span>
+          </div>
+
+          <h1 class="font-syne text-4xl font-extrabold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-6xl">
+            Build Smarter Businesses with <span class="text-gradient">AI &amp; Automation.</span>
+          </h1>
+
+          <p class="mt-6 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+            We design intelligent AI agents, automate business operations, and develop custom software that helps businesses save time, improve customer experience, and scale efficiently.
+          </p>
+
+          <div class="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
+            <a href="#inquiry" class="btn-primary inline-flex items-center justify-center gap-2 rounded-2xl px-7 py-4 text-sm font-bold sm:text-base">
+              <span>Start Your Project</span>
+              <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </a>
+            <a href="#services" class="btn-secondary inline-flex items-center justify-center gap-2 rounded-2xl px-7 py-4 text-sm font-bold sm:text-base">
+              <span>Explore Our Services</span>
+            </a>
+          </div>
+
+          <!-- Market Positioning Strip -->
+          <div class="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-slate-800/90 pt-6 text-xs font-medium text-slate-400 sm:text-sm">
+            <span class="flex items-center gap-2 text-slate-200">
+              <span class="h-1.5 w-1.5 rounded-full bg-violet-400"></span>
+              Serving Bangladesh &amp; Worldwide
+            </span>
+            <span class="flex items-center gap-2">
+              <span class="h-1.5 w-1.5 rounded-full bg-cyan-400"></span>
+              Custom Architecture &amp; Full Deployment
+            </span>
+            <span class="flex items-center gap-2">
+              <span class="h-1.5 w-1.5 rounded-full bg-amber-400"></span>
+              Transparent Milestone Delivery
+            </span>
+          </div>
+        </div>
+
+        <!-- Interactive Architecture Preview Card (Right Column) -->
+        <div class="lg:col-span-5">
+          <div class="glass-card tilt-card rounded-3xl p-6 sm:p-7">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-wider text-cyan-400">RAJON NEURAL SYSTEM ENGINE</p>
+                <p class="font-syne mt-0.5 text-lg font-bold text-white">End-to-End Business Automation</p>
+              </div>
+              <span class="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-[11px] font-bold text-emerald-300">
+                Production Ready
+              </span>
+            </div>
+
+            <div class="robot-stage mt-5" aria-label="Animated RAJON NEURAL AI assistant illustration">
+              <div class="robot-aura" aria-hidden="true"></div><div class="robot-orbit" aria-hidden="true"></div>
+              <svg class="robot-mascot" viewBox="0 0 120 132" role="img" aria-label="Friendly AI robot">
+                <defs><linearGradient id="robotShell" x1="12" y1="10" x2="104" y2="120" gradientUnits="userSpaceOnUse"><stop stop-color="#E5F7F5"/><stop offset=".48" stop-color="#A8DCD9"/><stop offset="1" stop-color="#7786B8"/></linearGradient><linearGradient id="robotFace" x1="24" y1="34" x2="96" y2="88" gradientUnits="userSpaceOnUse"><stop stop-color="#172C43"/><stop offset="1" stop-color="#10172C"/></linearGradient></defs>
+                <g class="robot-antenna"><path d="M60 19V9" stroke="#7BE2D9" stroke-width="4" stroke-linecap="round"/><circle cx="60" cy="7" r="5" fill="#7BE2D9"/><circle cx="60" cy="7" r="2" fill="#F4FFFF"/></g>
+                <rect x="20" y="24" width="80" height="70" rx="24" fill="url(#robotShell)" stroke="#D7F7F2" stroke-opacity=".65" stroke-width="2"/>
+                <rect x="28" y="34" width="64" height="48" rx="16" fill="url(#robotFace)" stroke="#70DCD5" stroke-opacity=".55"/>
+                <g class="robot-eye"><ellipse cx="45" cy="55" rx="5.5" ry="7" fill="#72E6DD"/><ellipse cx="75" cy="55" rx="5.5" ry="7" fill="#72E6DD"/><circle cx="47" cy="53" r="1.7" fill="#FFFFFF"/><circle cx="77" cy="53" r="1.7" fill="#FFFFFF"/></g>
+                <path d="M48 70Q60 78 72 70" fill="none" stroke="#A6B8D6" stroke-width="2.5" stroke-linecap="round"/>
+                <rect x="11" y="47" width="10" height="25" rx="5" fill="#91C8C9"/><rect x="99" y="47" width="10" height="25" rx="5" fill="#91C8C9"/>
+                <path d="M38 96L31 112Q30 118 37 118H83Q90 118 89 112L82 96" fill="url(#robotShell)" stroke="#D7F7F2" stroke-opacity=".45" stroke-width="2"/>
+                <path d="M49 104H71" stroke="#4DBFB9" stroke-width="4" stroke-linecap="round"/><circle cx="60" cy="104" r="3" fill="#F2FFFF"/>
+              </svg>
+              <span class="robot-caption">Your AI systems, engineered</span>
+            </div>
+
+            <div class="mt-5 space-y-3.5">
+              <button type="button" onclick="openServiceModal('automation')" class="flex w-full items-center justify-between rounded-2xl border border-slate-800 bg-[#0B1120]/90 p-3.5 text-left transition hover:border-violet-500/50 hover:bg-slate-900">
+                <div class="flex items-center gap-3.5">
+                  <span class="icon-3d h-10 w-10 shrink-0 rounded-xl">
+                    <svg class="h-5 w-5" viewBox="0 0 28 28" fill="none">
+                      <defs>
+                        <linearGradient id="gAuto1" x1="3" y1="3" x2="25" y2="25" gradientUnits="userSpaceOnUse">
+                          <stop offset="0%" stop-color="#A78BFA" />
+                          <stop offset="100%" stop-color="#22D3EE" />
+                        </linearGradient>
+                      </defs>
+                      <rect x="4" y="5" width="8" height="7" rx="2" fill="url(#gAuto1)" fill-opacity="0.25" stroke="url(#gAuto1)" stroke-width="1.6" />
+                      <rect x="16" y="16" width="8" height="7" rx="2" fill="url(#gAuto1)" fill-opacity="0.35" stroke="url(#gAuto1)" stroke-width="1.6" />
+                      <path d="M12 8.5H18V16M16 19.5H10V12" stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="text-sm font-bold text-white">AI Workflow Automation</p>
+                    <p class="text-xs text-slate-400">n8n, APIs, Webhooks, CRM &amp; Reports</p>
+                  </div>
+                </div>
+                <span class="text-xs font-bold text-cyan-300" data-price-bdt="From ৳15,000" data-price-usd="From $199">From $199 →</span>
+              </button>
+
+              <button type="button" onclick="openServiceModal('agents')" class="flex w-full items-center justify-between rounded-2xl border border-slate-800 bg-[#0B1120]/90 p-3.5 text-left transition hover:border-cyan-500/50 hover:bg-slate-900">
+                <div class="flex items-center gap-3.5">
+                  <span class="icon-3d h-10 w-10 shrink-0 rounded-xl">
+                    <svg class="h-5 w-5" viewBox="0 0 28 28" fill="none">
+                      <defs>
+                        <linearGradient id="gAgent1" x1="4" y1="4" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                          <stop offset="0%" stop-color="#22D3EE" />
+                          <stop offset="100%" stop-color="#8B5CF6" />
+                        </linearGradient>
+                      </defs>
+                      <rect x="5" y="6" width="18" height="13" rx="4" fill="url(#gAgent1)" fill-opacity="0.22" stroke="url(#gAgent1)" stroke-width="1.6" />
+                      <circle cx="11" cy="12.5" r="1.7" fill="#22D3EE" />
+                      <circle cx="17" cy="12.5" r="1.7" fill="#A78BFA" />
+                      <path d="M11 23L14 19L17 23" stroke="url(#gAgent1)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="text-sm font-bold text-white">AI Agents &amp; RAG Support</p>
+                    <p class="text-xs text-slate-400">Web, WhatsApp, Messenger &amp; Telegram</p>
+                  </div>
+                </div>
+                <span class="text-xs font-bold text-cyan-300" data-price-bdt="From ৳20,000" data-price-usd="From $249">From $249 →</span>
+              </button>
+
+              <button type="button" onclick="openServiceModal('voice')" class="flex w-full items-center justify-between rounded-2xl border border-slate-800 bg-[#0B1120]/90 p-3.5 text-left transition hover:border-amber-500/50 hover:bg-slate-900">
+                <div class="flex items-center gap-3.5">
+                  <span class="icon-3d h-10 w-10 shrink-0 rounded-xl">
+                    <svg class="h-5 w-5" viewBox="0 0 28 28" fill="none">
+                      <defs>
+                        <linearGradient id="gVoice1" x1="4" y1="4" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                          <stop offset="0%" stop-color="#FBBF24" />
+                          <stop offset="100%" stop-color="#22D3EE" />
+                        </linearGradient>
+                      </defs>
+                      <rect x="11" y="5" width="6" height="11" rx="3" fill="url(#gVoice1)" fill-opacity="0.3" stroke="url(#gVoice1)" stroke-width="1.6" />
+                      <path d="M7 13C7 16.866 10.134 20 14 20C17.866 20 21 16.866 21 13M14 20V24M10.5 24H17.5" stroke="url(#gVoice1)" stroke-width="1.6" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="text-sm font-bold text-white">AI Voice Receptionists</p>
+                    <p class="text-xs text-slate-400">Phone Call Routing &amp; Booking</p>
+                  </div>
+                </div>
+                <span class="text-xs font-bold text-cyan-300" data-price-bdt="From ৳50,000" data-price-usd="From $599">From $599 →</span>
+              </button>
+
+              <button type="button" onclick="openServiceModal('software')" class="flex w-full items-center justify-between rounded-2xl border border-slate-800 bg-[#0B1120]/90 p-3.5 text-left transition hover:border-violet-500/50 hover:bg-slate-900">
+                <div class="flex items-center gap-3.5">
+                  <span class="icon-3d h-10 w-10 shrink-0 rounded-xl">
+                    <svg class="h-5 w-5" viewBox="0 0 28 28" fill="none">
+                      <defs>
+                        <linearGradient id="gSoft1" x1="4" y1="4" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                          <stop offset="0%" stop-color="#34D399" />
+                          <stop offset="100%" stop-color="#8B5CF6" />
+                        </linearGradient>
+                      </defs>
+                      <polygon points="14,4 24,9.5 14,15 4,9.5" fill="url(#gSoft1)" fill-opacity="0.28" stroke="url(#gSoft1)" stroke-width="1.5" stroke-linejoin="round" />
+                      <polyline points="4,14.5 14,20 24,14.5" stroke="#22D3EE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                      <polyline points="4,19.5 14,25 24,19.5" stroke="url(#gSoft1)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <div>
+                    <p class="text-sm font-bold text-white">Custom Software &amp; SaaS</p>
+                    <p class="text-xs text-slate-400">CRMs, Dashboards &amp; Internal Platforms</p>
+                  </div>
+                </div>
+                <span class="text-xs font-bold text-cyan-300" data-price-bdt="From ৳60,000" data-price-usd="From $799">From $799 →</span>
+              </button>
+            </div>
+
+            <p class="mt-4 text-center text-xs text-slate-400">
+              Click any solution above to inspect full deliverables &amp; package tiers
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Verified Technology Stack Strip -->
+      <div class="mt-16 rounded-2xl border border-slate-800/90 bg-[#0D1323]/80 p-5 backdrop-blur-md">
+        <p class="mb-3 text-center text-[11px] font-bold uppercase tracking-[0.2em] text-slate-400">
+          Production Technologies We Implement &amp; Support
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3">
+          <span class="rounded-lg border border-slate-700/70 bg-slate-900/90 px-3 py-1.5 text-xs font-semibold text-slate-200">n8n Workflows</span>
+          <span class="rounded-lg border border-slate-700/70 bg-slate-900/90 px-3 py-1.5 text-xs font-semibold text-slate-200">Large Language Models (LLMs)</span>
+          <span class="rounded-lg border border-slate-700/70 bg-slate-900/90 px-3 py-1.5 text-xs font-semibold text-slate-200">RAG &amp; Vector Databases</span>
+          <span class="rounded-lg border border-slate-700/70 bg-slate-900/90 px-3 py-1.5 text-xs font-semibold text-slate-200">PostgreSQL &amp; Supabase</span>
+          <span class="rounded-lg border border-slate-700/70 bg-slate-900/90 px-3 py-1.5 text-xs font-semibold text-slate-200">REST APIs &amp; Webhooks</span>
+          <span class="rounded-lg border border-slate-700/70 bg-slate-900/90 px-3 py-1.5 text-xs font-semibold text-slate-200">JavaScript / JSON</span>
+          <span class="rounded-lg border border-slate-700/70 bg-slate-900/90 px-3 py-1.5 text-xs font-semibold text-slate-200">Google Workspace</span>
+          <span class="rounded-lg border border-slate-700/70 bg-slate-900/90 px-3 py-1.5 text-xs font-semibold text-slate-200">Messaging &amp; E-Commerce APIs</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT RAJON NEURAL -->
+    <section id="about" class="reveal mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+      <div class="grid gap-10 lg:grid-cols-12 lg:items-start">
+        <div class="lg:col-span-6">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-cyan-400">About RAJON NEURAL</span>
+          <h2 class="font-syne mt-3 text-3xl font-extrabold text-white sm:text-4xl">
+            A Serious Technology Partner — Not Just a Tool Seller.
+          </h2>
+          <p class="mt-5 text-base leading-relaxed text-slate-300">
+            RAJON NEURAL is an AI Automation and Custom Software Development Agency helping businesses reduce repetitive manual work, improve operational efficiency, automate customer interactions, and build intelligent digital systems.
+          </p>
+          <p class="mt-4 text-base leading-relaxed text-slate-300">
+            We do not simply sell disconnected templates or generic AI tools. We analyze real business bottlenecks, design tailored technical architecture, build and integrate custom systems into your existing operations, deploy them reliably, and provide structured technical support.
+          </p>
+
+          <div class="mt-8 grid gap-4 sm:grid-cols-2">
+            <div class="glass-card rounded-2xl p-5">
+              <p class="text-xs font-bold uppercase tracking-wider text-violet-400">Our Mission</p>
+              <p class="mt-2 text-sm leading-relaxed text-slate-300">
+                To make advanced AI technology and practical business automation accessible to companies of every size.
+              </p>
+            </div>
+            <div class="glass-card rounded-2xl p-5">
+              <p class="text-xs font-bold uppercase tracking-wider text-cyan-400">Our Vision</p>
+              <p class="mt-2 text-sm leading-relaxed text-slate-300">
+                To build a globally recognized AI and Software Agency delivering intelligent solutions for businesses in Bangladesh and worldwide.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Engagement & Business Model Pillars -->
+        <div class="lg:col-span-6">
+          <div class="glass-card rounded-3xl p-6 sm:p-8">
+            <h3 class="font-syne text-xl font-bold text-white">How We Partner With Your Business</h3>
+            <p class="mt-1 text-sm text-slate-400">Flexible engagement models built for clarity, ownership, and long-term growth.</p>
+
+            <div class="mt-6 grid gap-4 sm:grid-cols-2">
+              <div class="rounded-2xl border border-slate-800 bg-[#0B1120]/85 p-4">
+                <span class="text-xs font-bold text-cyan-400">01. ONE-TIME PROJECTS</span>
+                <h4 class="mt-1 font-bold text-white">Custom Build &amp; Deployment</h4>
+                <p class="mt-1.5 text-xs leading-relaxed text-slate-300">
+                  End-to-end design, development, API integration, QA testing, and production deployment with clear fixed-scope milestones.
+                </p>
+              </div>
+
+              <div class="rounded-2xl border border-slate-800 bg-[#0B1120]/85 p-4">
+                <span class="text-xs font-bold text-violet-400">02. MONTHLY MAINTENANCE</span>
+                <h4 class="mt-1 font-bold text-white">Monitoring &amp; Support</h4>
+                <p class="mt-1.5 text-xs leading-relaxed text-slate-300">
+                  Ongoing system health checks, error troubleshooting, bug fixes, and defined technical support plans starting from <span class="font-semibold text-white" data-price-bdt="৳1,500/mo" data-price-usd="$19/mo">$19/mo</span>.
+                </p>
+              </div>
+
+              <div class="rounded-2xl border border-slate-800 bg-[#0B1120]/85 p-4">
+                <span class="text-xs font-bold text-amber-400">03. SYSTEM EXPANSION</span>
+                <h4 class="mt-1 font-bold text-white">Additional Development</h4>
+                <p class="mt-1.5 text-xs leading-relaxed text-slate-300">
+                  Start with a focused workflow and add new modules, channels, or third-party integrations as your team scales.
+                </p>
+              </div>
+
+              <div class="rounded-2xl border border-slate-800 bg-[#0B1120]/85 p-4">
+                <span class="text-xs font-bold text-emerald-400">04. CUSTOM SOFTWARE</span>
+                <h4 class="mt-1 font-bold text-white">Bespoke Platforms &amp; SaaS</h4>
+                <p class="mt-1.5 text-xs leading-relaxed text-slate-300">
+                  Tailored CRMs, inventory systems, internal management dashboards, and AI-powered web applications.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CORE SERVICES SECTION (Click Any Card or Button for Full Modal Details) -->
+    <section id="services" class="reveal mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+      <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-violet-400">Core Capabilities</span>
+          <h2 class="font-syne mt-2 text-3xl font-extrabold text-white sm:text-4xl">
+            Solutions Engineered for Measurable Efficiency
+          </h2>
+        </div>
+        <p class="max-w-md text-sm text-slate-300">
+          Click any service card or <strong class="text-white">View Details</strong> button to explore included deliverables, package tiers, timelines, and third-party API cost policies.
+        </p>
+      </div>
+
+      <div class="mt-12 grid gap-6 md:grid-cols-2">
+        <!-- Service 01: AI Automation -->
+        <article onclick="openServiceModal('automation')" class="glass-card tilt-card group cursor-pointer rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <span class="icon-3d h-11 w-11 rounded-2xl">
+                  <svg class="h-6 w-6" viewBox="0 0 28 28" fill="none">
+                    <rect x="4" y="5" width="8" height="7" rx="2" fill="#8B5CF6" fill-opacity="0.28" stroke="#A78BFA" stroke-width="1.6" />
+                    <rect x="16" y="16" width="8" height="7" rx="2" fill="#22D3EE" fill-opacity="0.28" stroke="#22D3EE" stroke-width="1.6" />
+                    <path d="M12 8.5H18V16M16 19.5H10V12" stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <span class="rounded-lg border border-violet-500/35 bg-violet-500/15 px-3 py-1 text-xs font-bold text-violet-300">SERVICE 01</span>
+              </div>
+              <span class="text-sm font-extrabold text-cyan-300" data-price-bdt="Starting at ৳15,000" data-price-usd="Starting at $199">Starting at $199</span>
+            </div>
+
+            <h3 class="font-syne mt-5 text-2xl font-bold text-white group-hover:text-cyan-300 transition">
+              AI Automation
+            </h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+              Automate repetitive business operations using workflow automation, APIs, databases, and intelligent processing—eliminating manual data entry and slow follow-ups.
+            </p>
+
+            <div class="mt-5 rounded-2xl border border-slate-800 bg-[#0B1120]/80 p-4">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Business Problem Solved</p>
+              <p class="mt-1 text-xs text-slate-300">
+                Removes hours of repetitive copy-pasting, delayed lead follow-ups, invoicing bottlenecks, and disconnected spreadsheets.
+              </p>
+            </div>
+
+            <ul class="mt-5 grid grid-cols-1 gap-2 text-xs text-slate-300 sm:grid-cols-2">
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Lead Collection &amp; CRM Sync</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Email &amp; Follow-up Systems</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Order &amp; Invoice Processing</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Automated Business Reports</li>
+            </ul>
+          </div>
+
+          <div class="mt-7 flex items-center justify-between border-t border-slate-800 pt-5">
+            <span class="text-xs text-slate-400">3 Tiers: Starter • Business • Advanced</span>
+            <button type="button" onclick="event.stopPropagation(); openServiceModal('automation')" class="btn-secondary rounded-xl px-4 py-2.5 text-xs font-bold">
+              View Details →
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 02: AI Agents & Customer Support -->
+        <article onclick="openServiceModal('agents')" class="glass-card tilt-card group cursor-pointer rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <span class="icon-3d h-11 w-11 rounded-2xl">
+                  <svg class="h-6 w-6" viewBox="0 0 28 28" fill="none">
+                    <rect x="5" y="6" width="18" height="13" rx="4" fill="#22D3EE" fill-opacity="0.24" stroke="#22D3EE" stroke-width="1.6" />
+                    <circle cx="11" cy="12.5" r="1.7" fill="#22D3EE" />
+                    <circle cx="17" cy="12.5" r="1.7" fill="#A78BFA" />
+                    <path d="M11 23L14 19L17 23" stroke="#A78BFA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="rounded-lg border border-cyan-500/35 bg-cyan-500/15 px-3 py-1 text-xs font-bold text-cyan-300">SERVICE 02</span>
+              </div>
+              <span class="text-sm font-extrabold text-cyan-300" data-price-bdt="Starting at ৳20,000" data-price-usd="Starting at $249">Starting at $249</span>
+            </div>
+
+            <h3 class="font-syne mt-5 text-2xl font-bold text-white group-hover:text-cyan-300 transition">
+              AI Agents &amp; Customer Support
+            </h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+              AI-powered conversational agents trained on your business knowledge base to answer customer questions, track orders, qualify leads, and hand off seamlessly to humans.
+            </p>
+
+            <div class="mt-5 rounded-2xl border border-slate-800 bg-[#0B1120]/80 p-4">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Business Problem Solved</p>
+              <p class="mt-1 text-xs text-slate-300">
+                Prevents lost customers caused by slow reply times outside business hours across Website, WhatsApp, Messenger, and Telegram.
+              </p>
+            </div>
+
+            <ul class="mt-5 grid grid-cols-1 gap-2 text-xs text-slate-300 sm:grid-cols-2">
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Website &amp; WhatsApp AI Agents</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Messenger &amp; Telegram Bots</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Knowledge-Base RAG Chatbots</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Order Tracking &amp; Human Handoff</li>
+            </ul>
+          </div>
+
+          <div class="mt-7 flex items-center justify-between border-t border-slate-800 pt-5">
+            <span class="text-xs text-slate-400">3 Tiers: Basic • Support • Advanced</span>
+            <button type="button" onclick="event.stopPropagation(); openServiceModal('agents')" class="btn-secondary rounded-xl px-4 py-2.5 text-xs font-bold">
+              View Details →
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 03: AI Voice Agents -->
+        <article onclick="openServiceModal('voice')" class="glass-card tilt-card group cursor-pointer rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <span class="icon-3d h-11 w-11 rounded-2xl">
+                  <svg class="h-6 w-6" viewBox="0 0 28 28" fill="none">
+                    <rect x="11" y="5" width="6" height="11" rx="3" fill="#FBBF24" fill-opacity="0.28" stroke="#FBBF24" stroke-width="1.6" />
+                    <path d="M7 13C7 16.866 10.134 20 14 20C17.866 20 21 16.866 21 13M14 20V24M10.5 24H17.5" stroke="#22D3EE" stroke-width="1.6" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <span class="rounded-lg border border-amber-500/35 bg-amber-500/15 px-3 py-1 text-xs font-bold text-amber-300">SERVICE 03</span>
+              </div>
+              <span class="text-sm font-extrabold text-cyan-300" data-price-bdt="Starting at ৳50,000" data-price-usd="Starting at $599">Starting at $599</span>
+            </div>
+
+            <h3 class="font-syne mt-5 text-2xl font-bold text-white group-hover:text-cyan-300 transition">
+              AI Voice Agents
+            </h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+              Natural-sounding AI voice systems that handle incoming phone calls, answer business questions, qualify callers, route urgent inquiries, and book appointments automatically.
+            </p>
+
+            <div class="mt-5 rounded-2xl border border-slate-800 bg-[#0B1120]/80 p-4">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Business Problem Solved</p>
+              <p class="mt-1 text-xs text-slate-300">
+                Eliminates missed phone calls, busy front-desk bottlenecks, and manual appointment scheduling for clinics, real estate, and service firms.
+              </p>
+            </div>
+
+            <ul class="mt-5 grid grid-cols-1 gap-2 text-xs text-slate-300 sm:grid-cols-2">
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> 24/7 AI Phone Receptionists</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Automated Appointment Booking</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Phone Lead Qualification</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Intelligent Call Routing</li>
+            </ul>
+          </div>
+
+          <div class="mt-7 flex items-center justify-between border-t border-slate-800 pt-5">
+            <span class="text-xs text-slate-400">3 Tiers: Basic • Business • Advanced</span>
+            <button type="button" onclick="event.stopPropagation(); openServiceModal('voice')" class="btn-secondary rounded-xl px-4 py-2.5 text-xs font-bold">
+              View Details →
+            </button>
+          </div>
+        </article>
+
+        <!-- Service 04: Custom Software Development -->
+        <article onclick="openServiceModal('software')" class="glass-card tilt-card group cursor-pointer rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <span class="icon-3d h-11 w-11 rounded-2xl">
+                  <svg class="h-6 w-6" viewBox="0 0 28 28" fill="none">
+                    <polygon points="14,4 24,9.5 14,15 4,9.5" fill="#34D399" fill-opacity="0.25" stroke="#34D399" stroke-width="1.5" stroke-linejoin="round" />
+                    <polyline points="4,14.5 14,20 24,14.5" stroke="#22D3EE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    <polyline points="4,19.5 14,25 24,19.5" stroke="#A78BFA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="rounded-lg border border-emerald-500/35 bg-emerald-500/15 px-3 py-1 text-xs font-bold text-emerald-300">SERVICE 04</span>
+              </div>
+              <span class="text-sm font-extrabold text-cyan-300" data-price-bdt="Starting at ৳60,000" data-price-usd="Starting at $799">Starting at $799</span>
+            </div>
+
+            <h3 class="font-syne mt-5 text-2xl font-bold text-white group-hover:text-cyan-300 transition">
+              Custom Software Development
+            </h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+              Tailor-made business management platforms, internal operational tools, custom CRMs, dashboards, and AI-powered web applications built around your exact workflow.
+            </p>
+
+            <div class="mt-5 rounded-2xl border border-slate-800 bg-[#0B1120]/80 p-4">
+              <p class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Business Problem Solved</p>
+              <p class="mt-1 text-xs text-slate-300">
+                Replaces rigid off-the-shelf software and fragile spreadsheets with a centralized, scalable system designed for your operations.
+              </p>
+            </div>
+
+            <ul class="mt-5 grid grid-cols-1 gap-2 text-xs text-slate-300 sm:grid-cols-2">
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Custom CRMs &amp; Portals</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Inventory &amp; Order Systems</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Executive Analytics Dashboards</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> AI-Powered SaaS Applications</li>
+            </ul>
+          </div>
+
+          <div class="mt-7 flex items-center justify-between border-t border-slate-800 pt-5">
+            <span class="text-xs text-slate-400">3 Tiers: Small Biz • BMS • Enterprise</span>
+            <button type="button" onclick="event.stopPropagation(); openServiceModal('software')" class="btn-secondary rounded-xl px-4 py-2.5 text-xs font-bold">
+              View Details →
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. INDUSTRIES & GLOBAL MARKETS WE SERVE -->
+    <section class="reveal mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
+      <div class="glass-card rounded-3xl p-7 sm:p-10">
+        <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-cyan-400">Industries &amp; Global Reach</span>
+            <h2 class="font-syne mt-2 text-2xl font-extrabold text-white sm:text-3xl">
+              Built for Modern Businesses in Bangladesh &amp; Worldwide
+            </h2>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="rounded-full border border-violet-500/40 bg-violet-500/15 px-3.5 py-1.5 text-xs font-bold text-violet-200">Bangladesh</span>
+            <span class="rounded-full border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-300">United States</span>
+            <span class="rounded-full border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-300">United Kingdom</span>
+            <span class="rounded-full border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-300">Canada</span>
+            <span class="rounded-full border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-300">Australia</span>
+            <span class="rounded-full border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-300">Europe &amp; Middle East</span>
+          </div>
+        </div>
+
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-2xl border border-slate-800 bg-[#0B1120]/80 p-4">
+            <p class="font-bold text-white">1. E-Commerce &amp; Online Stores</p>
+            <p class="mt-1 text-xs text-slate-400">Automated order tracking, customer support bots, and inventory alerts.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-[#0B1120]/80 p-4">
+            <p class="font-bold text-white">2. Healthcare &amp; Medical Clinics</p>
+            <p class="mt-1 text-xs text-slate-400">AI voice receptionists, appointment scheduling, and patient FAQ assistants.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-[#0B1120]/80 p-4">
+            <p class="font-bold text-white">3. Real Estate Agencies</p>
+            <p class="mt-1 text-xs text-slate-400">24/7 property inquiry qualification, viewing bookings, and CRM sync.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-[#0B1120]/80 p-4">
+            <p class="font-bold text-white">4. Digital Marketing Agencies</p>
+            <p class="mt-1 text-xs text-slate-400">Client reporting automation, lead routing, and white-label workflows.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-[#0B1120]/80 p-4">
+            <p class="font-bold text-white">5. Professional Service Firms</p>
+            <p class="mt-1 text-xs text-slate-400">Automated client intake, document workflows, and billing reminders.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-[#0B1120]/80 p-4">
+            <p class="font-bold text-white">6. Education &amp; Training</p>
+            <p class="mt-1 text-xs text-slate-400">Course advisor chatbots, student enrollment pipelines, and RAG study bots.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-[#0B1120]/80 p-4">
+            <p class="font-bold text-white">7. Small &amp; Medium Enterprises</p>
+            <p class="mt-1 text-xs text-slate-400">Affordable entry-level automations that save daily administrative hours.</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-[#0B1120]/80 p-4">
+            <p class="font-bold text-white">8. Growing Startups</p>
+            <p class="mt-1 text-xs text-slate-400">Custom MVPs, AI-powered SaaS products, and scalable backend APIs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FEATURED DEMONSTRATION PROJECTS (Explicitly Labeled as Demonstration Systems) -->
+    <section id="projects" class="reveal mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+      <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-amber-400">Interactive Architecture Demos</span>
+          <h2 class="font-syne mt-2 text-3xl font-extrabold text-white sm:text-4xl">
+            Featured Demonstration Systems
+          </h2>
+        </div>
+        <p class="max-w-md text-xs text-slate-400 sm:text-sm">
+          Note: The systems below are <strong class="text-slate-200">RAJON NEURAL internal demonstration builds</strong> engineered to showcase our technical architecture. Click any project to test its interactive flow.
+        </p>
+      </div>
+
+      <div class="mt-12 grid gap-6 lg:grid-cols-3">
+        <!-- Demo 1: BrightCare AI Voice Receptionist -->
+        <div onclick="openProjectModal('brightcare')" class="glass-card tilt-card group cursor-pointer rounded-3xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="rounded-full border border-amber-500/35 bg-amber-500/10 px-3 py-1 text-[11px] font-bold text-amber-300">
+                DEMONSTRATION SYSTEM
+              </span>
+              <span class="text-xs font-semibold text-slate-400">AI Voice Agent</span>
+            </div>
+
+            <h3 class="font-syne mt-5 text-xl font-bold text-white group-hover:text-cyan-300 transition">
+              BrightCare AI Voice Receptionist
+            </h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+              An automated clinic phone receptionist capable of answering patient inquiries, checking doctor availability, booking appointments, and routing urgent calls.
+            </p>
+
+            <div class="mt-5 flex flex-wrap gap-1.5">
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-[11px] font-medium text-cyan-300">Voice LLM</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-[11px] font-medium text-violet-300">n8n Webhooks</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-[11px] font-medium text-slate-300">Calendar Sync</span>
+            </div>
+          </div>
+
+          <div class="mt-6 border-t border-slate-800 pt-4">
+            <button type="button" onclick="event.stopPropagation(); openProjectModal('brightcare')" class="btn-secondary w-full rounded-xl py-2.5 text-xs font-bold">
+              Inspect System &amp; Interactive Demo →
+            </button>
+          </div>
+        </div>
+
+        <!-- Demo 2: Custom Knowledge-Base RAG Chatbot -->
+        <div onclick="openProjectModal('rag')" class="glass-card tilt-card group cursor-pointer rounded-3xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="rounded-full border border-amber-500/35 bg-amber-500/10 px-3 py-1 text-[11px] font-bold text-amber-300">
+                DEMONSTRATION SYSTEM
+              </span>
+              <span class="text-xs font-semibold text-slate-400">RAG Intelligence</span>
+            </div>
+
+            <h3 class="font-syne mt-5 text-xl font-bold text-white group-hover:text-cyan-300 transition">
+              Custom Knowledge-Base RAG Chatbot
+            </h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+              Retrieval-Augmented Generation assistant grounded strictly in company PDFs, policies, and product catalogs—delivering accurate answers without hallucination.
+            </p>
+
+            <div class="mt-5 flex flex-wrap gap-1.5">
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-[11px] font-medium text-cyan-300">Vector Embeddings</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-[11px] font-medium text-violet-300">PostgreSQL / Supabase</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-[11px] font-medium text-slate-300">REST API</span>
+            </div>
+          </div>
+
+          <div class="mt-6 border-t border-slate-800 pt-4">
+            <button type="button" onclick="event.stopPropagation(); openProjectModal('rag')" class="btn-secondary w-full rounded-xl py-2.5 text-xs font-bold">
+              Inspect System &amp; Interactive Demo →
+            </button>
+          </div>
+        </div>
+
+        <!-- Demo 3: AI Customer Support Agent -->
+        <div onclick="openProjectModal('support')" class="glass-card tilt-card group cursor-pointer rounded-3xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="rounded-full border border-amber-500/35 bg-amber-500/10 px-3 py-1 text-[11px] font-bold text-amber-300">
+                DEMONSTRATION SYSTEM
+              </span>
+              <span class="text-xs font-semibold text-slate-400">Omnichannel Support</span>
+            </div>
+
+            <h3 class="font-syne mt-5 text-xl font-bold text-white group-hover:text-cyan-300 transition">
+              AI Customer Support Agent
+            </h3>
+            <p class="mt-2.5 text-sm leading-relaxed text-slate-300">
+              Multi-channel support agent that resolves FAQs, queries live order status from databases, captures lead details, and escalates complex tickets to human agents.
+            </p>
+
+            <div class="mt-5 flex flex-wrap gap-1.5">
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-[11px] font-medium text-cyan-300">n8n Orchestration</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-[11px] font-medium text-violet-300">Database Lookup</span>
+              <span class="rounded-md bg-slate-800/90 px-2.5 py-1 text-[11px] font-medium text-slate-300">Human Handoff</span>
+            </div>
+          </div>
+
+          <div class="mt-6 border-t border-slate-800 pt-4">
+            <button type="button" onclick="event.stopPropagation(); openProjectModal('support')" class="btn-secondary w-full rounded-xl py-2.5 text-xs font-bold">
+              Inspect System &amp; Interactive Demo →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. INTERACTIVE PRICING & MONTHLY MAINTENANCE -->
+    <section id="pricing" class="reveal mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+      <div class="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-cyan-400">Transparent Investment</span>
+          <h2 class="font-syne mt-2 text-3xl font-extrabold text-white sm:text-4xl">
+            Market-Tailored Pricing &amp; Maintenance
+          </h2>
+          <p class="mt-2 max-w-2xl text-sm text-slate-300">
+            Switch between <strong class="text-white">Bangladesh (BDT ৳)</strong> and <strong class="text-white">International (USD $)</strong> pricing. All prices are starting rates based on defined scope.
+          </p>
+        </div>
+
+        <!-- Secondary Currency Toggle Switch -->
+        <div class="inline-flex items-center gap-2 rounded-2xl border border-slate-700 bg-[#10172A] p-1.5">
+          <button type="button" id="pricing-btn-usd" onclick="setCurrency('USD')" class="rounded-xl px-4 py-2 text-xs font-bold transition">
+            International (USD $)
+          </button>
+          <button type="button" id="pricing-btn-bdt" onclick="setCurrency('BDT')" class="rounded-xl px-4 py-2 text-xs font-bold transition">
+            Bangladesh (BDT ৳)
+          </button>
+        </div>
+      </div>
+
+      <!-- 3 Tier Overview Cards -->
+      <div class="mt-12 grid gap-6 lg:grid-cols-3">
+        <!-- Starter Overview -->
+        <div class="glass-card rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Entry-Level Launch</span>
+            <h3 class="font-syne mt-2 text-2xl font-bold text-white">Starter</h3>
+            <div class="mt-4 flex items-baseline gap-2">
+              <span class="font-syne text-3xl font-extrabold text-white" data-price-bdt="From ৳15,000" data-price-usd="From $199">From $199</span>
+              <span class="text-xs text-slate-400">one-time project</span>
+            </div>
+            <p class="mt-3 text-xs leading-relaxed text-slate-300">
+              Ideal for businesses automating their first core workflow or launching a website knowledge chatbot.
+            </p>
+            <ul class="mt-6 space-y-2.5 text-xs text-slate-300">
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> 1 Core Workflow or Basic AI Chatbot</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Up to 2 App / API Integrations</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> 2 Structured Revision Rounds</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> End-to-End QA Testing &amp; Deployment</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Handover Documentation + 14 Days Support</li>
+            </ul>
+          </div>
+          <button type="button" onclick="selectServiceAndScroll('AI Automation')" class="btn-secondary mt-8 w-full rounded-xl py-3.5 text-xs font-bold">
+            Start with Starter →
+          </button>
+        </div>
+
+        <!-- Growth Overview (Highlighted) -->
+        <div class="glass-card relative rounded-3xl border-violet-500/60 bg-gradient-to-b from-[#162038]/95 to-[#10172A]/95 p-7 shadow-2xl shadow-violet-900/25 flex flex-col justify-between">
+          <div class="absolute -top-3.5 right-6 rounded-full bg-gradient-to-r from-violet-600 to-cyan-500 px-3.5 py-1 text-[11px] font-extrabold tracking-wide text-white shadow-lg">
+            MOST REQUESTED
+          </div>
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-cyan-400">Connected Operations</span>
+            <h3 class="font-syne mt-2 text-2xl font-bold text-white">Growth</h3>
+            <div class="mt-4 flex items-baseline gap-2">
+              <span class="font-syne text-3xl font-extrabold text-white" data-price-bdt="From ৳30,000" data-price-usd="From $399">From $399</span>
+              <span class="text-xs text-slate-400">one-time project</span>
+            </div>
+            <p class="mt-3 text-xs leading-relaxed text-slate-300">
+              Built for growing businesses connecting multi-step workflows, CRM sync, and omnichannel AI customer support.
+            </p>
+            <ul class="mt-6 space-y-2.5 text-xs text-slate-200">
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Multi-Step Workflow or Full AI Support Agent</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Up to 5 Integrated Platforms / Databases</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> RAG Knowledge Base &amp; Human Handoff</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> 3 Structured Revision Rounds + Full QA</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Handover Training + 30 Days Support</li>
+            </ul>
+          </div>
+          <button type="button" onclick="selectServiceAndScroll('AI Customer Support Agent')" class="btn-primary mt-8 w-full rounded-xl py-3.5 text-xs font-bold">
+            Start Growth Project →
+          </button>
+        </div>
+
+        <!-- Enterprise / Custom Overview -->
+        <div class="glass-card rounded-3xl p-7 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Full-Scale Architecture</span>
+            <h3 class="font-syne mt-2 text-2xl font-bold text-white">Enterprise &amp; Custom</h3>
+            <div class="mt-4 flex items-baseline gap-2">
+              <span class="font-syne text-3xl font-extrabold text-white" data-price-bdt="৳60,000+" data-price-usd="$799+"> $799+</span>
+              <span class="text-xs text-slate-400">custom quotation</span>
+            </div>
+            <p class="mt-3 text-xs leading-relaxed text-slate-300">
+              For advanced automation suites, AI voice receptionists, custom CRMs, management portals, and SaaS applications.
+            </p>
+            <ul class="mt-6 space-y-2.5 text-xs text-slate-300">
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Custom Software, Voice AI, or Multi-Agent Suite</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Custom Database &amp; API Architecture</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Milestone Delivery (50% / 30% / 20%)</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Comprehensive QA &amp; Security Hardening</li>
+              <li class="flex items-center gap-2"><span class="text-cyan-400">✓</span> Full Documentation + Optional Monthly SLA</li>
+            </ul>
+          </div>
+          <button type="button" onclick="selectServiceAndScroll('Custom Software')" class="btn-secondary mt-8 w-full rounded-xl py-3.5 text-xs font-bold">
+            Request Custom Quote →
+          </button>
+        </div>
+      </div>
+
+      <!-- Complete Service-Specific Pricing Matrix -->
+      <div class="mt-12 glass-card overflow-hidden rounded-3xl">
+        <div class="border-b border-slate-800 px-6 py-5 sm:px-8">
+          <h3 class="font-syne text-lg font-bold text-white">Service-Specific Starting Price Guide</h3>
+          <p class="mt-1 text-xs text-slate-400">Final written quotations depend on project complexity, modules, integrations, and infrastructure requirements.</p>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <thead class="bg-[#0B1120] text-slate-300">
+              <tr>
+                <th class="px-6 py-4 font-bold">Service Category</th>
+                <th class="px-6 py-4 font-bold">Tier 01 (Starter / Basic)</th>
+                <th class="px-6 py-4 font-bold">Tier 02 (Business / Standard)</th>
+                <th class="px-6 py-4 font-bold">Tier 03 (Advanced)</th>
+                <th class="px-6 py-4 text-right font-bold">Scope</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/80 text-slate-200">
+              <tr class="hover:bg-slate-900/50">
+                <td class="px-6 py-4 font-bold text-white">01. AI Automation</td>
+                <td class="px-6 py-4 font-semibold text-cyan-400" data-price-bdt="৳15,000" data-price-usd="$199">$199</td>
+                <td class="px-6 py-4 font-semibold text-cyan-400" data-price-bdt="৳30,000" data-price-usd="$399">$399</td>
+                <td class="px-6 py-4 font-semibold text-cyan-400" data-price-bdt="৳60,000+" data-price-usd="$799+">$799+</td>
+                <td class="px-6 py-4 text-right">
+                  <button type="button" onclick="openServiceModal('automation')" class="text-xs font-bold text-violet-400 hover:underline">Details</button>
+                </td>
+              </tr>
+              <tr class="hover:bg-slate-900/50">
+                <td class="px-6 py-4 font-bold text-white">02. AI Agents &amp; Customer Support</td>
+                <td class="px-6 py-4 font-semibold text-cyan-400" data-price-bdt="৳20,000" data-price-usd="$249">$249</td>
+                <td class="px-6 py-4 font-semibold text-cyan-400" data-price-bdt="৳40,000" data-price-usd="$499">$499</td>
+                <td class="px-6 py-4 font-semibold text-cyan-400" data-price-bdt="৳75,000+" data-price-usd="$999+">$999+</td>
+                <td class="px-6 py-4 text-right">
+                  <button type="button" onclick="openServiceModal('agents')" class="text-xs font-bold text-violet-400 hover:underline">Details</button>
+                </td>
+              </tr>
+              <tr class="hover:bg-slate-900/50">
+                <td class="px-6 py-4 font-bold text-white">03. AI Voice Agents</td>
+                <td class="px-6 py-4 font-semibold text-cyan-400" data-price-bdt="৳50,000" data-price-usd="$599">$599</td>
+                <td class="px-6 py-4 font-semibold text-cyan-400" data-price-bdt="৳80,000" data-price-usd="$999">$999</td>
+                <td class="px-6 py-4 font-semibold text-cyan-400" data-price-bdt="Custom" data-price-usd="$1,499+">$1,499+</td>
+                <td class="px-6 py-4 text-right">
+                  <button type="button" onclick="openServiceModal('voice')" class="text-xs font-bold text-violet-400 hover:underline">Details</button>
+                </td>
+              </tr>
+              <tr class="hover:bg-slate-900/50">
+                <td class="px-6 py-4 font-bold text-white">04. Custom Software Development</td>
+                <td class="px-6 py-4 font-semibold text-cyan-400" data-price-bdt="৳60,000" data-price-usd="$799">$799</td>
+                <td class="px-6 py-4 font-semibold text-cyan-400" data-price-bdt="৳120,000" data-price-usd="$1,499">$1,499</td>
+                <td class="px-6 py-4 font-semibold text-cyan-400" data-price-bdt="Custom" data-price-usd="$2,500+">$2,500+</td>
+                <td class="px-6 py-4 text-right">
+                  <button type="button" onclick="openServiceModal('software')" class="text-xs font-bold text-violet-400 hover:underline">Details</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Important Cost Policy Notice -->
+      <div class="mt-6 rounded-2xl border border-amber-500/35 bg-amber-500/10 p-5">
+        <p class="text-xs font-bold uppercase tracking-wider text-amber-300">Important Cost Policy &amp; Third-Party Transparency</p>
+        <p class="mt-1.5 text-xs leading-relaxed text-slate-200 sm:text-sm">
+          Development fees cover architecture, engineering, integration, QA testing, and deployment. Usage-based third-party expenses—including <strong>AI API tokens, voice API &amp; call minutes, phone numbers, WhatsApp Business provider fees, cloud hosting/servers, and domains</strong>—are billed directly by the respective providers and paid separately by the client. We never promise "unlimited development" at a fixed price.
+        </p>
+      </div>
+
+      <!-- Monthly Maintenance Plans -->
+      <div class="mt-16">
+        <div class="mb-8">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-violet-400">Recurring Reliability</span>
+          <h3 class="font-syne mt-2 text-2xl font-extrabold text-white sm:text-3xl">Optional Monthly Maintenance Plans</h3>
+          <p class="mt-1 text-sm text-slate-300">Keep your automations, AI agents, and custom software monitored and healthy after launch.</p>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-3">
+          <div class="glass-card rounded-3xl p-6">
+            <div class="flex items-center justify-between">
+              <h4 class="font-syne text-lg font-bold text-white">Basic Plan</h4>
+              <span class="font-syne text-xl font-extrabold text-cyan-400" data-price-bdt="৳1,500/mo" data-price-usd="$19/mo">$19/mo</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-xs text-slate-300">
+              <li>• Basic system health checks</li>
+              <li>• Agreed routine maintenance</li>
+              <li>• Minor troubleshooting (48h response window)</li>
+            </ul>
+          </div>
+
+          <div class="glass-card rounded-3xl border-cyan-500/40 p-6">
+            <div class="flex items-center justify-between">
+              <h4 class="font-syne text-lg font-bold text-white">Standard Plan</h4>
+              <span class="font-syne text-xl font-extrabold text-cyan-400" data-price-bdt="৳4,000/mo" data-price-usd="$49/mo">$49/mo</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-xs text-slate-300">
+              <li>• Regular workflow &amp; API monitoring</li>
+              <li>• Bug fixes &amp; error troubleshooting</li>
+              <li>• Small configuration updates (24h response window)</li>
+            </ul>
+          </div>
+
+          <div class="glass-card rounded-3xl p-6">
+            <div class="flex items-center justify-between">
+              <h4 class="font-syne text-lg font-bold text-white">Premium Plan</h4>
+              <span class="font-syne text-xl font-extrabold text-cyan-400" data-price-bdt="৳8,000/mo" data-price-usd="$99/mo">$99/mo</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-xs text-slate-300">
+              <li>• Priority technical support</li>
+              <li>• Advanced monitoring &amp; regular performance checks</li>
+              <li>• Agreed maintenance &amp; prompt optimizations</li>
+            </ul>
+          </div>
+        </div>
+        <p class="mt-3 text-xs text-slate-400">Note: New features, new workflows, and major system expansions are scoped and billed separately.</p>
+      </div>
+    </section>
+
+    <!-- 8. HOW WE WORK (9-STEP TRANSPARENT PROCESS) -->
+    <section id="process" class="reveal mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-cyan-400">Structured Engineering Process</span>
+        <h2 class="font-syne mt-2 text-3xl font-extrabold text-white sm:text-4xl">
+          How RAJON NEURAL Delivers Every Project
+        </h2>
+        <p class="mt-3 text-sm text-slate-300 sm:text-base">
+          From initial discovery to quality assurance and documented handover, every project follows a clear 9-step engineering workflow.
+        </p>
+      </div>
+
+      <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="glass-card rounded-2xl p-5">
+          <span class="text-xs font-extrabold text-cyan-400">STEP 01</span>
+          <h3 class="font-syne mt-1 text-lg font-bold text-white">Discovery</h3>
+          <p class="mt-2 text-xs leading-relaxed text-slate-300">We examine your business workflows, operational bottlenecks, existing tools, and measurable goals.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5">
+          <span class="text-xs font-extrabold text-cyan-400">STEP 02</span>
+          <h3 class="font-syne mt-1 text-lg font-bold text-white">Solution Planning</h3>
+          <p class="mt-2 text-xs leading-relaxed text-slate-300">We architect the technical workflow, data flow, AI logic, and exact project boundaries.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5">
+          <span class="text-xs font-extrabold text-cyan-400">STEP 03</span>
+          <h3 class="font-syne mt-1 text-lg font-bold text-white">Proposal &amp; Quotation</h3>
+          <p class="mt-2 text-xs leading-relaxed text-slate-300">Written proposal detailing features, deliverables, pricing, timeline, payment terms, and support scope.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5 border-violet-500/40">
+          <span class="text-xs font-extrabold text-violet-400">STEP 04</span>
+          <h3 class="font-syne mt-1 text-lg font-bold text-white">Project Confirmation</h3>
+          <p class="mt-2 text-xs leading-relaxed text-slate-300">Standard milestone schedule: <strong>50% advance</strong>, <strong>30% at agreed milestone</strong>, and <strong>20% before final handover</strong>.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5">
+          <span class="text-xs font-extrabold text-cyan-400">STEP 05</span>
+          <h3 class="font-syne mt-1 text-lg font-bold text-white">Development</h3>
+          <p class="mt-2 text-xs leading-relaxed text-slate-300">System architecture, API/webhook integrations, database configuration, AI prompt/RAG setup, and UI build.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5">
+          <span class="text-xs font-extrabold text-cyan-400">STEP 06</span>
+          <h3 class="font-syne mt-1 text-lg font-bold text-white">Quality Assurance</h3>
+          <p class="mt-2 text-xs leading-relaxed text-slate-300">Rigorous testing of edge cases, invalid inputs, error handling, duplicate requests, and expected outputs.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5">
+          <span class="text-xs font-extrabold text-cyan-400">STEP 07</span>
+          <h3 class="font-syne mt-1 text-lg font-bold text-white">Deployment</h3>
+          <p class="mt-2 text-xs leading-relaxed text-slate-300">Clean production deployment on your cloud hosting, server, or approved infrastructure.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5">
+          <span class="text-xs font-extrabold text-cyan-400">STEP 08</span>
+          <h3 class="font-syne mt-1 text-lg font-bold text-white">Handover</h3>
+          <p class="mt-2 text-xs leading-relaxed text-slate-300">Complete credentials transfer, operational documentation, and team walkthrough instructions.</p>
+        </div>
+
+        <div class="glass-card rounded-2xl p-5">
+          <span class="text-xs font-extrabold text-cyan-400">STEP 09</span>
+          <h3 class="font-syne mt-1 text-lg font-bold text-white">Ongoing Support</h3>
+          <p class="mt-2 text-xs leading-relaxed text-slate-300">Included post-launch warranty window plus optional monthly maintenance and feature expansions.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. WHY CHOOSE US -->
+    <section class="reveal mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <div class="glass-card rounded-3xl p-7 sm:p-10">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-violet-400">Why RAJON NEURAL</span>
+        <h2 class="font-syne mt-2 text-2xl font-extrabold text-white sm:text-3xl">
+          Engineered for Reliability, Transparency &amp; Business Outcomes
+        </h2>
+        <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div>
+            <h3 class="font-bold text-white">Problem-First Engineering</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slate-300">We start with your business workflow and ROI—never forcing unnecessary AI complexity where a clean automation works better.</p>
+          </div>
+          <div>
+            <h3 class="font-bold text-white">Full System Ownership</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slate-300">Systems are deployed on your accounts with clear documentation and credentials so your business owns its infrastructure.</p>
+          </div>
+          <div>
+            <h3 class="font-bold text-white">Honest Scope &amp; Pricing</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slate-300">Clear BDT and USD pricing tiers, explicit third-party API disclosures, and milestone-based payments.</p>
+          </div>
+          <div>
+            <h3 class="font-bold text-white">Tested Against Edge Cases</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slate-300">Every workflow and AI agent undergoes QA testing for invalid inputs, fallback routing, and API error handling before launch.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. INTERACTIVE FAQ ACCORDION -->
+    <section id="faq" class="reveal mx-auto max-w-4xl px-4 py-20 sm:px-6 lg:px-8">
+      <div class="text-center">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-cyan-400">Clear Answers</span>
+        <h2 class="font-syne mt-2 text-3xl font-extrabold text-white sm:text-4xl">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="mt-10 space-y-3.5" id="faq-container">
+        <div class="glass-card rounded-2xl overflow-hidden">
+          <button type="button" class="faq-trigger flex w-full items-center justify-between px-6 py-4 text-left text-sm font-bold text-white sm:text-base">
+            <span>Are AI API fees, hosting, and WhatsApp/Voice charges included in your development price?</span>
+            <span class="faq-icon ml-4 text-xl text-cyan-400 transition-transform">+</span>
+          </button>
+          <div class="faq-content hidden border-t border-slate-800/80 px-6 py-4 text-xs leading-relaxed text-slate-300 sm:text-sm">
+            No. Our project fee covers architecture, development, integration, testing, and deployment. Ongoing usage-based costs such as LLM API tokens, voice call minutes, phone numbers, WhatsApp provider fees, cloud servers, and domains are billed directly by those third-party providers to your account.
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl overflow-hidden">
+          <button type="button" class="faq-trigger flex w-full items-center justify-between px-6 py-4 text-left text-sm font-bold text-white sm:text-base">
+            <span>How does the payment structure work for new projects?</span>
+            <span class="faq-icon ml-4 text-xl text-cyan-400 transition-transform">+</span>
+          </button>
+          <div class="faq-content hidden border-t border-slate-800/80 px-6 py-4 text-xs leading-relaxed text-slate-300 sm:text-sm">
+            Once you approve our written proposal and quotation, our standard milestone payment structure is <strong>50% advance</strong> to initiate development, <strong>30% at an agreed development milestone</strong>, and <strong>20% prior to final handover</strong>. Smaller starter automations may use a simplified 50% / 50% structure.
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl overflow-hidden">
+          <button type="button" class="faq-trigger flex w-full items-center justify-between px-6 py-4 text-left text-sm font-bold text-white sm:text-base">
+            <span>Do you work with both Bangladeshi businesses and international clients?</span>
+            <span class="faq-icon ml-4 text-xl text-cyan-400 transition-transform">+</span>
+          </button>
+          <div class="faq-content hidden border-t border-slate-800/80 px-6 py-4 text-xs leading-relaxed text-slate-300 sm:text-sm">
+            Yes. We serve businesses across Bangladesh (with transparent BDT pricing) as well as clients in the United States, United Kingdom, Canada, Australia, Europe, and the Middle East (with USD pricing).
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl overflow-hidden">
+          <button type="button" class="faq-trigger flex w-full items-center justify-between px-6 py-4 text-left text-sm font-bold text-white sm:text-base">
+            <span>What happens after I submit a project inquiry?</span>
+            <span class="faq-icon ml-4 text-xl text-cyan-400 transition-transform">+</span>
+          </button>
+          <div class="faq-content hidden border-t border-slate-800/80 px-6 py-4 text-xs leading-relaxed text-slate-300 sm:text-sm">
+            We review your requirements, follow up via your preferred contact method to conduct a brief Discovery check, design a technical solution plan, and send you a clear written proposal with exact deliverables, timeline, and quotation.
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl overflow-hidden">
+          <button type="button" class="faq-trigger flex w-full items-center justify-between px-6 py-4 text-left text-sm font-bold text-white sm:text-base">
+            <span>What happens if we need ongoing support or new features after handover?</span>
+            <span class="faq-icon ml-4 text-xl text-cyan-400 transition-transform">+</span>
+          </button>
+          <div class="faq-content hidden border-t border-slate-800/80 px-6 py-4 text-xs leading-relaxed text-slate-300 sm:text-sm">
+            Every project includes an initial post-launch support window. Beyond that, you can subscribe to our Basic, Standard, or Premium Monthly Maintenance plans for ongoing monitoring and troubleshooting, or commission new modules as separate development sprints.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. FUNCTIONAL CLIENT PROJECT INQUIRY SYSTEM -->
+    <section id="inquiry" class="reveal mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+      <div class="grid gap-10 lg:grid-cols-12">
+        <!-- Left Info Column -->
+        <div class="lg:col-span-5">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-cyan-400">Start Your Project</span>
+          <h2 class="font-syne mt-2 text-3xl font-extrabold text-white sm:text-4xl">
+            Request a Custom Solution or Proposal
+          </h2>
+          <p class="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">
+            Tell us about your business workflows, bottlenecks, or software requirements. We will review your submission and respond with clear next steps.
+          </p>
+
+          <div class="mt-8 space-y-4">
+            <div class="glass-card rounded-2xl p-5">
+              <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Official Agency Email</p>
+              <a href="mailto:rajonfrelancer@gmail.com" class="mt-1 inline-block text-base font-bold text-cyan-400 hover:underline">
+                rajonfrelancer@gmail.com
+              </a>
+            </div>
+
+            <div class="glass-card rounded-2xl p-5">
+              <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Professional Profiles</p>
+              <div class="mt-2.5 flex flex-wrap gap-3">
+                <a href="https://www.linkedin.com/in/mohammad-rajon-103535451/" target="_blank" rel="noopener noreferrer" class="btn-secondary rounded-xl px-4 py-2 text-xs font-bold">
+                  LinkedIn Profile ↗
+                </a>
+                <a href="https://github.com/mohammadrajon995-sudo" target="_blank" rel="noopener noreferrer" class="btn-secondary rounded-xl px-4 py-2 text-xs font-bold">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="rounded-2xl border border-slate-800 bg-[#0B1120]/85 p-5 text-xs leading-relaxed text-slate-300">
+              <p class="font-bold text-white">What happens next?</p>
+              <ol class="mt-2 list-decimal space-y-1 pl-4">
+                <li>Your inquiry is logged directly into our RAJON NEURAL CRM pipeline.</li>
+                <li>We review your scope and contact you via your preferred channel.</li>
+                <li>You receive a written proposal with deliverables, timeline, and pricing.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Inquiry Form -->
+        <div class="lg:col-span-7">
+          <form id="project-inquiry-form" novalidate class="glass-card rounded-3xl p-6 sm:p-8">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-4">
+              <h3 class="font-syne text-xl font-bold text-white">Project Inquiry Form</h3>
+              <span class="rounded-lg bg-violet-500/15 px-3 py-1 text-xs font-bold text-violet-300" id="form-currency-badge">
+                Budget Currency: USD ($)
+              </span>
+            </div>
+
+            <div class="mt-6 grid gap-5 sm:grid-cols-2">
+              <!-- Full Name -->
+              <div>
+                <label for="fullName" class="block text-xs font-bold uppercase tracking-wider text-slate-300">Full Name *</label>
+                <input type="text" id="fullName" name="fullName" required placeholder="Your full name"
+                  class="mt-2 w-full rounded-xl border border-slate-700 bg-[#0B1120] px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-cyan-400 focus:outline-none" />
+              </div>
+
+              <!-- Business Email -->
+              <div>
+                <label for="email" class="block text-xs font-bold uppercase tracking-wider text-slate-300">Business Email *</label>
+                <input type="email" id="email" name="email" required placeholder="you@company.com"
+                  class="mt-2 w-full rounded-xl border border-slate-700 bg-[#0B1120] px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-cyan-400 focus:outline-none" />
+              </div>
+
+              <!-- Company / Business Name -->
+              <div>
+                <label for="company" class="block text-xs font-bold uppercase tracking-wider text-slate-300">Company / Business Name *</label>
+                <input type="text" id="company" name="company" required placeholder="Your company or brand"
+                  class="mt-2 w-full rounded-xl border border-slate-700 bg-[#0B1120] px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-cyan-400 focus:outline-none" />
+              </div>
+
+              <!-- Country -->
+              <div>
+                <label for="country" class="block text-xs font-bold uppercase tracking-wider text-slate-300">Country *</label>
+                <input type="text" id="country" name="country" required placeholder="e.g., Bangladesh, USA, UK"
+                  class="mt-2 w-full rounded-xl border border-slate-700 bg-[#0B1120] px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-cyan-400 focus:outline-none" />
+              </div>
+
+              <!-- Service Required -->
+              <div>
+                <label for="service" class="block text-xs font-bold uppercase tracking-wider text-slate-300">Service Required *</label>
+                <select id="service" name="service" required
+                  class="mt-2 w-full rounded-xl border border-slate-700 bg-[#0B1120] px-4 py-3 text-sm text-white focus:border-cyan-400 focus:outline-none">
+                  <option value="">Select a service...</option>
+                  <option value="AI Automation">AI Automation</option>
+                  <option value="AI Customer Support Agent">AI Customer Support Agent</option>
+                  <option value="AI Voice Agent">AI Voice Agent</option>
+                  <option value="Custom Software">Custom Software</option>
+                  <option value="Other / Not Sure">Other / Not Sure</option>
+                </select>
+              </div>
+
+              <!-- Estimated Budget: free entry + explicit currency selector -->
+              <div>
+                <label for="budget" class="block text-xs font-bold uppercase tracking-wider text-slate-300">Estimated Budget *</label>
+                <div class="budget-currency mt-2" role="group" aria-label="Budget currency">
+                  <button type="button" id="form-budget-usd" onclick="setCurrency('USD')" aria-pressed="true">USD $</button>
+                  <button type="button" id="form-budget-bdt" onclick="setCurrency('BDT')" aria-pressed="false">BDT ৳</button>
+                </div>
+                <input type="text" id="budget" name="budget" required maxlength="100" inputmode="decimal" autocomplete="off" placeholder="Enter any amount (e.g. 500 or 25000)" class="form-control" />
+                <p class="mt-2 text-[11px] text-slate-500">Enter your own amount. No fixed budget ranges.</p>
+              </div>
+            </div>
+
+            <!-- Preferred Contact Method -->
+            <div class="mt-5">
+              <label for="contactMethod" class="block text-xs font-bold uppercase tracking-wider text-slate-300">Preferred Contact Method *</label>
+              <select id="contactMethod" name="contactMethod" required
+                class="mt-2 w-full rounded-xl border border-slate-700 bg-[#0B1120] px-4 py-3 text-sm text-white focus:border-cyan-400 focus:outline-none">
+                <option value="Email">Email</option>
+                <option value="LinkedIn">LinkedIn</option>
+                <option value="Online Discovery Call (Google Meet)">Online Discovery Call (Google Meet)</option>
+              </select>
+            </div>
+
+            <!-- Project Description -->
+            <div class="mt-5">
+              <label for="description" class="block text-xs font-bold uppercase tracking-wider text-slate-300">Project Description *</label>
+              <textarea id="description" name="description" rows="4" required
+                placeholder="Describe your current workflow, business problem, tools you currently use, and what you want to automate or build..."
+                class="mt-2 w-full rounded-xl border border-slate-700 bg-[#0B1120] px-4 py-3 text-sm text-white placeholder-slate-500 focus:border-cyan-400 focus:outline-none"></textarea>
+            </div>
+
+            <!-- Validation / Submission Feedback Message Box -->
+            <div id="form-feedback" class="mt-5 hidden rounded-2xl p-4 text-xs sm:text-sm"></div>
+
+            <!-- Submit Button -->
+            <div class="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+              <button type="submit" id="submit-btn" class="btn-primary inline-flex items-center justify-center gap-2 rounded-2xl px-7 py-4 text-sm font-bold">
+                <span>Submit Project Inquiry</span>
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.876L5.999 12zm0 0h7.5" />
+                </svg>
+              </button>
+              <span class="text-xs text-slate-400">No sensitive credentials stored in browser.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. FOOTER -->
+    <footer class="border-t border-slate-800/90 bg-[#050811]/95">
+      <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+        <div class="flex flex-col justify-between gap-8 md:flex-row md:items-center">
+          <div>
+            <p class="font-syne text-xl font-extrabold tracking-wider text-white">RAJON NEURAL</p>
+            <p class="mt-1 text-xs font-bold tracking-[0.22em] text-cyan-400">BEYOND THE ORDINARY.</p>
+            <p class="mt-3 max-w-md text-xs text-slate-400">
+              AI Automation &amp; Custom Software Development Agency serving businesses in Bangladesh and worldwide.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-2 text-xs sm:text-sm md:text-right">
+            <a href="mailto:rajonfrelancer@gmail.com" class="font-semibold text-slate-200 hover:text-cyan-400">
+              rajonfrelancer@gmail.com
+            </a>
+            <div class="flex flex-wrap gap-4 md:justify-end">
+              <a href="https://www.linkedin.com/in/mohammad-rajon-103535451/" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white">LinkedIn</a>
+              <a href="https://github.com/mohammadrajon995-sudo" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white">GitHub</a>
+              <a href="https://mohammadrajon995-sudo.github.io/rajon-neural-agency/" class="text-slate-400 hover:text-white">Official Website</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 border-t border-slate-800/80 pt-6 text-center text-xs text-slate-500">
+          &copy; <span id="current-year">2026</span> RAJON NEURAL. All rights reserved.
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- INTERACTIVE SERVICE & PROJECT DETAIL MODAL -->
+  <div id="detail-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4 backdrop-blur-md" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-3xl border border-slate-700 bg-[#0D1323] p-6 shadow-2xl sm:p-8">
+      <div class="flex items-start justify-between gap-4 border-b border-slate-800 pb-4">
+        <div>
+          <span id="modal-badge" class="rounded-full border border-cyan-500/35 bg-cyan-500/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-cyan-300"></span>
+          <h3 id="modal-title" class="font-syne mt-2 text-2xl font-extrabold text-white sm:text-3xl"></h3>
+        </div>
+        <button type="button" onclick="closeModal()" aria-label="Close Modal" class="rounded-xl border border-slate-700 bg-slate-900 p-2 text-slate-300 hover:border-cyan-400 hover:text-white">
+          <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="modal-body" class="mt-6 space-y-6 text-sm text-slate-300">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <div class="mt-8 flex flex-col gap-3 border-t border-slate-800 pt-5 sm:flex-row sm:justify-end">
+        <button type="button" onclick="closeModal()" class="btn-secondary rounded-xl px-5 py-3 text-xs font-bold">
+          Close
+        </button>
+        <button type="button" id="modal-cta-btn" class="btn-primary rounded-xl px-6 py-3 text-xs font-bold">
+          Select This Service &amp; Inquire →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. CONFIGURATION & STATE
+    // =========================================================================
+    // Optional: Paste your n8n Webhook URL here to receive form leads directly in n8n + Google Sheets
+    const N8N_WEBHOOK_URL = "https://conceded-overarch-written.ngrok-free.dev/webhook/rajon-neural-inquiry";
+
+    let currentCurrency = 'USD'; // 'USD' or 'BDT'
+
+    const SERVICES_DATA = {
+      automation: {
+        badge: "SERVICE 01 — AI AUTOMATION",
+        title: "AI Workflow & Business Process Automation",
+        inquiryValue: "AI Automation",
+        overview: "We automate repetitive business operations using n8n workflows, REST APIs, webhooks, databases, and intelligent LLM processing—eliminating manual bottlenecks across your daily operations.",
+        problemSolved: "Eliminates hours of manual data entry, delayed customer follow-ups, disconnected spreadsheets, and repetitive order/invoice processing.",
+        examples: [
+          "Lead Collection & CRM Synchronization",
+          "Automated Email & Follow-up Sequences",
+          "Order Processing & Status Notifications",
+          "Invoice & Document Data Extraction",
+          "Automated Scheduled Business Reports",
+          "Multi-Platform Database Synchronization"
+        ],
+        tiers: [
+          { name: "Starter Automation", bdt: "৳15,000", usd: "$199", scope: "1 core workflow automation, up to 2 integrations, 2 revisions, QA & deployment, 14 days support." },
+          { name: "Business Automation", bdt: "৳30,000", usd: "$399", scope: "Up to 3 connected workflows, CRM/database sync, error handling, 3 revisions, 30 days support." },
+          { name: "Advanced Automation", bdt: "৳60,000+", usd: "$799+", scope: "Multi-department automation architecture, custom APIs/webhooks, full documentation & priority handover." }
+        ],
+        exclusions: "AI API usage tokens, cloud server/n8n hosting subscriptions, and third-party SaaS fees are billed directly to the client."
+      },
+      agents: {
+        badge: "SERVICE 02 — AI AGENTS & CUSTOMER SUPPORT",
+        title: "AI Agents & Omnichannel Customer Support",
+        inquiryValue: "AI Customer Support Agent",
+        overview: "We engineer intelligent conversational AI agents trained on your business documents, FAQs, and live databases to assist customers 24/7 and escalate complex inquiries to human staff.",
+        problemSolved: "Stops lead drop-offs caused by slow responses and reduces repetitive support workload across Website, WhatsApp, Messenger, and Telegram.",
+        examples: [
+          "Website AI Chatbots & Lead Qualification Agents",
+          "WhatsApp Business AI Support Agents",
+          "Facebook Messenger & Telegram AI Bots",
+          "Knowledge-Base RAG Chatbots (PDFs & Docs)",
+          "E-Commerce Order Tracking Assistants",
+          "Seamless Human Handoff & Ticket Routing"
+        ],
+        tiers: [
+          { name: "Basic AI Chatbot", bdt: "৳20,000", usd: "$249", scope: "Website chatbot trained on core FAQs/docs, lead capture, 2 revisions, QA & deployment, 14 days support." },
+          { name: "AI Support Agent", bdt: "৳40,000", usd: "$499", scope: "RAG knowledge base + CRM/order lookup + 1 messaging channel (WhatsApp/Messenger), human handoff, 30 days support." },
+          { name: "Advanced AI Agent", bdt: "৳75,000+", usd: "$999+", scope: "Multi-channel omnichannel AI agent, custom database actions, analytics & full handover." }
+        ],
+        exclusions: "LLM API usage, WhatsApp Business API provider/message fees, vector database hosting, and domain/server costs are paid separately by the client."
+      },
+      voice: {
+        badge: "SERVICE 03 — AI VOICE AGENTS",
+        title: "AI Voice Receptionists & Phone Call Systems",
+        inquiryValue: "AI Voice Agent",
+        overview: "We build conversational AI voice agents capable of answering incoming phone calls, qualifying callers, providing business information, booking appointments, and routing urgent calls.",
+        problemSolved: "Prevents missed phone inquiries, front-desk overload, and manual appointment booking bottlenecks for clinics, agencies, and service businesses.",
+        examples: [
+          "24/7 AI Phone Receptionists",
+          "Automated Appointment Booking & Rescheduling",
+          "Incoming Call Assistants & FAQ Handling",
+          "Phone-Based Lead Collection & Qualification",
+          "Automated Call Routing & Call Summaries"
+        ],
+        tiers: [
+          { name: "Basic Voice Agent", bdt: "৳50,000", usd: "$599", scope: "Inbound call receptionist, business FAQ handling, call summary webhook, QA testing & deployment." },
+          { name: "Business Voice Agent", bdt: "৳80,000", usd: "$999", scope: "Appointment booking integration, CRM lead sync, smart call transfer routing, 30 days support." },
+          { name: "Advanced Voice System", bdt: "Custom Quote", usd: "$1,499+", scope: "Multi-line custom voice workflows, database lookups, custom voice tuning & SLA options." }
+        ],
+        exclusions: "Voice AI provider subscriptions, virtual phone numbers, and per-minute telephony/call charges are billed separately by the provider."
+      },
+      software: {
+        badge: "SERVICE 04 — CUSTOM SOFTWARE DEVELOPMENT",
+        title: "Custom Software, Portals & AI Web Applications",
+        inquiryValue: "Custom Software",
+        overview: "We develop tailored web applications, internal management platforms, custom CRMs, dashboards, and AI-powered SaaS products engineered around your exact business logic.",
+        problemSolved: "Replaces rigid off-the-shelf software and error-prone spreadsheets with a secure, database-driven platform built specifically for your team.",
+        examples: [
+          "Custom CRM & Client Management Platforms",
+          "Inventory, Order & Appointment Management Systems",
+          "Executive Analytics & Operations Dashboards",
+          "Internal Business Portals & Approval Tools",
+          "AI-Powered SaaS Applications"
+        ],
+        tiers: [
+          { name: "Small Business Software", bdt: "৳60,000", usd: "$799", scope: "Focused internal tool or dashboard, authentication, database setup, QA testing & deployment." },
+          { name: "Business Management System", bdt: "৳120,000", usd: "$1,499", scope: "Multi-module CRM/inventory/operations platform, role-based access, reporting & 30 days support." },
+          { name: "Advanced Custom Software", bdt: "Custom Quote", usd: "$2,500+", scope: "Full-scale custom web application or AI SaaS platform with milestone delivery (50% / 30% / 20%)." }
+        ],
+        exclusions: "Cloud hosting, managed database subscriptions, domain registration, and third-party API usage are paid separately by the client."
+      }
+    };
+
+    const PROJECTS_DATA = {
+      brightcare: {
+        badge: "DEMONSTRATION SYSTEM — AI VOICE AGENT",
+        title: "BrightCare AI Voice Receptionist",
+        inquiryValue: "AI Voice Agent",
+        problem: "Healthcare clinics frequently miss patient phone calls during peak hours, resulting in unbooked consultations and front-desk overload.",
+        solution: "We engineered an AI Voice Receptionist demonstration system that answers inbound calls naturally, answers clinic hours/service questions, checks slot availability, logs booking details via webhook, and transfers urgent medical calls to staff.",
+        tech: ["Conversational Voice LLM", "n8n Workflow Engine", "REST APIs & Webhooks", "Calendar & Database Sync"],
+        features: [
+          "Natural turn-taking voice conversation with interruption handling",
+          "Automated appointment slot verification and confirmation",
+          "Structured call summary pushed to clinic CRM/spreadsheet",
+          "Instant human escalation rule for emergency queries"
+        ],
+        sampleFlow: "Caller: 'Hi, I need to book a dental checkup tomorrow afternoon.' → AI checks available slots → Confirms 3:30 PM → Sends booking payload to clinic database."
+      },
+      rag: {
+        badge: "DEMONSTRATION SYSTEM — KNOWLEDGE-BASE RAG",
+        title: "Custom Knowledge-Base RAG Chatbot",
+        inquiryValue: "AI Customer Support Agent",
+        problem: "Standard chatbots often invent inaccurate answers when asked specific questions about company policies, product manuals, or pricing rules.",
+        solution: "We built a Retrieval-Augmented Generation (RAG) demonstration system that indexes structured business documents into vector embeddings and strictly grounds every response in verified company data.",
+        tech: ["LLM + Embeddings", "Vector Database", "PostgreSQL / Supabase", "n8n & JavaScript"],
+        features: [
+          "Document chunking and semantic vector retrieval",
+          "Strict grounding rules to prevent hallucinated claims",
+          "Fallback escalation when a question falls outside the knowledge base",
+          "Clean embeddable web chat interface"
+        ],
+        sampleFlow: "User asks policy question → System retrieves top matching document chunks from vector store → Generates accurate, concise answer."
+      },
+      support: {
+        badge: "DEMONSTRATION SYSTEM — CUSTOMER SUPPORT AGENT",
+        title: "AI Customer Support Agent",
+        inquiryValue: "AI Customer Support Agent",
+        problem: "E-commerce and service businesses spend hours answering repetitive 'Where is my order?' and pre-sales inquiries across multiple messaging channels.",
+        solution: "We developed an AI Customer Support Agent demonstration workflow that authenticates customer order IDs against a database, answers product FAQs, captures new leads, and routes complex issues to a human agent.",
+        tech: ["n8n Orchestration", "LLM Function Calling", "PostgreSQL / Google Sheets", "Messaging Webhooks"],
+        features: [
+          "Real-time order status lookup via database integration",
+          "Automated lead capture for pre-sales inquiries",
+          "Context-aware human handoff trigger",
+          "24/7 consistent response quality"
+        ],
+        sampleFlow: "Customer enters Order #1042 → Agent queries database API → Returns live dispatch status or routes damaged-item claim to human support."
+      }
+    };
+
+    // =========================================================================
+    // 2. CURRENCY TOGGLE (BANGLADESH BDT vs INTERNATIONAL USD)
+    // =========================================================================
+    function setCurrency(currency) {
+      currentCurrency = currency;
+
+      // Update Navbar & Pricing Toggle Button Styles
+      const togglePairs = [
+        ['btn-usd', 'btn-bdt'],
+        ['pricing-btn-usd', 'pricing-btn-bdt']
+      ];
+
+      togglePairs.forEach(([usdId, bdtId]) => {
+        const usdEl = document.getElementById(usdId);
+        const bdtEl = document.getElementById(bdtId);
+        if (!usdEl || !bdtEl) return;
+
+        if (currency === 'USD') {
+          usdEl.className = usdEl.className.replace(/text-slate-400|hover:text-white/g, '') + ' bg-gradient-to-r from-violet-600 to-cyan-500 text-white shadow';
+          bdtEl.className = bdtEl.className.replace(/bg-gradient-to-r|from-violet-600|to-cyan-500|text-white|shadow/g, '') + ' text-slate-400 hover:text-white';
+        } else {
+          bdtEl.className = bdtEl.className.replace(/text-slate-400|hover:text-white/g, '') + ' bg-gradient-to-r from-violet-600 to-cyan-500 text-white shadow';
+          usdEl.className = usdEl.className.replace(/bg-gradient-to-r|from-violet-600|to-cyan-500|text-white|shadow/g, '') + ' text-slate-400 hover:text-white';
+        }
+      });
+
+      // Update all dynamic price labels across the page
+      document.querySelectorAll('[data-price-bdt][data-price-usd]').forEach(el => {
+        el.textContent = currency === 'BDT' ? el.getAttribute('data-price-bdt') : el.getAttribute('data-price-usd');
+      });
+
+      // Keep the manual budget field free-entry; only the currency changes.
+      const badge = document.getElementById('form-currency-badge');
+      if (badge) badge.textContent = currency === 'BDT' ? 'Budget Currency: BDT (৳)' : 'Budget Currency: USD ($)';
+      const budgetInput = document.getElementById('budget');
+      if (budgetInput) budgetInput.placeholder = currency === 'BDT' ? 'Enter any amount in BDT (e.g. 25000)' : 'Enter any amount in USD (e.g. 500)';
+      const formUsd = document.getElementById('form-budget-usd');
+      const formBdt = document.getElementById('form-budget-bdt');
+      if (formUsd) formUsd.setAttribute('aria-pressed', String(currency === 'USD'));
+      if (formBdt) formBdt.setAttribute('aria-pressed', String(currency === 'BDT'));
+    }
+
+    // =========================================================================
+    // 3. INTERACTIVE SERVICE & PROJECT MODALS
+    // =========================================================================
+    function openServiceModal(key) {
+      const data = SERVICES_DATA[key];
+      if (!data) return;
+
+      document.getElementById('modal-badge').textContent = data.badge;
+      document.getElementById('modal-title').textContent = data.title;
+
+      const tiersHtml = data.tiers.map(tier => {
+        const activePrice = currentCurrency === 'BDT' ? tier.bdt : tier.usd;
+        const secondaryPrice = currentCurrency === 'BDT' ? tier.usd : tier.bdt;
+        return `
+          <div class="rounded-2xl border border-slate-800 bg-[#080C17] p-4">
+            <div class="flex items-center justify-between gap-2">
+              <p class="font-bold text-white">${tier.name}</p>
+              <div class="text-right">
+                <span class="font-syne text-base font-extrabold text-cyan-400">${activePrice}</span>
+                <span class="block text-[11px] text-slate-500">(${secondaryPrice})</span>
+              </div>
+            </div>
+            <p class="mt-2 text-xs leading-relaxed text-slate-300">${tier.scope}</p>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('modal-body').innerHTML = `
+        <p class="leading-relaxed text-slate-200">${data.overview}</p>
+
+        <div class="rounded-2xl border border-amber-500/30 bg-amber-500/10 p-4">
+          <p class="text-xs font-bold uppercase tracking-wider text-amber-300">Business Problem Solved</p>
+          <p class="mt-1 text-xs text-slate-200 sm:text-sm">${data.problemSolved}</p>
+        </div>
+
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-cyan-400">What We Build &amp; Deliver</p>
+          <ul class="mt-2.5 grid gap-2 sm:grid-cols-2">
+            ${data.examples.map(item => `<li class="flex items-center gap-2 text-xs text-slate-200"><span class="text-cyan-400">✓</span> ${item}</li>`).join('')}
+          </ul>
+        </div>
+
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-violet-400">Package Tiers (${currentCurrency === 'BDT' ? 'Bangladesh BDT' : 'International USD'})</p>
+          <div class="mt-3 space-y-3">${tiersHtml}</div>
+        </div>
+
+        <div class="rounded-xl border border-slate-800 bg-slate-900/70 p-3.5 text-xs text-slate-400">
+          <strong class="text-slate-200">Third-Party Cost Policy:</strong> ${data.exclusions}
+        </div>
+      `;
+
+      const ctaBtn = document.getElementById('modal-cta-btn');
+      ctaBtn.textContent = `Select ${data.inquiryValue} & Inquire →`;
+      ctaBtn.onclick = () => {
+        closeModal();
+        selectServiceAndScroll(data.inquiryValue);
+      };
+
+      const modal = document.getElementById('detail-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function openProjectModal(key) {
+      const data = PROJECTS_DATA[key];
+      if (!data) return;
+
+      document.getElementById('modal-badge').textContent = data.badge;
+      document.getElementById('modal-title').textContent = data.title;
+
+      document.getElementById('modal-body').innerHTML = `
+        <div class="rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 text-xs text-amber-200">
+          <strong>Transparency Note:</strong> This is an internal RAJON NEURAL demonstration build created to illustrate system architecture—not a paid client case study.
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div class="rounded-2xl border border-slate-800 bg-[#080C17] p-4">
+            <p class="text-xs font-bold uppercase tracking-wider text-rose-400">Operational Problem</p>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-300">${data.problem}</p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-[#080C17] p-4">
+            <p class="text-xs font-bold uppercase tracking-wider text-emerald-400">Engineered Solution</p>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-300">${data.solution}</p>
+          </div>
+        </div>
+
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-cyan-400">Key System Features</p>
+          <ul class="mt-2 space-y-1.5">
+            ${data.features.map(f => `<li class="flex items-center gap-2 text-xs text-slate-200"><span class="text-cyan-400">✓</span> ${f}</li>`).join('')}
+          </ul>
+        </div>
+
+        <div class="rounded-2xl border border-violet-500/35 bg-violet-500/10 p-4">
+          <p class="text-xs font-bold uppercase tracking-wider text-violet-300">Simulated Execution Flow</p>
+          <p class="mt-1.5 font-mono text-xs leading-relaxed text-slate-200">${data.sampleFlow}</p>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          ${data.tech.map(t => `<span class="rounded-lg border border-slate-700 bg-slate-900 px-3 py-1 text-xs font-semibold text-slate-200">${t}</span>`).join('')}
+        </div>
+      `;
+
+      const ctaBtn = document.getElementById('modal-cta-btn');
+      ctaBtn.textContent = `Request Similar ${data.inquiryValue} →`;
+      ctaBtn.onclick = () => {
+        closeModal();
+        selectServiceAndScroll(data.inquiryValue);
+      };
+
+      const modal = document.getElementById('detail-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('detail-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function selectServiceAndScroll(serviceName) {
+      const serviceSelect = document.getElementById('service');
+      if (serviceSelect) {
+        serviceSelect.value = serviceName;
+      }
+      const inquirySection = document.getElementById('inquiry');
+      if (inquirySection) {
+        inquirySection.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    // Close modal on Escape key or backdrop click
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+    document.getElementById('detail-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'detail-modal') closeModal();
+    });
+
+    // =========================================================================
+    // 4. MOBILE MENU & FAQ ACCORDION
+    // =========================================================================
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    document.querySelectorAll('.faq-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const content = trigger.nextElementSibling;
+        const icon = trigger.querySelector('.faq-icon');
+        const isOpen = !content.classList.contains('hidden');
+
+        document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
+        document.querySelectorAll('.faq-icon').forEach(i => { i.textContent = '+'; });
+
+        if (!isOpen) {
+          content.classList.remove('hidden');
+          icon.textContent = '−';
+        }
+      });
+    });
+
+    // =========================================================================
+    // 5. CLIENT PROJECT INQUIRY FORM VALIDATION & SUBMISSION HANDLER
+    // =========================================================================
+    document.getElementById('project-inquiry-form').addEventListener('submit', async function (e) {
+      e.preventDefault();
+      const feedback = document.getElementById('form-feedback');
+      const submitBtn = document.getElementById('submit-btn');
+      const rawBudget = document.getElementById('budget').value.trim();
+      const fullName = document.getElementById('fullName').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const description = document.getElementById('description').value.trim();
+      const payload = {
+        full_name: fullName,
+        email,
+        company: document.getElementById('company').value.trim(),
+        country: document.getElementById('country').value.trim(),
+        service: document.getElementById('service').value,
+        budget: (currentCurrency === 'BDT' ? 'BDT ৳ ' : 'USD $ ') + rawBudget,
+        currency: currentCurrency,
+        description,
+        contact_method: document.getElementById('contactMethod').value,
+        source: 'RAJON NEURAL website',
+        inquiry_id: 'RN-' + Date.now().toString().slice(-6),
+        submission_date: new Date().toISOString()
+      };
+
+      const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payload.email);
+      if (!payload.full_name || !emailValid || !payload.company || !payload.country || !payload.service || !rawBudget || !payload.description || payload.description.length < 10) {
+        feedback.className = 'mt-5 rounded-2xl border border-rose-500/40 bg-rose-500/15 p-4 text-xs text-rose-200 sm:text-sm';
+        feedback.textContent = 'Please complete all required fields. Enter a valid email and a project description of at least 10 characters.';
+        feedback.classList.remove('hidden');
+        return;
+      }
+
+      if (!N8N_WEBHOOK_URL) {
+        feedback.className = 'mt-5 rounded-2xl border border-amber-500/40 bg-amber-500/15 p-4 text-xs text-amber-200 sm:text-sm';
+        feedback.textContent = 'The inquiry connection is not configured yet. Please contact rajonfrelancer@gmail.com.';
+        feedback.classList.remove('hidden');
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.classList.add('opacity-70');
+      submitBtn.querySelector('span').textContent = 'Sending inquiry...';
+      feedback.classList.add('hidden');
+
+      try {
+        const response = await fetch(N8N_WEBHOOK_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        let result = {};
+        try { result = await response.json(); } catch (_) { result = {}; }
+        if (!response.ok || result.success === false) {
+          const reason = Array.isArray(result.errors) ? result.errors.join(', ') : (result.message || 'Please review your inquiry details.');
+          throw new Error(reason);
+        }
+
+        feedback.className = 'mt-5 rounded-2xl border border-emerald-400/35 bg-emerald-400/10 p-4 text-xs text-emerald-100 sm:text-sm';
+        feedback.innerHTML = '<p class="font-bold text-emerald-300">Inquiry received successfully.</p><p class="mt-1">Thank you, ' + escapeHtml(payload.full_name) + '. Your project details have been sent to our team. We will contact you through your preferred channel.</p>';
+        feedback.classList.remove('hidden');
+        this.reset();
+      } catch (err) {
+        feedback.className = 'mt-5 rounded-2xl border border-rose-400/35 bg-rose-400/10 p-4 text-xs text-rose-100 sm:text-sm';
+        feedback.textContent = 'We could not submit your inquiry: ' + (err.message || 'Connection error') + '. Please try again or email rajonfrelancer@gmail.com.';
+        feedback.classList.remove('hidden');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.classList.remove('opacity-70');
+        submitBtn.querySelector('span').textContent = 'Submit Project Inquiry';
+      }
+    });
+
+    function escapeHtml(value) {
+      return String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+    }
+
+    function copyInquirySummary(id) {
+      if (!window._lastInquiryText) return;
+      const temp = document.createElement('textarea');
+      temp.value = window._lastInquiryText;
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand('copy');
+      document.body.removeChild(temp);
+    }
+
+    // =========================================================================
+    // 6. FULL-VIEWPORT 3D NEURAL NETWORK (THREE.JS) + CARD TILT + SCROLL REVEAL
+    // =========================================================================
+    function init3DNeuralNetwork() {
+      const canvas = document.getElementById('neural-canvas');
+      if (!canvas || typeof THREE === 'undefined') return;
+
+      try {
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
+        camera.position.z = 26;
+
+        const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+        renderer.setSize(window.innerWidth, window.innerHeight);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+        const group = new THREE.Group();
+        scene.add(group);
+
+        // Generate 3D Neural Nodes on a layered spherical constellation
+        const nodeCount = window.innerWidth < 768 ? 24 : 38;
+        const positions = [];
+        const nodeGeometry = new THREE.SphereGeometry(0.16, 12, 12);
+        const cyanMat = new THREE.MeshBasicMaterial({ color: 0x06b6d4 });
+        const violetMat = new THREE.MeshBasicMaterial({ color: 0x8b5cf6 });
+
+        for (let i = 0; i < nodeCount; i++) {
+          const radius = 8 + Math.random() * 6.5;
+          const theta = Math.random() * Math.PI * 2;
+          const phi = Math.acos((Math.random() * 2) - 1);
+
+          const x = radius * Math.sin(phi) * Math.cos(theta);
+          const y = radius * Math.sin(phi) * Math.sin(theta);
+          const z = radius * Math.cos(phi);
+
+          positions.push(new THREE.Vector3(x, y, z));
+
+          const mesh = new THREE.Mesh(nodeGeometry, i % 2 === 0 ? cyanMat : violetMat);
+          mesh.position.set(x, y, z);
+          group.add(mesh);
+        }
+
+        // Connect nearby neural nodes with subtle filaments
+        const linePositions = [];
+        const maxDist = 5.4;
+        for (let i = 0; i < positions.length; i++) {
+          for (let j = i + 1; j < positions.length; j++) {
+            if (positions[i].distanceTo(positions[j]) < maxDist) {
+              linePositions.push(
+                positions[i].x, positions[i].y, positions[i].z,
+                positions[j].x, positions[j].y, positions[j].z
+              );
+            }
+          }
+        }
+
+        const lineGeo = new THREE.BufferGeometry();
+        lineGeo.setAttribute('position', new THREE.Float32BufferAttribute(linePositions, 3));
+        const lineMat = new THREE.LineBasicMaterial({
+          color: 0x6366f1,
+          transparent: true,
+          opacity: 0.12
+        });
+        const lineSegments = new THREE.LineSegments(lineGeo, lineMat);
+        group.add(lineSegments);
+
+        // Outer Wireframe Icosahedron Core
+        const coreGeo = new THREE.IcosahedronGeometry(5.2, 1);
+        const coreMat = new THREE.MeshBasicMaterial({
+          color: 0x22d3ee,
+          wireframe: true,
+          transparent: true,
+          opacity: 0.10
+        });
+        const coreMesh = new THREE.Mesh(coreGeo, coreMat);
+        group.add(coreMesh);
+
+        // Inner Gyroscope Ring + Amber Accent Node
+        const gyroGeo = new THREE.TorusGeometry(7.2, 0.06, 12, 64);
+        const gyroMat = new THREE.MeshBasicMaterial({
+          color: 0x8b5cf6,
+          transparent: true,
+          opacity: 0.28
+        });
+        const gyroRing = new THREE.Mesh(gyroGeo, gyroMat);
+        gyroRing.rotation.x = Math.PI / 3;
+        group.add(gyroRing);
+
+        // Mouse Parallax & Scroll Reactivity
+        let targetMouseX = 0;
+        let targetMouseY = 0;
+        let scrollY = window.scrollY;
+
+        window.addEventListener('mousemove', (e) => {
+          targetMouseX = (e.clientX / window.innerWidth - 0.5) * 0.8;
+          targetMouseY = (e.clientY / window.innerHeight - 0.5) * 0.8;
+        });
+
+        window.addEventListener('scroll', () => {
+          scrollY = window.scrollY;
+        }, { passive: true });
+
+        window.addEventListener('resize', () => {
+          camera.aspect = window.innerWidth / window.innerHeight;
+          camera.updateProjectionMatrix();
+          renderer.setSize(window.innerWidth, window.innerHeight);
+        });
+
+        function animate() {
+          requestAnimationFrame(animate);
+          group.rotation.y += 0.0018;
+          group.rotation.x += 0.0007;
+          coreMesh.rotation.y -= 0.0025;
+          gyroRing.rotation.z += 0.003;
+          gyroRing.rotation.x += 0.0012;
+
+          group.rotation.y += (targetMouseX - group.rotation.y) * 0.02;
+          group.rotation.x += (targetMouseY - group.rotation.x) * 0.02;
+
+          // Subtle camera depth shift on scroll
+          camera.position.z = 26 - Math.min(scrollY * 0.0025, 6);
+          renderer.render(scene, camera);
+        }
+
+        animate();
+      } catch (err) {
+        // Graceful fallback if WebGL is unavailable
+        canvas.style.display = 'none';
+      }
+    }
+
+    // Subtle 3D Perspective Tilt on Cards
+    function initCardTilt() {
+      if (window.innerWidth < 768) return;
+      document.querySelectorAll('.tilt-card').forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          card.style.transform = `perspective(1000px) rotateY(${x * 5}deg) rotateX(${-y * 5}deg) translateY(-3px)`;
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.transform = 'perspective(1000px) rotateY(0deg) rotateX(0deg) translateY(0px)';
+        });
+      });
+    }
+
+    // Scroll Reveal Observer
+    function initScrollReveal() {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.1 });
+
+      document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    }
+
+    // Initialize Everything on Window Load
+    window.onload = function () {
+      document.getElementById('current-year').textContent = new Date().getFullYear();
+      setCurrency('USD');
+      init3DNeuralNetwork();
+      initCardTilt();
+      initScrollReveal();
+    };
+  </script>
 </body>
 </html>

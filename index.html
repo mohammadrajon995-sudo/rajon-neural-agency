@@ -42,6 +42,31 @@ header{background:rgba(5,5,10,.72)}
 .closing{isolation:isolate}.closing:after{content:"";position:absolute;z-index:-1;left:0;right:0;bottom:-35px;height:240px;opacity:.4;background:linear-gradient(rgba(99,102,241,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(99,102,241,.08) 1px,transparent 1px);background-size:38px 38px;transform:perspective(250px) rotateX(58deg);mask-image:linear-gradient(transparent,#000)}
 @media(max-width:600px){#universe{opacity:.52}.site{background:rgba(5,5,7,.72)}}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+
+/* Visual repair pass: full-viewport layering, readable pricing, responsive type */
+html{scroll-padding-top:90px}body{position:relative;background:#050507}
+#universe{position:fixed!important;inset:0!important;width:100vw!important;height:100dvh!important;z-index:0!important;display:block;pointer-events:none;opacity:.72}
+body:before{z-index:1!important;pointer-events:none;background:linear-gradient(180deg,rgba(5,5,9,.22),rgba(5,5,9,.58) 48%,rgba(5,5,9,.78))!important}
+.site{position:relative;z-index:2;background:linear-gradient(180deg,rgba(5,5,7,.34),rgba(5,5,7,.72) 38%,rgba(5,5,7,.86))!important;isolation:isolate}
+header{z-index:30}main,.footer{position:relative;z-index:2}#world{display:block;width:100%;height:100%;max-width:100%}.visual,.hero-copy{min-width:0}.visual{isolation:isolate}
+h1{max-width:100%;line-height:1.08;letter-spacing:-.055em;overflow-wrap:normal;text-wrap:balance;padding-block:2px 5px}
+h1 span{display:inline}.section-head h2,.closing h2{line-height:1.12;letter-spacing:-.045em;overflow-wrap:anywhere;padding-block:2px 5px}
+.price-card{min-width:0;border:1px solid rgba(255,255,255,.18)!important;background:rgba(13,16,23,.88)!important;box-shadow:inset 0 1px rgba(255,255,255,.045),0 16px 45px rgba(0,0,0,.16)}
+.price-card.popular{border-color:rgba(129,140,248,.78)!important;background:linear-gradient(155deg,rgba(40,38,91,.72),rgba(13,16,23,.94) 62%)!important;box-shadow:0 0 0 1px rgba(129,140,248,.16),0 20px 55px rgba(79,70,229,.18)}
+.price-card h3{padding-right:4px;line-height:1.35}.price{line-height:1.2;white-space:nowrap;padding-block:2px}.price span{display:inline-block;white-space:nowrap;line-height:1.5;vertical-align:middle;margin-left:2px}
+.price-card>p{min-height:48px;line-height:1.75}.price-card .btn{min-height:48px;font-size:12px;font-weight:700;letter-spacing:.01em;white-space:normal}
+.price-card .btn.glass{color:#fff!important;background:rgba(255,255,255,.075)!important;border:1px solid rgba(255,255,255,.34)!important;box-shadow:inset 0 1px rgba(255,255,255,.08)}
+.price-card .btn.glass:hover{background:rgba(255,255,255,.14)!important;border-color:rgba(255,255,255,.58)!important}
+.price-card .btn.primary{color:#fff!important;background:linear-gradient(105deg,#6366f1,#0891b2)!important;border:1px solid rgba(165,180,252,.48)!important;box-shadow:0 8px 28px rgba(79,70,229,.26)}
+.features li{line-height:1.55}
+.faq-list{display:grid;gap:10px;max-width:900px;margin:0 auto}.faq-list details{border:1px solid rgba(255,255,255,.15);border-radius:14px;background:rgba(13,16,23,.78);padding:0 19px;backdrop-filter:blur(12px)}
+.faq-list summary{cursor:pointer;list-style:none;padding:19px 28px 19px 0;color:#f7f8fc;font:600 14px var(--display);position:relative;line-height:1.5}.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary:after{content:'+';position:absolute;right:2px;top:16px;color:#a5b4fc;font:500 22px var(--font)}.faq-list details[open] summary:after{content:'−'}
+.faq-list details p{margin:0;padding:0 0 19px;color:#aeb2c2;font-size:12px;line-height:1.8;max-width:760px}
+@media(max-width:850px){.hero{grid-template-columns:minmax(0,1fr);gap:28px}.hero-copy{max-width:720px}.visual{width:100%;height:clamp(300px,58vw,430px)}.pricing{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#universe{opacity:.38}.site{background:rgba(5,5,7,.78)!important}h1{font-size:clamp(39px,11vw,49px);line-height:1.1;letter-spacing:-.05em}h1 span{display:inline}.price-card{padding:23px}.pricing{grid-template-columns:minmax(0,1fr);gap:13px}.price-card>p{min-height:0}.price{font-size:35px}.price-card .btn{min-height:50px}.faq-list summary{font-size:13px;padding-block:17px}}
+@media(prefers-reduced-motion:reduce){#universe{opacity:.2}.reveal{opacity:1;transform:none}}
+
 </style>
 </head>
 <body><canvas id="universe" aria-hidden="true"></canvas><div class="site"><div class="ambient"></div>
@@ -62,6 +87,13 @@ header{background:rgba(5,5,10,.72)}
 <article class="price-card"><h3>Starter Automation</h3><div class="price">$499 <span>one-time</span></div><p>A focused first step to remove one repetitive task.</p><ul class="features"><li>1 core workflow automation</li><li>Integration with your tools</li><li>14 days support</li></ul><button class="btn glass" data-plan="Starter Automation — $499">Get Started ↗</button></article>
 <article class="price-card popular"><div class="popular-tag">MOST POPULAR</div><h3>Growth AI System</h3><div class="price">$1,299 <span>one-time</span></div><p>A connected AI system built to support your growing team.</p><ul class="features"><li>Custom AI Agent</li><li>Up to 3 connected workflows</li><li>CRM / WhatsApp sync</li><li>30 days priority support</li></ul><button class="btn primary" data-plan="Growth AI System — $1,299">Get Started ↗</button></article>
 <article class="price-card"><h3>Custom Enterprise</h3><div class="price">Custom <span>quote</span></div><p>Purpose-built infrastructure for complex operations.</p><ul class="features"><li>Multi-agent infrastructure</li><li>Custom integrations & architecture</li><li>Dedicated support</li></ul><button class="btn glass" data-plan="Custom Enterprise — Custom Quote">Request a Quote ↗</button></article>
+</div></section>
+<section class="section wrap" id="faq"><div class="section-head"><div><div class="kicker">05 / Frequently asked questions</div><h2>Good questions.<br>Clear answers.</h2></div><p>A few things businesses usually want to know before starting an automation project.</p></div><div class="faq-list">
+<details><summary>What can RAJON NEURAL automate for my business?</summary><p>We design AI customer support agents, lead-generation and CRM workflows, e-commerce operations, and custom internal automations. The right scope depends on your existing tools and business process.</p></details>
+<details><summary>How long does an automation project take?</summary><p>A focused workflow can often be delivered faster than a connected AI system. Our typical Growth AI build target is 7–14 days after requirements and access are confirmed; complex integrations may take longer.</p></details>
+<details><summary>Do I need to replace my current software?</summary><p>No. We aim to connect the tools you already use through supported APIs, webhooks, and integrations wherever practical.</p></details>
+<details><summary>Can I request a custom package?</summary><p>Yes. Choose Custom Enterprise or contact us with your workflow requirements. We will review the scope and prepare a suitable proposal.</p></details>
+<details><summary>How do I get support after launch?</summary><p>Support is included for the period stated in your selected package. Ongoing maintenance and optimization can be discussed as a separate arrangement.</p></details>
 </div></section>
 <section class="closing wrap" id="contact"><div class="kicker">RAJON NEURAL / BEYOND THE ORDINARY.</div><h2>Ready to Automate Your Growth?</h2><p>Tell us where your team loses time. Let's design a smarter way to work.</p><a class="btn primary" href="mailto:rajonfrelancer@gmail.com?subject=Free%20Strategy%20Call%20-%20RAJON%20NEURAL">Book Your Free Strategy Call ↗</a></section>
 </main>

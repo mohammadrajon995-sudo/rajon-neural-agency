@@ -104,7 +104,7 @@ header{height:78px;position:sticky;top:0;z-index:50;background:rgba(6,8,13,.84);
 <div class="field"><label for="company">Company / Business Name</label><input id="company" name="company" maxlength="120" placeholder="Your business name"></div>
 <div class="field"><label for="country">Country *</label><input id="country" name="country" required maxlength="80" placeholder="Bangladesh, United States..."></div>
 <div class="field"><label for="serviceRequired">Service Required *</label><select id="serviceRequired" name="service" required><option value="">Choose a service</option><option>AI Automation</option><option>AI Customer Support Agent</option><option>AI Voice Agent</option><option>Custom Software</option><option>Other / Not Sure</option></select></div>
-<div class="field"><label for="budget">Estimated Budget *</label><select id="budget" name="budget" required><option value="">Choose your budget</option></select></div>
+<div class="field"><label for="budget">Estimated Budget *</label><select id="budget" name="budget" required><option value="">Choose your budget</option><option value="Under ৳15,000">Under ৳15,000</option><option value="৳15,000–৳40,000">৳15,000–৳40,000</option><option value="৳40,000–৳80,000">৳40,000–৳80,000</option><option value="৳80,000+">৳80,000+</option></select></div>
 <div class="field full"><label for="projectDescription">Project Description *</label><textarea id="projectDescription" name="description" required minlength="15" maxlength="3000" placeholder="Tell us about your business, current process, and what you want to improve..."></textarea></div>
 <div class="field full"><label for="contactMethod">Preferred Contact Method *</label><select id="contactMethod" name="contact_method" required><option value="">Choose contact method</option><option>Email</option><option>WhatsApp (share your number in project description)</option><option>LinkedIn</option></select></div>
 <div class="form-status" id="formStatus" aria-live="polite"></div>
@@ -141,8 +141,12 @@ function updatePrices(){
  document.getElementById("bdToggle").classList.toggle("active",currency==="BDT");document.getElementById("usdToggle").classList.toggle("active",currency==="USD");
  document.getElementById("bdToggle").setAttribute("aria-pressed",String(currency==="BDT"));document.getElementById("usdToggle").setAttribute("aria-pressed",String(currency==="USD"));
  document.querySelectorAll("[data-currency-price]").forEach(el=>el.textContent=el.dataset[currency.toLowerCase()]);
- const budget=document.getElementById("budget"),old=budget.value;const choices=currency==="BDT"?["Under ৳15,000","৳15,000–৳40,000","৳40,000–৳80,000","৳80,000+"]:["Under $200","$200–$500","$500–$1,000","$1,000–$3,000","$3,000+"];
- budget.innerHTML='<option value="">Choose your budget</option>'+choices.map(x=>'<option>'+x+'</option>').join("");if(choices.includes(old))budget.value=old;
+ const budget=document.getElementById("budget");
+ const previousIndex=budget.selectedIndex;
+ const choices=currency==="BDT"?["Under ৳15,000","৳15,000–৳40,000","৳40,000–৳80,000","৳80,000+"]:["Under $200","$200–$500","$500–$1,000","$1,000–$3,000","$3,000+"];
+ budget.replaceChildren(new Option("Choose your budget",""));
+ choices.forEach(choice=>budget.add(new Option(choice,choice)));
+ if(previousIndex>0)budget.selectedIndex=Math.min(previousIndex,choices.length);
 }
 function renderServices(){
  const root=document.getElementById("servicesGrid");
@@ -183,11 +187,11 @@ navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{navLin
 const form=document.getElementById("inquiryForm"),status=document.getElementById("formStatus"),submit=document.getElementById("submitBtn");
 form.addEventListener("submit",async e=>{
  e.preventDefault();if(!form.reportValidity())return;
- const payload=Object.fromEntries(new FormData(form).entries());payload.full_name=payload.name;delete payload.name;payload.currency=currency;payload.source="RAJON NEURAL website";
+ const payload=Object.fromEntries(new FormData(form).entries());payload.full_name=payload.name;payload.currency=currency;payload.source="RAJON NEURAL website";
  submit.disabled=true;submit.textContent="Preparing inquiry…";status.textContent="Validating your project details…";
  if(FORM_ENDPOINT){
   try{const response=await fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(payload)});const result=await response.json().catch(()=>({}));if(!response.ok||result.success===false){const detail=Array.isArray(result.errors)?result.errors.join(", "):String(result.message||"Submission failed");throw new Error(detail)}status.textContent=result.message||"Thank you. Your project inquiry has been submitted successfully.";form.reset();}
-  catch(err){status.textContent="We couldn't submit automatically. Your email application will open as a fallback.";sendMailFallback(payload)}
+  catch(err){status.textContent=err.message&&err.message!=="Failed to fetch"?"Submission failed: "+err.message:"We couldn't connect to the secure form. Please check your connection or email rajonfrelancer@gmail.com.";}
  }else{status.textContent="Secure form endpoint is not configured yet. Opening your email application with the inquiry details.";sendMailFallback(payload)}
  submit.disabled=false;submit.textContent="Send Project Inquiry ↗";
 });

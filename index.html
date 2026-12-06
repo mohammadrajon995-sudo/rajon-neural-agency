@@ -9,7 +9,7 @@
   <!-- Google Fonts: Syne (Display Headings) & Plus Jakarta Sans (Body & UI) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -18,7 +18,7 @@
       theme: {
         extend: {
           fontFamily: {
-            display: ['Syne', 'sans-serif'],
+            display: ['Cormorant Garamond', 'serif'],
             sans: ['Plus Jakarta Sans', 'sans-serif'],
           },
           colors: {
@@ -183,6 +183,30 @@
     ::-webkit-scrollbar-thumb:hover {
       background: #7C3AED;
     }
+
+    /* Elegant editorial typography: classic display + clean readable UI */
+    h1, h2, h3, .font-syne, .font-display {
+      font-family: 'Cormorant Garamond', Georgia, serif !important;
+      font-weight: 600;
+      letter-spacing: -0.025em;
+      text-wrap: balance;
+    }
+    h1 { line-height: 0.98; }
+    h2 { line-height: 1.04; }
+    h3 { line-height: 1.12; }
+    body, button, input, select, textarea, .form-control {
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    }
+    .text-gradient {
+      background: linear-gradient(115deg, #F8FAFC 8%, #B9E8E3 52%, #C9BDFB 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    @media (max-width: 640px) {
+      h1 { letter-spacing: -0.018em; }
+    }
+
   </style>
 </head>
 <body class="antialiased selection:bg-violet-600 selection:text-white">

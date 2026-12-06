@@ -38,6 +38,46 @@ footer{padding:28px 0 34px;border-top:1px solid var(--line);display:flex;justify
 @media(max-width:850px){.hero{grid-template-columns:1fr;gap:28px;padding:58px 0 70px}.hero-copy{max-width:650px}.scene-frame{height:400px}.section-head{align-items:start;flex-direction:column}.team-grid{grid-template-columns:repeat(2,1fr)}.workspace-grid{grid-template-columns:1fr;gap:25px}.contact-panel{align-items:flex-start;flex-direction:column}.process-grid{grid-template-columns:repeat(2,1fr)}.process-step:nth-child(2){border-right:0}.process-step:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 @media(max-width:580px){header{height:67px}.navlinks{display:none}.wrap{width:90vw}.hero{padding:49px 0 58px}h1{font-size:49px}.hero-meta{gap:12px;font-size:7px;flex-wrap:wrap}.scene-frame{height:300px}.section{padding:72px 0}.team-grid,.services-grid,.projects-grid{grid-template-columns:1fr}.team-card{min-height:190px}.workspace{padding:60px 0}.workspace-card{padding:17px}.process-grid{grid-template-columns:1fr}.process-step{border-right:0;border-bottom:1px solid var(--line)}.process-step:last-child{border-bottom:0}.contact-panel{padding:34px 25px}.contact-panel:after{right:0;font-size:170px}.footer{flex-direction:column}footer{flex-direction:column;gap:12px}.assist-launch{right:13px;bottom:13px}.assistant{right:13px;bottom:68px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Premium blue-violet assistant-led visual system */
+:root{--bg:#080d1b;--paper:#101a32;--ink:#f4f5ff;--muted:#aab5d2;--green:#9b8cff;--green2:#222c50;--line:#29365b}
+body{background:radial-gradient(ellipse at 76% 10%,#22265a 0,transparent 35%),#080d1b;color:#f4f5ff}
+header{background:#080d1beF;border-color:#20294a}.brandmark{background:linear-gradient(135deg,#7868ff,#3e75d8);box-shadow:0 0 25px #7668ff55}
+.navlinks{color:#aeb9d7}.navlinks a:hover{color:#b8adff}
+.navbutton,.button.dark{background:linear-gradient(110deg,#7868ff,#4e74e8);border-color:transparent;box-shadow:0 8px 25px #6259ff35}
+.button.light{background:#121b34;border-color:#3a4771;color:#e5e8ff}
+.eyebrow{color:#b2a6ff}.eyebrow:before{background:#8d7aff}
+h1 span{background:linear-gradient(100deg,#b6aaff,#75b5ff);background-clip:text;-webkit-background-clip:text;color:transparent}
+.hero{min-height:730px;padding-top:55px;padding-bottom:80px;gap:12px}
+.hero-copy>p{color:#aeb9d3}.hero-meta{color:#9ca9ca}.hero-meta span:before{color:#a294ff}
+.scene-frame{height:580px;border:0;border-radius:0;background:radial-gradient(ellipse at 50% 52%,#34336e 0,#1b2853 36%,#101a36 68%,transparent 80%);box-shadow:none;overflow:visible}
+#world{z-index:1}.scene-glow{position:absolute;width:75%;height:78%;left:13%;top:10%;border-radius:50%;background:radial-gradient(circle,#8272ff40,transparent 68%);filter:blur(28px);pointer-events:none}
+.scene-label{top:28px;left:18px;background:#151d3deF;border:1px solid #4a4e8a;color:#c9c2ff;border-radius:30px;padding:11px 16px;letter-spacing:.1em}
+.scene-note{left:22px;bottom:25px;color:#aab6dc}
+.float-card{position:absolute;z-index:3;display:flex;align-items:center;gap:11px;padding:13px 15px;border:1px solid #7772bd66;border-radius:12px;background:linear-gradient(135deg,#1c2850ef,#111a32ef);box-shadow:0 16px 45px #02061580;backdrop-filter:blur(14px);color:#f3f2ff}
+.float-card b{display:block;font:9px var(--mono);letter-spacing:.08em}.float-card small{display:block;color:#a9b5d6;font-size:9px;margin-top:5px}.float-card strong{font:17px var(--mono);color:#b6aaff;margin-left:12px}
+.card-left{left:0;top:34%}.card-right{right:-5px;top:61%}.mini-dot{width:9px;height:9px;border-radius:50%;background:#79e6d1;box-shadow:0 0 13px #79e6d1}
+.mini-avatar{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#9c7cff,#5f8bff);color:white}.float-card i{font-size:8px;color:#77e6c9;margin-left:8px}.orbit-caption{position:absolute;bottom:2px;right:20px;font:8px var(--mono);letter-spacing:.15em;color:#a7b3d8}
+.intro-strip{border-color:#20294a;background:#0b1224}.strip-inner{color:#8494bb}
+.section-title h2{color:#f0f2ff}.section-head>p{color:#a5b1cf}
+.team-card,.service-card,.project-card,.process-grid{background:linear-gradient(145deg,#121d38,#0d162c);border-color:#27365d;color:#eef0ff}
+.team-card:hover,.service-card:hover,.project-card:hover{border-color:#8278db;box-shadow:0 18px 45px #03081780}
+.team-icon,.team-card:nth-child(n) .team-icon{background:#252b58;color:#b8adff}.team-no{color:#8292b8}.team-role,.team-status,.service-no,.project-info small,.process-step b{color:#a99cff}
+.team-card p,.service-card p,.project-info p,.process-step p{color:#aab5d2}.team-status:before{background:#80e4ce}
+.service-symbol{border-color:#45417e;color:#b8aaff;background:#1a2343}
+.workspace{background:radial-gradient(ellipse at 80% 40%,#24245b,#0d152b 65%)}
+.workspace-copy p{color:#aab5d2}.workspace-card{background:#111a32;border-color:#35416d;box-shadow:0 18px 55px #02061570}
+.workspace-bar{color:#aab5d2;border-color:#29365b}.workspace-bar b,.task em{color:#83e5d0}.task{border-color:#263354}.task-icon{background:#252b58;color:#b8adff}.task small{color:#8e9cbe}
+.project-visual,.project-card:nth-child(2) .project-visual,.project-card:nth-child(3) .project-visual{background:radial-gradient(circle at 50% 20%,#3a3975,#141e3b 72%)}
+.visual-window{background:#111a32;border-color:#3b4774}.visual-top,.visual-line{background:#303c68}.visual-pill{background:linear-gradient(90deg,#8b76ff,#6e9bff)}
+.project-stack,.service-tags{color:#91a0c5}.process-grid{border-color:#29365b}.process-step{border-color:#29365b}
+.contact-panel{background:radial-gradient(ellipse at 90% 10%,#5144a2,#202b58 60%,#141d3a);border:1px solid #5a5797}
+.contact-panel .eyebrow{color:#c2baff}.contact-panel p{color:#c1c9e6}.contact-panel .button{background:#f1efff;color:#25204f;border-color:#f1efff}
+footer{border-color:#20294a;color:#8492b4}.footer-brand{color:#c4caff}
+.assist-launch{background:linear-gradient(110deg,#7968ff,#4e74e8);box-shadow:0 10px 35px #6358ff55}.assist-launch i{background:#7af0d1}
+.assistant{background:#101a32;border-color:#414a7a}.assist-head{background:linear-gradient(110deg,#5145a3,#314d94)}.bubble{background:#202b50;color:#e5e9ff}.quick button{background:#151f3b;border-color:#394779;color:#c6c4ff}.assist-reply{color:#dce2ff}
+@media(max-width:850px){.hero{min-height:auto}.scene-frame{height:470px}.card-left{left:2%}.card-right{right:1%}}
+@media(max-width:580px){.hero{padding-top:48px}.scene-frame{height:360px;margin:0 -5vw;width:100vw}.card-left{top:26%;transform:scale(.85);transform-origin:left}.card-right{top:65%;transform:scale(.85);transform-origin:right}.scene-label{left:6%;top:15px}.scene-note{left:6%;bottom:16px}.orbit-caption{display:none}}
 </style>
 </head>
 <body>
@@ -45,8 +85,8 @@ footer{padding:28px 0 34px;border-top:1px solid var(--line);display:flex;justify
 <header><nav class="wrap"><a class="brand" href="#home"><span class="brandmark">RN</span>RAJON NEURAL</a><div class="navlinks"><a href="#team">The team</a><a href="#services">Services</a><a href="#projects">Our work</a><a href="#process">Approach</a></div><a class="navbutton" href="#contact">Start a project ↗</a></nav></header>
 <main>
 <section class="hero wrap" id="home">
-<div class="hero-copy"><div class="eyebrow">Beyond the ordinary · AI-powered agency</div><h1>Meet your<br><span>AI-powered team.</span></h1><p>A new kind of digital agency. Meet your intelligent assistant and a collaborative team building AI agents, smart automation and custom software for ambitious businesses.</p><div class="hero-actions"><a class="button dark" href="#services">Explore what we do <span>↗</span></a><a class="button light" href="#team">Meet the team <span>↓</span></a></div><div class="hero-meta"><span>HUMAN-LED</span><span>AI-POWERED</span><span>BUILT FOR BUSINESS</span></div></div>
-<div class="scene-frame"><canvas id="world"></canvas><div class="scene-label">RAJON NEURAL / AI STUDIO</div><div class="scene-note">MEET YOUR AI-POWERED TEAM</div></div>
+<div class="hero-copy"><div class="eyebrow">THE NEXT GENERATION OF DIGITAL AGENCY</div><h1>Meet your<br><span>AI team.</span></h1><p>Your business deserves more than ordinary software. Meet ARIA and a specialist AI team built to turn ambitious ideas into intelligent agents, seamless automation and powerful digital products.</p><div class="hero-actions"><a class="button dark" href="#services">Explore what we do <span>↗</span></a><a class="button light" href="#team">Meet the team <span>↓</span></a></div><div class="hero-meta"><span>AI-NATIVE AGENCY</span><span>BUILT TO SCALE</span><span>HUMAN-GUIDED</span></div></div>
+<div class="scene-frame assistant-stage"><div class="scene-glow"></div><canvas id="world"></canvas><div class="scene-label">✦ ARIA / YOUR AI ASSISTANT</div><div class="scene-note">ALWAYS READY TO HELP YOUR BUSINESS</div><div class="float-card card-left"><span class="mini-dot"></span><div><b>AI WORKSPACE</b><small>Systems connected</small></div><strong>04</strong></div><div class="float-card card-right"><span class="mini-avatar">✦</span><div><b>ARIA ONLINE</b><small>How can I help today?</small></div><i>●</i></div><div class="orbit-caption">INTELLIGENCE · AUTOMATION · SOFTWARE</div></div>
 </section>
 <div class="intro-strip"><div class="wrap strip-inner"><span>AI AGENTS</span><span>WORKFLOW AUTOMATION</span><span>CUSTOM SOFTWARE</span><span>API INTEGRATION</span><span>HUMAN OVERSIGHT</span></div></div>
 <section class="section" id="team"><div class="wrap"><div class="section-head"><div class="section-title"><div class="eyebrow">01 / Meet the team</div><h2>Different roles.<br>One shared mission.</h2></div><p>Meet the specialized AI teammates behind our agency concept. Each has a defined role, supporting the work while human direction guides every project.</p></div><div class="team-grid">

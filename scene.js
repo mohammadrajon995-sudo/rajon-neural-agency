@@ -10,37 +10,37 @@ renderer.shadowMap.enabled=true;
 renderer.shadowMap.type=THREE.PCFSoftShadowMap;
 
 const scene=new THREE.Scene();
-scene.background=new THREE.Color(0xe9eee7);
-scene.fog=new THREE.Fog(0xe9eee7,17,31);
+scene.background=new THREE.Color(0x111a32);
+scene.fog=new THREE.Fog(0x111a32,17,31);
 const camera=new THREE.PerspectiveCamera(34,1,.1,80);
 camera.position.set(0,6.8,14.5);
 camera.lookAt(0,1.45,-.1);
 
-scene.add(new THREE.HemisphereLight(0xffffff,0x9cae9c,2.1));
-const sun=new THREE.DirectionalLight(0xfff3df,3.2);
+scene.add(new THREE.HemisphereLight(0xffffff,0x343c70,2.1));
+const sun=new THREE.DirectionalLight(0xc8c4ff,3.2);
 sun.position.set(-5,9,7);sun.castShadow=true;
 sun.shadow.mapSize.set(1536,1536);
 sun.shadow.camera.left=-9;sun.shadow.camera.right=9;sun.shadow.camera.top=9;sun.shadow.camera.bottom=-7;
 sun.shadow.bias=-.0003;scene.add(sun);
-const windowFill=new THREE.DirectionalLight(0xd8e9f2,1.5);windowFill.position.set(6,5,-5);scene.add(windowFill);
-const ambient=new THREE.PointLight(0xffe5c8,22,18);ambient.position.set(-4,4,2);scene.add(ambient);
+const windowFill=new THREE.DirectionalLight(0x8c9dff,1.5);windowFill.position.set(6,5,-5);scene.add(windowFill);
+const ambient=new THREE.PointLight(0x8e79ff,22,18);ambient.position.set(-4,4,2);scene.add(ambient);
 
 const mats={
- wall:new THREE.MeshStandardMaterial({color:0xf1f0e8,roughness:.92}),
- floor:new THREE.MeshStandardMaterial({color:0xd8d9ce,roughness:.88}),
- wood:new THREE.MeshStandardMaterial({color:0xa98c6c,roughness:.7}),
- woodLight:new THREE.MeshStandardMaterial({color:0xc6ad8e,roughness:.75}),
- green:new THREE.MeshStandardMaterial({color:0x65816a,roughness:.82}),
- leaf:new THREE.MeshStandardMaterial({color:0x789477,roughness:.85}),
- leafDark:new THREE.MeshStandardMaterial({color:0x4f7257,roughness:.88}),
- cream:new THREE.MeshStandardMaterial({color:0xe9e9df,roughness:.7}),
- fabric:new THREE.MeshStandardMaterial({color:0x788b7d,roughness:.9}),
- darkFabric:new THREE.MeshStandardMaterial({color:0x596b61,roughness:.9}),
- screen:new THREE.MeshStandardMaterial({color:0x233c3a,roughness:.28,metalness:.12}),
- screenUI:new THREE.MeshStandardMaterial({color:0x9ec4a7,emissive:0x385f45,emissiveIntensity:.65,roughness:.5}),
- metal:new THREE.MeshStandardMaterial({color:0x8e9990,metalness:.55,roughness:.42}),
- skin:new THREE.MeshStandardMaterial({color:0xc99f7f,roughness:.82}),
- hair:new THREE.MeshStandardMaterial({color:0x4b4439,roughness:.9})
+ wall:new THREE.MeshStandardMaterial({color:0x20294a,roughness:.92}),
+ floor:new THREE.MeshStandardMaterial({color:0x111a32,roughness:.88}),
+ wood:new THREE.MeshStandardMaterial({color:0x424d78,roughness:.7}),
+ woodLight:new THREE.MeshStandardMaterial({color:0x66719c,roughness:.75}),
+ green:new THREE.MeshStandardMaterial({color:0x7668e8,roughness:.82}),
+ leaf:new THREE.MeshStandardMaterial({color:0xa29aff,roughness:.85}),
+ leafDark:new THREE.MeshStandardMaterial({color:0x5b66ce,roughness:.88}),
+ cream:new THREE.MeshStandardMaterial({color:0x303a60,roughness:.7}),
+ fabric:new THREE.MeshStandardMaterial({color:0x596b9a,roughness:.9}),
+ darkFabric:new THREE.MeshStandardMaterial({color:0x3b466e,roughness:.9}),
+ screen:new THREE.MeshStandardMaterial({color:0x151d3d,roughness:.28,metalness:.12}),
+ screenUI:new THREE.MeshStandardMaterial({color:0xa9a0ff,emissive:0x6655bd,emissiveIntensity:.65,roughness:.5}),
+ metal:new THREE.MeshStandardMaterial({color:0x8c98c8,metalness:.55,roughness:.42}),
+ skin:new THREE.MeshStandardMaterial({color:0xc1b5e8,roughness:.82}),
+ hair:new THREE.MeshStandardMaterial({color:0x30314f,roughness:.9})
 };
 const root=new THREE.Group();scene.add(root);
 function mesh(geo,mat,x,y,z,parent=root){const o=new THREE.Mesh(geo,mat);o.position.set(x,y,z);o.castShadow=true;o.receiveShadow=true;parent.add(o);return o}
@@ -55,8 +55,8 @@ box(0,-.13,0,13.8,.25,8.2,mats.floor);
 box(0,2.45,-3.95,13.8,5,.18,mats.wall);
 box(0,4.95,-.05,13.8,.12,8.1,mats.cream);
 for(let x=-6.55;x<=6.56;x+=.22)box(x,2.5,4.08,.035,5,.06,mats.woodLight);
-box(-3.65,2.7,-3.82,4.25,3.25,.08,new THREE.MeshStandardMaterial({color:0xc8d9d4,roughness:.25,metalness:.12}));
-box(-3.65,2.7,-3.75,4.02,3.02,.035,new THREE.MeshStandardMaterial({color:0xe0ebe3,roughness:.45}));
+box(-3.65,2.7,-3.82,4.25,3.25,.08,new THREE.MeshStandardMaterial({color:0x303a62,roughness:.25,metalness:.12}));
+box(-3.65,2.7,-3.75,4.02,3.02,.035,new THREE.MeshStandardMaterial({color:0x20294a,roughness:.45}));
 for(let x of [-5.68,-4.32,-2.96,-1.62])box(x,2.7,-3.68,.055,3.02,.09,mats.cream);
 box(-3.65,2.7,-3.61,.055,3.02,.08,mats.cream);
 box(-3.65,4.24,-3.61,4.08,.06,.08,mats.cream);
@@ -121,27 +121,27 @@ function makeWorker(x,z,shirt,accent){
  g.userData.phase=agents.length*1.7;agents.push(g);return g;
 }
 desk(-3.25,-.78);desk(0,-.78);desk(3.25,-.78);
-makeWorker(-3.25,.05,0x718a78,0xd8e5d8);
-makeWorker(0,.05,0x718391,0xd8e4e8);
-makeWorker(3.25,.05,0x9a826d,0xeee0d0);
+makeWorker(-3.25,.05,0x6475b7,0xbbb5ff);
+makeWorker(0,.05,0x6d75c5,0xc1bcff);
+makeWorker(3.25,.05,0x7770aa,0xd0c8ff);
 
 // Reception island and ARIA, the welcoming visitor guide.
 box(-5.0,.54,2.48,2.45,1.05,.82,mats.woodLight);
 box(-5.0,1.09,2.48,2.5,.08,.86,mats.cream);
 box(-5.0,.52,2.06,1.3,.045,.025,mats.green);
 const aria=new THREE.Group();aria.position.set(-4.95,0,1.35);root.add(aria);
-const ariaBodyMat=new THREE.MeshStandardMaterial({color:0xe9ece4,roughness:.48,metalness:.08});
+const ariaBodyMat=new THREE.MeshPhysicalMaterial({color:0xe7e9ff,roughness:.26,metalness:.16,clearcoat:.85,clearcoatRoughness:.2});
 sphere(0,1.13,0,.31,ariaBodyMat,.95,1.22,.85,aria);
-sphere(0,1.94,0,.34,ariaBodyMat,1.04,.9,.9,aria);
-const faceMat=new THREE.MeshStandardMaterial({color:0x304943,roughness:.32,metalness:.12});
+sphere(0,1.94,0,.36,ariaBodyMat,1.04,.9,.9,aria);
+const faceMat=new THREE.MeshPhysicalMaterial({color:0x171d3c,roughness:.2,metalness:.24,clearcoat:.9});
 sphere(0,1.94,.285,.245,faceMat,1,.61,.22,aria);
-const eyeMat=new THREE.MeshStandardMaterial({color:0xc6e8cf,emissive:0x77a982,emissiveIntensity:.45});
+const eyeMat=new THREE.MeshStandardMaterial({color:0xc4baff,emissive:0x9c8dff,emissiveIntensity:.45});
 sphere(-.085,1.97,.49,.028,eyeMat,1,1,.6,aria);sphere(.085,1.97,.49,.028,eyeMat,1,1,.6,aria);
 const smile=new THREE.Mesh(new THREE.TorusGeometry(.062,.009,8,24,Math.PI),eyeMat);smile.position.set(0,1.87,.49);aria.add(smile);
 cyl(0,1.59,0,.09,.1,.13,mats.metal,aria);
 rod([-.25,1.32,0],[-.49,1.12,.15],.075,ariaBodyMat,aria);
 rod([.25,1.32,0],[.52,1.48,.12],.075,ariaBodyMat,aria);
-sphere(.54,1.5,.12,.09,mats.green,1,1,1,aria);
+sphere(.54,1.5,.12,.09,mats.green,1,1,1,aria);\n// Soft luminous halo and chest status core make ARIA read clearly as the 3D assistant.\nconst haloMat=new THREE.MeshBasicMaterial({color:0x9b8dff,transparent:true,opacity:.72});\nconst halo=new THREE.Mesh(new THREE.TorusGeometry(.49,.018,10,64),haloMat);halo.position.set(0,1.95,-.08);halo.rotation.y=.18;aria.add(halo);\nconst coreMat=new THREE.MeshStandardMaterial({color:0xb7adff,emissive:0x7865ff,emissiveIntensity:.75,metalness:.25,roughness:.25});\nsphere(0,1.14,.285,.075,coreMat,1,1,0.5,aria);
 
 // Meeting nook with table, chairs and a shared screen.
 cyl(1.55,.68,2.55,1.05,1.05,.12,mats.woodLight);
@@ -188,7 +188,7 @@ new ResizeObserver(resize).observe(canvas.parentElement);resize();
 function animate(){
  requestAnimationFrame(animate);const t=clock.getElapsedTime();
  agents.forEach((a,i)=>{a.position.y=Math.sin(t*1.2+a.userData.phase)*.012;a.rotation.y=Math.sin(t*.45+a.userData.phase)*.018});
- aria.rotation.y=-.08+pointerX*.1;aria.position.y=Math.sin(t*1.1)*.014;
+ aria.rotation.y=-.08+pointerX*.1;aria.position.y=Math.sin(t*1.1)*.025;halo.rotation.z=Math.sin(t*.7)*.08;halo.material.opacity=.58+Math.sin(t*1.4)*.12;
  camera.position.x=pointerX*.12;camera.position.y=6.8-pointerY*.08;
  camera.lookAt(0,1.42,-.1);renderer.render(scene,camera);
 }
